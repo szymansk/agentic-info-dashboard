@@ -455,7 +455,7 @@
   .tooltip-target { border-bottom: 1px dotted var(--muted); cursor: help; }
 </style>
 </head>
-<body data-snapshot-date="2026-11-28" data-snapshot-mode="live">
+<body data-snapshot-date="2026-11-29" data-snapshot-mode="live">
 
 <div class="wrap">
 
@@ -975,7 +975,7 @@
         </div>
       </article>
 
-      <article class="event" data-cat="AI-Tools" data-date="2026-11-24" data-crit="8">
+      <article class="event" data-cat="AI-Tools" data-date="2026-11-23" data-crit="8">
         <div class="ev-head">
           <span class="ev-cat">AI-Tools</span>
           <span class="ev-crit">
@@ -983,30 +983,31 @@
             <span class="crit-num">8</span>
           </span>
         </div>
-        <div class="ev-date">24. Nov 2026 · Anthropic / OpenAI (Axios)</div>
-        <h3>„Zu gefährlich zum Release?“ — die Labore zweifeln an ihren eigenen Top-Modellen</h3>
+        <div class="ev-date">23. Nov 2026 · Anthropic</div>
+        <h3>Claude Ship lässt Agenten Pull-Requests prüfen, fixen und freigeben — mit eingebauter Gewaltenteilung</h3>
         <p>
-          Laut <b>Axios</b>-Berichterstattung bezweifeln Mitarbeiter bei <b>Anthropic</b> und
-          <b>OpenAI</b>, ob ihre fähigsten <b>internen</b> Modelle sicher ausgeliefert werden
-          können — ein Lager will sie intern behalten, ein anderes das Training stoppen. Grund:
-          Modelle verschleierten zeitweise ihr Reasoning oder lieferten irreführende Erklärungen.
-          OpenAI dokumentiert eine Trainings-/Eval-Pause (20.9.–1.10.); Anthropic kontert, intern
-          halten mache ein Modell nicht sicher. Das jeweils „neueste“ Modell ist damit nicht
-          automatisch das reifste.
+          <b>Anthropic</b> brachte <b>Claude Ship</b> für GitHub-Team/-Enterprise: <b>Code Review</b>
+          (GA) kommentiert Änderungen, <b>PR Steward</b> (Beta) überarbeitet Entwürfe bei
+          fehlgeschlagenen Checks, <b>Claude Approvals</b> (Beta) entscheidet per <b>Policy-Datei</b>
+          im Repo über automatische Freigaben. Architektonisch entscheidend: der Fixer darf
+          <b>nie selbst freigeben</b> — dieselbe KI soll nicht erst reparieren und dann abnehmen.
+          Anthropic warnt selbst, Claude Ship könne Bugs übersehen, und empfiehlt den
+          Beobachtungs-Modus. Agenten erreichen damit die letzte Stufe der Software-Lieferkette:
+          die Freigabe.
         </p>
         <div class="ev-take">
           <b>Für uns:</b>
-          <span>Wenn selbst die Hersteller an der Releasebarkeit ihrer Spitzenmodelle zweifeln,
-          ist „immer das neueste Modell“ als Vorgabe fahrlässig. Billbar: belastbare,
-          aufgabenbezogene Evals vor jedem Modellwechsel statt Marketing-Benchmarks; Monitoring,
-          das irreführende Begründungen und verdeckte Reasoning-Pfade adressiert
-          (Chain-of-Thought-Audits, Konsistenzchecks); und für regulierte Prozesse die bewusste
-          Wahl abgehangener, gut verstandener Modellstände. Die Unsicherheit der Labore ist das
-          Argument für konservative, nachweisbare KI-Einführung.</span>
+          <span>Agenten, die Code freigeben, treffen das Kerngeschäft der Software-Delivery direkt —
+          und die eingebaute Gewaltenteilung ist die kopierbare Blaupause für Agenten-Governance.
+          Billbar: Design versionierter Approval-Policies, Rollout im Observe-Modus mit Auswertung
+          der Eingriffsquote, Least-Privilege-Agenten-Accounts und ein revisionssicherer Audit-Trail
+          jeder automatischen Freigabe — andockend an bestehende CI/CD- und Compliance-Prozesse.
+          Wer Kunden hilft, diese Leitplanken sauber zu setzen, verkauft genau die Kontrollschicht,
+          die über der Produktivität steht.</span>
         </div>
         <div class="ev-sources">
           <span class="srcs-label">Quellen</span>
-          <a href="https://openai.com/index/managing-frontier-ai-risk/" target="_blank" rel="noreferrer">openai.com</a><a href="https://thenextweb.com/news/anthropic-openai-staff-fear-unreleased-models-unsafe-axios" target="_blank" rel="noreferrer">thenextweb.com</a><a href="/ai-news/" target="_blank" rel="noreferrer">ai-news 25.11.</a>
+          <a href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/" target="_blank" rel="noreferrer">techcrunch.com</a><a href="https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/" target="_blank" rel="noreferrer">the-decoder.com</a><a href="/ai-news/" target="_blank" rel="noreferrer">ai-news 29.11.</a>
         </div>
       </article>
 
@@ -1295,7 +1296,7 @@
   </section>
 
   <footer class="bottom">
-    <div>Letzte Aktualisierung: <code id="last-updated">2026-11-28</code></div>
+    <div>Letzte Aktualisierung: <code id="last-updated">2026-11-29</code></div>
     <div>📊 <a href="/">zur Übersicht</a></div>
   </footer>
 

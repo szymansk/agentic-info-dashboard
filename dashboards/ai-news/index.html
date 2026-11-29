@@ -318,7 +318,7 @@
   footer .mono { color: var(--muted); }
 </style>
 </head>
-<body data-snapshot-date="2026-11-28" data-snapshot-mode="live">
+<body data-snapshot-date="2026-11-29" data-snapshot-mode="live">
 <div class="wrap">
 
   <!-- ─── Top Nav ─── -->
@@ -372,7 +372,7 @@
       </div>
     </div>
     <div class="meta">
-      <div class="date" id="today">Samstag, 28. November 2026</div>
+      <div class="date" id="today">Sonntag, 29. November 2026</div>
       <div class="tag">Snapshot · KW 48 / 2026</div>
     </div>
   </header>
@@ -383,68 +383,68 @@
   <article class="briefing-wrap">
 
     <header class="briefing-head">
-      <h2 class="kicker">Samstag · Agentic AI &amp; GenAI</h2>
-      <h1>Agenten schreiben jetzt die Beweise — und keiner kann sie prüfen: Cogentic, der 9/4-Claim und die Verifikations-Lücke</h1>
+      <h2 class="kicker">Sonntag · Agentic AI &amp; GenAI</h2>
+      <h1>Die Korrektur trifft die Gewinner: Anthropic unter dem IPO-Preis, SoftBank im freien Fall — während DeepSeek den selbstprüfenden Beweiser verschenkt</h1>
       <div class="byline">
         <span>✍️ Kuratiert &amp; analysiert</span>
         <span class="dot-sep">·</span>
         <span>~10 Min Lesezeit</span>
         <span class="dot-sep">·</span>
-        <span id="byline-date">28. November 2026</span>
+        <span id="byline-date">29. November 2026</span>
       </div>
       <p class="lede">
-        Diese Woche hat die agentische KI eine Schwelle überschritten, die lange als menschliches Reservat galt: die offene Mathematik. In einem einzigen Commit lud <strong>Google Research</strong> sechs Fachaufsätze in sein öffentliches Repository, verfasst von <strong>Cogentic</strong> — einem Multi-Agenten-System auf <strong>Gemini 4</strong>; der Leitaufsatz behauptet einen <em>unbedingten</em> Beweis, dass sich jede ganze Zahl in nachweislich kurzer Zeit faktorisieren lässt. Fast zeitgleich legte <strong>OpenAI</strong> ein Preprint vor, das den Matrixmultiplikations-Exponenten exakt bei 9/4 verortet. Beides wäre, wenn es stimmt, Lehrbuch-Stoff. Nur: Keiner der Beweise ist begutachtet, Googles Lean-4-Formalisierungen sind angeblich fertig, aber nicht veröffentlicht — niemand außerhalb kann sie nachrechnen. Das ist das Muster des Jahres in Reinform: Die Fähigkeit, Ergebnisse zu produzieren, hat die Fähigkeit, sie zu prüfen, überholt. Derweil dort, wo Agenten wirklich Geld verdienen, laufen sie in Produktion — als persistente Kollegen und als Investoren-Liebling.
+        Zehn Tage nach dem Rekord-Börsengang hat der Markt sein Urteil revidiert: <span data-person="dario-amodei"><strong>Anthropic</strong></span> schloss am 24. November bei <strong>81,91 $</strong> — unter dem Ausgabepreis von 83 $ und fast 30 % unter dem Eröffnungskurs von 111,50 $. Zur gleichen Zeit erlebte <strong>SoftBank</strong> den schlimmsten Handelstag seit über zwei Jahren und riss Asiens Tech-Werte in ihre schwächste Woche seit 2020. Die KI-Wette wird neu bepreist, nicht abgesagt — denn während die Kurse fallen, beschleunigt sich die Fähigkeit. <strong>DeepSeek</strong> stellte als erstes Labor ein Modell auf IMO-Gold-Niveau quelloffen (Apache 2.0) — und verschenkte gleich den Prüfer dazu. <span data-person="dario-amodei"><strong>Anthropic</strong></span> ließ mit <strong>Claude Ship</strong> Agenten erstmals ihre eigenen Pull-Requests freigeben. Die Trennlinie des Tages: Wer die Fähigkeit bloß einkauft, zahlt gerade Lehrgeld; wer die Kontroll- und Nachweis-Schicht beherrscht, gewinnt.
       </p>
     </header>
 
     <div class="briefing-body">
 
       <section>
-        <h3><span class="num">01</span>Cogentic und der 9/4-Claim: Agenten liefern Resultate an der Forschungsfront</h3>
-        <p>Am 25. November landete in <strong>Google Researchs</strong> öffentlichem Repository ein einzelner Commit mit sechs mathematischen Aufsätzen — nicht von Menschen verfasst, sondern von <strong>Cogentic</strong>, einem Multi-Agenten-System auf Basis von <strong>Gemini 4</strong>. Der Leitaufsatz behauptet etwas Spektakuläres: einen <em>unbedingten</em> Beweis, dass sich jede ganze Zahl in nachweislich erwarteter Zeit <code>L[1/3, 105]</code> faktorisieren lässt — also im selben asymptotischen Bereich wie das bekannte Zahlkörpersieb, aber ohne die bisher üblichen unbewiesenen Annahmen. Fast zeitgleich legte <strong>OpenAI</strong> am 24. November ein Preprint vor, das den Exponenten der Matrixmultiplikation exakt bei <strong>9/4</strong> (2,25) verortet. Beide Ergebnisse wären, falls korrekt, der Stoff, aus dem Lehrbuch-Kapitel werden.</p>
-        <p>Das eigentlich Neue ist nicht das Thema, sondern der Autor. Laut dem begleitenden Arbeitspapier arbeitet Cogentic mit einem <strong>Orchestrator</strong>, der unabhängige Beweis-Agenten auf Teilprobleme ansetzt, <strong>adversarielle Prüf-Agenten</strong>, die deren Ausgaben angreifen, und einem <strong>persistenten Ledger</strong> bestätigter Lemmata, auf das spätere Runden aufsetzen. Das ist exakt das Fan-out-Verify-Muster, das Unternehmen gerade für ihre Agenten-Flotten bauen — hier auf die offene Mathematik angewandt. Agentische KI assistiert nicht länger bei der Beweisführung, sie beansprucht Autorschaft. Analytisch ist das der bemerkenswerteste Einzelschritt der Woche: Die Architektur, die eben noch Pull-Requests schrieb, schreibt jetzt Sätze über Primfaktoren. Vorbehalt: Beide Meldungen stammen aus der Frühphase, die Zahlen und Titel kursieren über mehrere Sekundärberichte; die Primärquellen (Repository, Preprint) gehören vor jeder Schlussfolgerung geprüft.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers/" target="_blank" rel="noreferrer">MLQ — Cogentic postet sechs Mathe-Aufsätze, L[1/3]-Faktorisierungs-Schranke (26.11.2026)</a><a href="https://getaibook.com/news/google-cogentic-six-papers-unconditional-factoring-lean/" target="_blank" rel="noreferrer">GetAIBook — Cogentic: sechs Papers in einem Commit, unbedingter Faktorisierungs-Beweis (26.11.2026)</a><a href="https://arxiv.org/pdf/2609.40324" target="_blank" rel="noreferrer">arXiv 2609.40324 — „Cogentic: Multi-Agent Orchestration for Automated Proof Discovery"</a><a href="https://www.tftc.io/ai-math-breakthroughs-rsa-rumors-bitcoin-ecdsa-security" target="_blank" rel="noreferrer">TFTC — AI-Mathe-Durchbrüche, OpenAIs 9/4-Matmul-Claim (25.11.2026)</a></div>
+        <h3><span class="num">01</span>Die Korrektur trifft die Gewinner: Der Markt bepreist die KI-Wette neu</h3>
+        <p>Der spektakulärste Börsengang des Jahres ist binnen einer Woche zur Mahnung geworden. <span data-person="dario-amodei"><strong>Anthropic</strong></span> eröffnete am 19. November bei 111,50 $ an der Nasdaq — und schloss am 24. November bei <strong>81,91 $</strong>, ein Minus von 6,5 % am Tag und erstmals <em>unter</em> dem Ausgabepreis von 83 $. Zwischenzeitlich rutschte das Papier bis auf 75,61 $. Rechnerisch sind damit rund <strong>200 Mrd. $</strong> Marktwert verdampft; die Börsenbewertung liegt bei knapp 1,1 Bio. $ statt der anfänglich gehandelten 1,8 Bio. $. <strong>Axios</strong> führt den Absturz auch darauf zurück, dass die Banken die Greenshoe-Option zu früh zogen und den Eröffnungskurs überreizten — ein hausgemachter Teil des Problems, kein reines Markt-Signal.</p>
+        <p>Doch der Sog ist breiter. <strong>SoftBank</strong>, als Arm-Eigner und 64,6-Mrd.-$-OpenAI-Investor der reinste KI-Proxy in Asien, verlor am 20. November in Tokio <strong>14,48 %</strong> — der schlimmste Tag seit August 2024 — und fiel in der Spitze um gut 16 %. Tokyo Electron, Lasertec und der südkoreanische Kospi gaben mit nach; Asiens Tech-Werte steuerten laut Berichten auf ihre schwächste Woche seit 2020 zu, und am 25. November folgte ein zweiter Einbruch. Das reiht sich in die Nvidia-Bonitäts-Herabstufungen der Vorwoche ein. Analytisch ist das keine Absage an die KI-Wette, sondern ihre Neubepreisung: Nach Monaten, in denen jede Zahl nach oben zeigte, kehrt die Kapitaldisziplin zurück. Für den Kern der letzten Tage — Fähigkeit wird zur Ware, der Wert wandert in die Kontroll-Schicht — ist das die Finanzmarkt-Bestätigung. Vorbehalt: Es sind Momentaufnahmen vom 20.–25. November; Kurse und Bewertungen haben sich seither bewegt, und die Zahlen schwanken zwischen den Quellen.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html" target="_blank" rel="noreferrer">CNBC — Anthropic-Aktie fällt unter 83-$-IPO-Preis (24.11.2026)</a><a href="https://www.axios.com/2026/11/24/anthropic-stock-ipo-banks" target="_blank" rel="noreferrer">Axios — Anthropic schließt bei 81,91 $, Greenshoe zu früh gezogen (24.11.2026)</a><a href="https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html" target="_blank" rel="noreferrer">CNBC — SoftBank schlimmster Tag seit zwei Jahren, AI-Selloff trifft Asien (20.11.2026)</a><a href="https://stockanalysis.com/news/softbank-advantest-fall-as-ai-selloff-returns/" target="_blank" rel="noreferrer">StockAnalysis — SoftBank/Advantest fallen, AI-Selloff kehrt zurück (11.2026)</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          Für uns: Das Orchestrator-Prover-Verifier-Muster von Cogentic ist keine akademische Kuriosität, sondern die Referenz-Architektur für ernsthafte Agenten-Projekte. Konkret: Wer Agenten-Flotten für Kunden baut, sollte genau hier hinschauen — unabhängige Arbeiter, ein adversarieller Prüfschritt und ein persistentes Gedächtnis bestätigter Zwischenergebnisse sind das Gerüst, das aus „ein Agent probiert" ein belastbares System macht. Und: Ergebnisse an der Fähigkeitsgrenze (Mathe, Code, Analysen) sind ab jetzt plausibel maschinell erzeugt — die Frage ist nicht mehr, ob ein Agent ein Resultat liefert, sondern wer es verantwortet und prüft.
+          Für uns: Die Risikoprämie für KI steigt — und das verändert die Verkaufslogik beim Kunden sofort. Konkret: Budgets werden wieder gegen harten P&amp;L-Effekt geprüft, nicht gegen Zukunftserzählung. Wer Projekte als „KI-Experiment" positioniert, verliert gerade an Boden; wer einen klar umrissenen Prozess mit messbarem Ertrag automatisiert und die Zahl vorab belegt, gewinnt Budgets, die jetzt kritischer vergeben werden. Die Korrektur ist kein Grund zur Zurückhaltung, sondern das Argument für Disziplin: kleinere, beweisbare Schritte schlagen die große, teure Wette.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">02</span>Das Verifikations-Problem: Wer prüft, was kein Mensch mehr nachrechnet?</h3>
-        <p>So spektakulär die Ergebnisse, so unangenehm die Fußnote: Keiner der Beweise ist begutachtet. <strong>Google</strong> gibt an, die <strong>Lean-4-Formalisierungen</strong> seien vollständig, veröffentlicht aber nur die Prosa-Aufsätze, nicht den maschinenprüfbaren Code — Außenstehende können also genau das nicht tun, was den Unterschied zwischen „behauptet" und „bewiesen" ausmacht. Das ist kein Randproblem. Als <strong>OpenAI</strong> im Herbst einen ganzen Schwung formalisierter Beweise ablud, berichtete <strong>Quanta</strong>, dass Mathematiker die Implikationen einer so großen Menge an Resultaten fürchteten, die niemand vollständig versteht — und dass ein Teil der Lean-Formulierungen technische Mängel hatte. Lean selbst ist nicht unfehlbar: <strong>Trail of Bits</strong> dokumentierte einen Fall, in dem eine logische Definition im Beweis den leeren String zurückgibt, während der kompilierte Code sich anders verhält — ein Spalt, durch den ein fehlerhafter Beweis die Prüfung passieren kann.</p>
-        <p>Der ökonomische Kern dahinter ist exakt das Thema des Jahres, nur in Reinform: Die Fähigkeit, Ergebnisse zu <em>produzieren</em>, hat die Fähigkeit, sie zu <em>prüfen</em>, überholt. Bei Faktorisierung und Matrixmultiplikation beruhigt immerhin die Praxis — Kommentatoren betonen, dass weder der Cogentic- noch der OpenAI-Claim RSA heute real bedroht; die Kryptografie bleibt vorerst sicher. Aber die Lehre überträgt sich eins zu eins auf jeden Agenten, der Code, Analysen oder Gutachten ausspuckt: Der Engpass ist nicht mehr die Erzeugung, sondern das Vertrauen. Vorbehalt: Die Mathematiker-Reaktionen auf Cogentic selbst sind noch dünn; die hier zitierten Verifikations-Bedenken stammen aus dem Umfeld der OpenAI-Beweise und der Lean-Community, nicht aus einer unabhängigen Prüfung der Cogentic-Papers.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers/" target="_blank" rel="noreferrer">MLQ — Lean-4-Beweise laut Google fertig, aber nicht veröffentlicht (26.11.2026)</a><a href="https://blog.trailofbits.com/2026/09/09/a-proof-of-fermats-last-theorem-that-fits-the-margin/" target="_blank" rel="noreferrer">Trail of Bits — wie ein Lean-Bug einen fehlerhaften Beweis passieren lässt (09.09.2026)</a><a href="https://www.tftc.io/ai-math-breakthroughs-rsa-rumors-bitcoin-ecdsa-security" target="_blank" rel="noreferrer">TFTC — die Resultate bedrohen RSA heute nicht praktisch (25.11.2026)</a><a href="https://applescoop.org/story/did-ai-break-encryption-google-cogentic-factoring-openai-matrix-9-4" target="_blank" rel="noreferrer">AppleScoop — kein externes Review der Claims zum Stand 25.11. (25.11.2026)</a></div>
+        <h3><span class="num">02</span>DeepSeek verschenkt den Prüfer: Erstes offenes Modell auf IMO-Gold-Niveau</h3>
+        <p>Während die Kurse korrigieren, liefert China den Fähigkeits-Gegenbeweis — und zwar quelloffen. <strong>DeepSeek</strong> veröffentlichte <strong>DeepSeekMath-V2</strong>, nach übereinstimmenden Berichten das erste offen gewichtete Modell, das Gold-Niveau der <strong>Internationalen Mathematik-Olympiade</strong> (IMO 2025, 5 von 6 Aufgaben) erreicht. Das 685-Mrd.-Parameter-Modell, aufgesetzt auf der <code>DeepSeek-V3.2-Exp</code>-Basis, steht samt Gewichten, Code und Trainings-Methodik unter der <strong>Apache-2.0-Lizenz</strong> auf GitHub und Hugging Face. Auf dem Putnam-2024-Satz erreicht es 118/120 Punkte — der beste menschliche Teilnehmer kam auf 90. Zum Vergleich: OpenAI und Google holten ihr IMO-Gold im Juli 2025 mit <em>proprietären</em> Systemen; OpenAI kündigte damals an, sein Modell werde „für viele Monate" nicht öffentlich.</p>
+        <p>Das eigentlich Relevante knüpft direkt an die Verifikations-Lücke der letzten Tage an: DeepSeekMath-V2 ist per Reinforcement Learning darauf trainiert, Beweise nicht nur zu <em>erzeugen</em>, sondern <em>selbst zu verifizieren</em> — Generator und Prüfer in einem, und die Verifikations-Pipeline liegt offen. Genau die Schicht, deren Knappheit das Briefing gestern noch als beratungsrelevant markierte, wird hier verschenkt. Das ist zweischneidig: Es senkt die Kosten für belastbare, nachprüfbare Agenten-Ausgaben drastisch — und es entwertet zugleich jedes Geschäftsmodell, das allein auf proprietärem Prüf-Vorsprung beruht. Für Europa und den DACH-Raum zählt der Souveränitäts-Aspekt: ein offen lizenziertes Spitzenmodell, das on-premise und ohne US-Cloud läuft. Vorbehalt: Die Berichte stammen aus Sekundärquellen, das Release-Datum (27.11.) und die „open-weight vs. open-source"-Einordnung gehören gegen die offiziellen GitHub-/Hugging-Face-Seiten geprüft.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.implicator.ai/deepseeks-math-model-beats-humans-at-their-own-game-then-gives-away-the-playbook/" target="_blank" rel="noreferrer">Implicator — DeepSeeks Mathe-Modell erreicht IMO-Niveau und legt den Playbook offen (11.2026)</a><a href="https://codelabsacademy.com/en/news/deepseekmath-v2-open-source-math-llm-imo-gold/" target="_blank" rel="noreferrer">Codelabs Academy — DeepSeekMath-V2: selbstverifizierendes offenes Mathe-LLM, IMO-Gold (11.2026)</a><a href="https://thinkautomated.io/news/deepseek-drops-open-weight-math-model-that-hits-imo-gold-and-publishes-the-playbook" target="_blank" rel="noreferrer">ThinkAutomated — DeepSeek liefert offenes Modell auf IMO-Gold plus Methodik (11.2026)</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          Für uns: Die Verifikations-Lücke ist direkt beratungsrelevant — und zwar als eigenes Produkt. Konkret: Bei jedem agentisch erzeugten Liefergegenstand (Code, Migration, Analyse, Report) muss ein belastbarer Prüfpfad mitgeliefert werden — maschinenlesbare Nachweise, reproduzierbare Tests, ein adversarieller Review-Schritt, ein Audit-Trail. „Der Agent hat es produziert" ist keine Abnahme. Wer Kunden nicht nur die Erzeugung, sondern die <em>Nachweisbarkeit</em> verkauft (Validierung, Formal-Checks, Vier-Augen-Review für Agenten-Output), besetzt genau die Schicht, die mit der Fähigkeit mitwächst.
+          Für uns: Wenn die Prüf-Fähigkeit quelloffen wird, verschiebt sich der Wert von „wir haben das Modell" zu „wir integrieren, betreiben und verantworten es". Konkret: Ein Apache-lizenziertes Spitzenmodell, das on-premise läuft, ist das stärkste Argument für souveräne, auditierbare Deployments — genau das Feld, in dem ein deutscher Dienstleister gegen US-Hyperscaler punkten kann. Wer sein Angebot auf proprietärem Modell-Zugang aufbaut, sollte den Plan B für offene Gewichte jetzt haben; wer Integration, Betrieb, Feintuning und Nachweis-Pipeline verkauft, dem spielt diese Entwicklung in die Hände.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">03</span>Wo Agenten real liefern: Die Produkt-Welle der persistenten Kollegen</h3>
-        <p>Jenseits der Mathe-Schlagzeilen zeigt die Woche, wo agentische KI tatsächlich Umsatz macht — und das Muster ist überall dasselbe: der <em>persistente, beaufsichtigte</em> Agent, der über Tage läuft. <strong>Cognition</strong> brachte am 17. November <strong>Devin Bots</strong> an den Start — einen dauerhaften „Manager" für Teams von Devin-Agenten, der komplexe Projekte über Tage oder Wochen führt und laut <strong>Fortune</strong> als Konter zu <strong>Anthropics</strong> Duet und <strong>OpenAIs</strong> Dots gedacht ist; bezeichnend: Die Bots laufen auf getrennten Cloud-Maschinen, abseits der gespeicherten Entwickler-Credentials. <strong>Databricks</strong> hob am 11. November seinen <strong>Genie</strong> zum autonomen Enterprise-Kollegen für kontinuierliche, lang laufende Arbeit — General Motors soll über 1.000 Genie-Agenten im Einsatz haben. Und <strong>Perplexity</strong> startete Anfang November <strong>Teammates</strong>: persistente Agenten in einem nie schließenden Sidebar-Thread, die Projekte, Skills, Speicher und Rechte des Nutzers erben — vorerst nur für Max-Abonnenten zu 200 $/Monat.</p>
-        <p>Die gemeinsame Pointe ist nicht die Fähigkeit, sondern die <strong>Aufsicht</strong>. Alle drei verkaufen nicht mehr den Chat, sondern den Hintergrund-Prozess, den man beauftragt und kontrolliert. Und alle drei lassen dieselbe Frage offen: Was kostet die Beaufsichtigung? <strong>The New Stack</strong> hält fest, dass Cognition nicht offenlegt, wie viel Engineering-Zeit das Review der Bot-Pull-Requests und das Reparieren fehlgeschlagener Umsetzungen frisst — die wichtigste Zahl fehlt. Analytisch ist das die Fortsetzung von Abschnitt 02 im Produkt: Agenten produzieren mehr, als Teams prüfen können, und der eigentliche Engpass wandert vom Modell zur Kontrollschleife. Vorbehalt: Launch-Daten variieren zwischen den Berichten (Devin Bots 17./18.11., Teammates 5.–8.11.), Nutzungszahlen wie „10× in zwei Wochen" oder „1.000 Agenten" sind Anbieter-Angaben.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/" target="_blank" rel="noreferrer">Fortune — Cognition setzt mit Devin Bots auf Agenten-Teams (17.11.2026)</a><a href="https://thenewstack.io/cognition-devin-bots-management/" target="_blank" rel="noreferrer">The New Stack — Devin Bots: Review-Aufwand bleibt unbeziffert (19.11.2026)</a><a href="https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-one-all-new-agentic-coworker-every-team" target="_blank" rel="noreferrer">Databricks — Genie als agentischer Kollege für jedes Team (Pressemitteilung)</a><a href="https://www.techrepublic.com/article/news-perplexity-teammates-ai-agents-pricing-features/" target="_blank" rel="noreferrer">TechRepublic — Perplexity Teammates: 200-$-Agenten, Funktionen &amp; Preise (11.2026)</a></div>
+        <h3><span class="num">03</span>Claude Ship: Agenten geben jetzt ihren eigenen Code frei</h3>
+        <p>Die konkreteste Produktantwort auf die Verifikations-Frage kam am 23. November von <span data-person="dario-amodei"><strong>Anthropic</strong></span> selbst: <strong>Claude Ship</strong> lässt Agenten Pull-Requests nicht nur schreiben, sondern <em>prüfen, reparieren und freigeben</em>. Das Paket besteht aus drei Teilen: <strong>Code Review</strong> (allgemein verfügbar) kommentiert Änderungen, <strong>PR Steward</strong> (Beta) überarbeitet Entwürfe, wenn Checks fehlschlagen oder Konflikte auftreten, und <strong>Claude Approvals</strong> (Beta) entscheidet anhand einer Policy-Datei im Projektverzeichnis, ob eine Routine-Änderung automatisch durchgeht oder ein Mensch gegenzeichnen muss. In Claude Code gibt es dafür einen neuen <code>/ship</code>-Befehl; verfügbar ist Claude Ship für Team- und Enterprise-Organisationen, deren Code auf GitHub liegt.</p>
+        <p>Das architektonisch Entscheidende ist eine bewusste Gewaltenteilung: Der Agent, der den Code ändert (PR Steward), darf ihn <em>nie selbst</em> freigeben oder mergen — Anthropic baute das so, damit dieselbe KI nicht erst ein Problem fixt und dann ihren eigenen Fix abnimmt. Genau das ist die operationalisierte Lehre aus der Verifikations-Lücke: Prüfer und Produzent müssen getrennt sein. Bemerkenswert ehrlich ist die Warnung dazu: Anthropic räumt ein, Claude Ship könne Bugs und Sicherheitslücken übersehen, nennt das Review „eine Schicht eines größeren Prozesses" und empfiehlt, Claude Approvals zunächst im Beobachtungs-Modus zu fahren. Das ist der richtige Ton in einer Woche, in der der Markt gerade Übermut bestraft. Vorbehalt: Die Feature-Aufteilung variiert leicht zwischen den Berichten; für die exakten Produktdetails gilt Anthropics eigene Ankündigung.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/" target="_blank" rel="noreferrer">TechCrunch — Anthropic startet Claude Ship: Agenten prüfen, fixen, genehmigen Code (23.11.2026)</a><a href="https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/" target="_blank" rel="noreferrer">The Decoder — Claude Ship lässt Agenten PRs eigenständig freigeben (11.2026)</a><a href="https://www.techrepublic.com/article/news-anthropic-claude-ship-github-pull-requests/" target="_blank" rel="noreferrer">TechRepublic — Claude Ship: GitHub-Code-Reviews, Fixes und Freigaben (11.2026)</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          Für uns: Das Produkt-Muster ist eindeutig — persistente, lang laufende Agenten mit menschlicher Aufsicht, nicht Chatbots. Konkret: Angebote für Kunden auf diese Form zuschneiden (beauftragter Hintergrund-Prozess + definierter Kontroll- und Abnahme-Schritt), und die Beaufsichtigungskosten offen kalkulieren — genau die Zahl, die die Anbieter verschweigen, ist im Projekt der Unterschied zwischen Gewinn und Verlust. Zugleich ein Governance-Hebel: Devin Bots' Trennung von Agenten-Laufzeit und Entwickler-Credentials ist Blaupause — Agenten-Accounts mit Least-Privilege und ohne Zugriff auf die Geheimnisse der Menschen, die sie steuern.
+          Für uns: Die Gewaltenteilung in Claude Ship — Produzent ≠ Prüfer ≠ Freigeber, plus versionierte Policy-Datei und Beobachtungs-Modus — ist die direkt kopierbare Blaupause für Agenten-Governance beim Kunden. Konkret: Agenten-Accounts mit Least-Privilege, ein verpflichtender Vier-Augen- bzw. Policy-Check vor dem Merge, und ein Audit-Trail jeder automatischen Freigabe gehören in jedes Software-Delivery-Angebot. Wer Kunden hilft, solche Leitplanken sauber aufzusetzen (Policy-Design, Rollout im Observe-Modus, Abnahme-Prozesse), verkauft genau die Betriebs- und Kontrollschicht, für die der Markt gerade zahlt.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">04</span>Das Kapital folgt den vertikalen Agenten — und der Kontroll-Schicht</h3>
-        <p>Dass die persistenten Agenten keine Randerscheinung sind, zeigt die Finanzierungsseite. In den vergangenen Wochen floss das Geld in zwei klar abgegrenzte Richtungen: in <em>vertikale</em> Agenten mit echtem Umsatz und in die <em>Verwaltungs-Schicht</em> darüber. <strong>Rox</strong>, dessen Agenten Vertriebsteams bedienen, sammelte laut Tracker rund <strong>100 Mio. $</strong> (Series B) bei etwa <strong>1,3 Mrd. $</strong> Bewertung ein. <strong>Traversal</strong> holte Anfang November <strong>120 Mio. $</strong> bei <strong>1 Mrd. $</strong> — angeführt von Khosla Ventures, Kleiner Perkins und Redpoint. <strong>Blue J</strong>, dessen Agent Steuerrecherche übernimmt, soll <strong>176 Mio. $</strong> bei <strong>700 Mio. $</strong> eingeworben haben. Und <strong>LangChain</strong> — die Orchestrierungs- und Management-Ebene selbst — wird mit rund <strong>300 Mio. $</strong> für das Verwalten von Agenten genannt.</p>
-        <p>Das Muster ist dasselbe, das dieses Briefing seit Monaten verfolgt: Nicht das Basismodell zieht das Kapital, sondern die Anwendung mit nachweisbarem Geschäftswert — und die Schicht, die Agenten orchestriert, prüft und steuert. Das passt exakt zu den Abschnitten 02 und 03: Wo Fähigkeit zur Ware wird, wandert der Wert zur Kontroll-, Nachweis- und Verwaltungs-Ebene. Vorbehalt: Mehrere dieser Zahlen stammen aus sekundären Funding-Trackern und wöchentlichen Roundups, nicht aus bestätigten Firmen-Ankündigungen; Beträge und Bewertungen gehören vor jeder Verwendung gegen Primärquellen geprüft, einzelne Daten sind unscharf.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://aifundingtracker.com/?p=8835" target="_blank" rel="noreferrer">AI Funding Tracker — Rox: 100 Mio. $ Series B @ 1,3 Mrd. $ (11.2026)</a><a href="https://dealroom.co/news/141164-prentis-backed-by-reid-hoffman-in-talks-to-raise-100m-at-1b-valuation/" target="_blank" rel="noreferrer">Dealroom — Agenten-Funding-Umfeld November 2026</a><a href="https://jawlah.co/en/68138" target="_blank" rel="noreferrer">Jawlah — Funding-Roundup: LangChain 300 Mio. $ für Agenten-Management (14.11.2026)</a></div>
+        <h3><span class="num">04</span>DACH-Realität: SAP macht das Autonomous Enterprise konkreter, EU-Frist rückt näher</h3>
+        <p>Weg von Kursen und Benchmarks, hin zum Betrieb: Auf der <strong>SAP TechEd</strong> in Berlin wurde das „Autonomous Enterprise" greifbarer. Laut <strong>Computerwoche</strong> wurde <strong>„Joule Work"</strong> über Monate mit allen 110.000 SAP-Mitarbeitenden sowie mehr als 150 Kunden aus dem Early-Adopter-Programm getestet; die allgemeine Verfügbarkeit des <strong>„Enterprise AI Gateway"</strong> und der neuen <strong>„Knowledge Graph"</strong>-Funktionen ist für das <strong>erste Quartal 2027</strong> geplant. Im Kern orchestriert SAPs Plattform über 50 domänenspezifische Assistenten und mehr als 200 spezialisierte Agenten — mit Claude als zentraler Reasoning-Fähigkeit aus der Anthropic-Partnerschaft. Das ist die unspektakuläre, aber zahlungskräftige Seite der Agenten-Welle: Konzern-Workflows, die über Monate gehärtet werden, bevor sie live gehen.</p>
+        <p>Parallel verengt sich das regulatorische Fenster. Die <strong>Transparenz-Pflichten nach Artikel 50 EU-KI-Verordnung</strong> gelten seit dem 2. August 2026; Systeme, die davor in Verkehr waren, haben nach dem AI-Omnibus-Übergang jedoch nur bis zum <strong>2. Dezember 2026</strong> Zeit, die Kennzeichnung KI-generierter Inhalte umzusetzen — in wenigen Tagen. Verstöße können mit bis zu 15 Mio. € oder 3 % des weltweiten Jahresumsatzes geahndet werden; durchgesetzt wird primär durch die nationalen Marktüberwachungsbehörden. Für den DACH-Markt heißt das: Die Agenten-Projekte, die SAP & Co. gerade ausrollen, treffen auf eine Compliance-Uhr, die jetzt tickt. Vorbehalt: Zur konkreten Reichweite der Omnibus-Fristen weichen die juristischen Einordnungen voneinander ab; maßgeblich ist der Primärtext der Verordnung.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.computerwoche.de/article/4242217/sap-teched-2026-das-autonomous-enterprise-wird-konkreter.html" target="_blank" rel="noreferrer">Computerwoche — SAP TechEd 2026: Das Autonomous Enterprise wird konkreter (11.2026)</a><a href="https://www.cio.de/article/4246380/sap-teched-2026-das-autonomous-enterprise-wird-konkreter-2.html" target="_blank" rel="noreferrer">CIO.de — Joule Work mit 110.000 Mitarbeitenden getestet, GA Q1 2027 (11.2026)</a><a href="https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force" target="_blank" rel="noreferrer">Goodwin — EU-KI-Verordnung: Transparenz-Pflichten (Art. 50) in Kraft (08.2026)</a><a href="https://commission.europa.eu/news-and-media/news/safer-and-more-transparent-ai-2026-08-02_en?hl=en-US" target="_blank" rel="noreferrer">EU-Kommission — Durchsetzung der KI-Act-Transparenzregeln ab 2. August (02.08.2026)</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          Für uns: Die Investoren-Logik ist ein Kompass für die eigene Positionierung. Konkret: Das Geld bestätigt zwei Felder, in denen Dienstleister punkten können — vertikale Agenten mit messbarem Geschäftswert (Vertrieb, Steuern, spezifische Branchen-Workflows) und die Management-/Governance-Ebene (Orchestrierung, Monitoring, Nachweis). Für Kunden heißt das: nicht ein weiteres generisches „KI-Projekt", sondern einen klar umrissenen Prozess mit P&amp;L-Wirkung automatisieren — und die Betriebs- und Kontrollschicht gleich mitverkaufen, statt sie dem Kunden zu überlassen.
+          Für uns: Hier liegt die greifbarste Pipeline der Woche — DACH-Konzerne rollen Agenten-Plattformen produktiv aus, und die EU-Frist am 2. Dezember macht Compliance zum sofortigen Bedarf, nicht zum Fernziel. Konkret: Angebote, die SAP-Joule-/Agenten-Einführungen mit einem belastbaren Kennzeichnungs- und Transparenz-Konzept (Art. 50) koppeln, treffen genau den Punkt, an dem Kunden gerade Geld ausgeben müssen. Wer Rollout und Regulatorik aus einer Hand liefert — Integration plus Audit-Trail, Kennzeichnung, Nachweisbarkeit — verkauft Pflicht und Kür zusammen.
         </blockquote>
       </section>
 
       <div class="briefing-end">
-        <strong>Was als Nächstes zu beobachten ist:</strong> Bei <strong>Cogentic</strong> zählt nur eines — ob Google die <strong>Lean-4-Beweise</strong> tatsächlich veröffentlicht und ob Mathematiker sie bestätigen; bis dahin bleibt der Faktorisierungs-Claim eine Behauptung, kein Beweis. Dasselbe gilt für OpenAIs <strong>9/4</strong>-Matmul-Preprint, das noch kein externes Review hat. Der nächste harte EU-Termin bleibt der <strong>2. Dezember 2026</strong> — die Kennzeichnungspflicht für bestimmte KI-generierte Inhalte. Bei den <strong>persistenten Agenten</strong> (Devin Bots, Genie, Teammates) ist die offene Frage, ob die Anbieter endlich die Review- und Zuverlässigkeits-Zahlen offenlegen, statt nur Nutzungs-Wachstum zu melden. Und bei der <strong>Funding-Welle</strong> lohnt der Abgleich der Tracker-Zahlen mit den offiziellen Firmen-Ankündigungen. Claude Code steht unverändert bei <code>v2.1.332</code>.
+        <strong>Was als Nächstes zu beobachten ist:</strong> Bei <span data-person="dario-amodei"><strong>Anthropic</strong></span> zählt, ob sich der Kurs über oder unter dem IPO-Preis von 83 $ einpendelt — und ob der Selloff bei SoftBank und den Chip-Werten weiterzieht oder sich fängt. Bei <strong>DeepSeekMath-V2</strong> ist die offene Frage, ob unabhängige Mathematiker und Entwickler den selbstverifizierenden Prüfer tatsächlich reproduzieren — erst dann ist aus „quelloffen" belastbares Vertrauen geworden. Bei <strong>Claude Ship</strong> lohnt der Blick auf die ersten Beta-Erfahrungen mit <strong>Claude Approvals</strong>: Wie oft greift der Mensch korrigierend ein, wenn Agenten Freigaben erteilen? Der nächste harte EU-Termin ist der <strong>2. Dezember 2026</strong> — die Kennzeichnungspflicht für KI-generierte Inhalte nach Art. 50. Und aus China bleibt die für Dezember gehandelte <strong>GLM-5.5</strong> auf der Liste. Claude Code steht unverändert bei <code>v2.1.332</code>.
       </div>
 
     </div>
@@ -465,85 +465,85 @@
 
       <article class="card news-card crit">
         <div class="row">
-          <span class="pill crit">Forschung</span>
+          <span class="pill crit">Major Release</span>
           <span class="score">Score <b>9</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">Googles Cogentic postet sechs Mathe-Aufsätze — Agenten beanspruchen Faktorisierungs-Beweis</h3>
-        <p><strong>Google Research</strong> lud am 25.11. in einem Commit sechs Fachaufsätze ins öffentliche Repo, verfasst von <strong>Cogentic</strong> — einem Multi-Agenten-System auf <strong>Gemini 4</strong> (Orchestrator + adversarielle Prüfer + Lemma-Ledger). Der Leitaufsatz behauptet einen <em>unbedingten</em> Beweis, jede ganze Zahl in erwarteter Zeit <code>L[1/3, 105]</code> zu faktorisieren. Noch nicht begutachtet; Lean-4-Beweise laut Google fertig, aber nicht veröffentlicht.</p>
+        <h3 style="margin-top:10px">DeepSeekMath-V2: erstes offenes Modell auf IMO-Gold-Niveau — inklusive Prüfer, Apache 2.0</h3>
+        <p><strong>DeepSeek</strong> veröffentlichte <strong>DeepSeekMath-V2</strong> (685 Mrd. Parameter, auf <code>V3.2-Exp</code>-Basis) — laut Berichten das erste offen gewichtete Modell auf IMO-Gold-Niveau (5/6 bei der IMO 2025), 118/120 im Putnam 2024. Entscheidend: Es ist per RL trainiert, Beweise selbst zu <em>verifizieren</em>, und steht samt Code und Verifikations-Pipeline unter <strong>Apache 2.0</strong>. OpenAI/Google hielten ihr IMO-Gold proprietär.</p>
         <div class="news-meta">
-          <span>📅 26.11.2026</span><span>·</span><span>🏢 Google · Cogentic</span><span>·</span>
-          <a href="https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers/" target="_blank" rel="noreferrer">mlq.ai</a><span>·</span>
-          <a href="https://getaibook.com/news/google-cogentic-six-papers-unconditional-factoring-lean/" target="_blank" rel="noreferrer">getaibook.com</a>
+          <span>📅 27.11.2026</span><span>·</span><span>🏢 DeepSeek</span><span>·</span>
+          <a href="https://www.implicator.ai/deepseeks-math-model-beats-humans-at-their-own-game-then-gives-away-the-playbook/" target="_blank" rel="noreferrer">implicator.ai</a><span>·</span>
+          <a href="https://codelabsacademy.com/en/news/deepseekmath-v2-open-source-math-llm-imo-gold/" target="_blank" rel="noreferrer">codelabsacademy.com</a>
         </div>
       </article>
 
       <article class="card news-card hot">
         <div class="row">
-          <span class="pill hot">Forschung</span>
+          <span class="pill hot">Marktdaten</span>
+          <span class="score">Score <b>8</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Anthropic-Aktie fällt unter den IPO-Preis — rund 200 Mrd. $ Wert verdampft</h3>
+        <p><strong>Anthropic</strong> schloss am 24.11. bei <strong>81,91 $</strong>, erstmals unter dem Ausgabepreis von 83 $ und fast 30 % unter dem Eröffnungskurs von 111,50 $; zwischenzeitlich bis 75,61 $. Marktwert nun knapp 1,1 Bio. $ (statt anfänglich gehandelter 1,8 Bio. $). <strong>Axios</strong>: Banken zogen die Greenshoe-Option zu früh. Zahlen schwanken zwischen den Quellen.</p>
+        <div class="news-meta">
+          <span>📅 24.11.2026</span><span>·</span><span>🏢 Anthropic</span><span>·</span>
+          <a href="https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html" target="_blank" rel="noreferrer">cnbc.com</a><span>·</span>
+          <a href="https://www.axios.com/2026/11/24/anthropic-stock-ipo-banks" target="_blank" rel="noreferrer">axios.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card hot">
+        <div class="row">
+          <span class="pill hot">Marktdaten</span>
+          <span class="score">Score <b>8</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">SoftBank crasht 14,5 % — AI-Selloff reißt Asiens Tech in die schlechteste Woche seit 2020</h3>
+        <p><strong>SoftBank</strong> verlor am 20.11. in Tokio <strong>14,48 %</strong> (schlimmster Tag seit August 2024), in der Spitze gut 16 %. Tokyo Electron, Lasertec und der Kospi gaben mit nach; Asiens Tech-Werte steuerten auf die schwächste Woche seit 2020 zu, am 25.11. folgte ein zweiter Einbruch. SoftBank ist als Arm-Eigner und 64,6-Mrd.-$-OpenAI-Investor der reinste KI-Proxy.</p>
+        <div class="news-meta">
+          <span>📅 20.11.2026</span><span>·</span><span>🏢 SoftBank · Asien</span><span>·</span>
+          <a href="https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html" target="_blank" rel="noreferrer">cnbc.com</a><span>·</span>
+          <a href="https://stockanalysis.com/news/softbank-advantest-fall-as-ai-selloff-returns/" target="_blank" rel="noreferrer">stockanalysis.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Tooling</span>
+          <span class="score">Score <b>8</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Anthropic startet Claude Ship — Agenten prüfen, fixen und genehmigen Pull-Requests</h3>
+        <p><strong>Anthropic</strong> brachte am 23.11. <strong>Claude Ship</strong>: <strong>Code Review</strong> (GA) kommentiert, <strong>PR Steward</strong> (Beta) überarbeitet bei fehlgeschlagenen Checks, <strong>Claude Approvals</strong> (Beta) entscheidet per Policy-Datei über automatische Freigaben. Gewaltenteilung: der Fixer darf nie selbst freigeben. Für GitHub-Team/-Enterprise; <code>/ship</code> in Claude Code. Anthropic empfiehlt den Observe-Modus.</p>
+        <div class="news-meta">
+          <span>📅 23.11.2026</span><span>·</span><span>🏢 Anthropic</span><span>·</span>
+          <a href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/" target="_blank" rel="noreferrer">techcrunch.com</a><span>·</span>
+          <a href="https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/" target="_blank" rel="noreferrer">the-decoder.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Tooling · Markt</span>
           <span class="score">Score <b>7</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">OpenAI-Preprint verortet den Matrixmultiplikations-Exponenten bei exakt 9/4</h3>
-        <p><strong>OpenAI</strong> legte am 24.11. ein Preprint vor, das den Exponenten der Matrixmultiplikation exakt bei <strong>9/4</strong> (2,25) bestimmt — ein zentrales Resultat der theoretischen Informatik, falls es hält. Wie beim Cogentic-Faktorisierungs-Claim gilt: kein externes Review zum Stand 25.11. Kommentatoren betonen, dass weder dieses noch das Google-Resultat <strong>RSA</strong> heute praktisch bedroht.</p>
+        <h3 style="margin-top:10px">SAP TechEd: „Joule Work" mit 110.000 Mitarbeitenden getestet, Enterprise AI Gateway GA Q1 2027</h3>
+        <p>Auf der <strong>SAP TechEd</strong> in Berlin wurde das „Autonomous Enterprise" konkreter: <strong>Joule Work</strong> wurde laut Computerwoche über Monate mit allen <strong>110.000 SAP-Mitarbeitenden</strong> und 150+ Kunden getestet; GA von <strong>„Enterprise AI Gateway"</strong> und „Knowledge Graph" für <strong>Q1 2027</strong> geplant. Über 50 Assistenten orchestrieren 200+ Agenten, Claude als zentrale Reasoning-Schicht.</p>
         <div class="news-meta">
-          <span>📅 25.11.2026</span><span>·</span><span>🏢 OpenAI</span><span>·</span>
-          <a href="https://www.tftc.io/ai-math-breakthroughs-rsa-rumors-bitcoin-ecdsa-security" target="_blank" rel="noreferrer">tftc.io</a><span>·</span>
-          <a href="https://applescoop.org/story/did-ai-break-encryption-google-cogentic-factoring-openai-matrix-9-4" target="_blank" rel="noreferrer">applescoop.org</a>
+          <span>📅 26.11.2026</span><span>·</span><span>🏢 SAP</span><span>·</span>
+          <a href="https://www.computerwoche.de/article/4242217/sap-teched-2026-das-autonomous-enterprise-wird-konkreter.html" target="_blank" rel="noreferrer">computerwoche.de</a><span>·</span>
+          <a href="https://www.cio.de/article/4246380/sap-teched-2026-das-autonomous-enterprise-wird-konkreter-2.html" target="_blank" rel="noreferrer">cio.de</a>
         </div>
       </article>
 
-      <article class="card news-card info">
+      <article class="card news-card warn">
         <div class="row">
-          <span class="pill info">Tooling</span>
+          <span class="pill warn">Regulatorik</span>
           <span class="score">Score <b>7</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">Cognition startet Devin Bots — persistenter Manager für Teams von Coding-Agenten</h3>
-        <p><strong>Cognition</strong> brachte am 17.11. <strong>Devin Bots</strong>: einen dauerhaften „Manager", der Teams von Devin-Agenten über Tage/Wochen führt — Konter zu <strong>Anthropics</strong> Duet und <strong>OpenAIs</strong> Dots (Fortune). Bots laufen auf getrennten Maschinen, abseits der Entwickler-Credentials. Cognition meldet 10× Nutzung in zwei Wochen bei Early-Access-Kunden — legt aber laut The New Stack den Review-Aufwand nicht offen.</p>
+        <h3 style="margin-top:10px">EU-KI-Verordnung: Kennzeichnungspflicht-Frist für Bestandssysteme am 2. Dezember</h3>
+        <p>Die Transparenz-Pflichten nach <strong>Art. 50 EU-KI-Verordnung</strong> gelten seit dem 2.8.2026. Für Systeme, die davor in Verkehr waren, läuft die Übergangsfrist nach dem AI-Omnibus am <strong>2. Dezember 2026</strong> ab — Kennzeichnung KI-generierter Inhalte wird dann Pflicht. Bußgelder bis 15 Mio. € oder 3 % Jahresumsatz; Durchsetzung über nationale Marktüberwachung. Juristische Einordnungen zur Reichweite weichen ab.</p>
         <div class="news-meta">
-          <span>📅 17.11.2026</span><span>·</span><span>🏢 Cognition</span><span>·</span>
-          <a href="https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/" target="_blank" rel="noreferrer">fortune.com</a><span>·</span>
-          <a href="https://thenewstack.io/cognition-devin-bots-management/" target="_blank" rel="noreferrer">thenewstack.io</a>
-        </div>
-      </article>
-
-      <article class="card news-card info">
-        <div class="row">
-          <span class="pill info">Tooling</span>
-          <span class="score">Score <b>6</b>/10</span>
-        </div>
-        <h3 style="margin-top:10px">Databricks hebt Genie zum autonomen Enterprise-Kollegen für lang laufende Arbeit</h3>
-        <p><strong>Databricks</strong> stellte am 11.11. einen neuen <strong>Genie</strong> vor — einen autonomen KI-Kollegen für kontinuierliche, lang laufende Unternehmensarbeit, der Änderungen überwacht und bei Bedarf Input anfordert. <strong>General Motors</strong> soll über <strong>1.000 Genie-Agenten</strong> im Einsatz haben; kostenlose Nutzung bis 31.01.2027. Nutzungszahlen sind Anbieter-Angaben.</p>
-        <div class="news-meta">
-          <span>📅 11.11.2026</span><span>·</span><span>🏢 Databricks · GM</span><span>·</span>
-          <a href="https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-one-all-new-agentic-coworker-every-team" target="_blank" rel="noreferrer">databricks.com</a><span>·</span>
-          <a href="https://www.itpro.com/technology/artificial-intelligence/databricks-launches-ai-co-worker-genie-one" target="_blank" rel="noreferrer">itpro.com</a>
-        </div>
-      </article>
-
-      <article class="card news-card info">
-        <div class="row">
-          <span class="pill info">Tooling</span>
-          <span class="score">Score <b>6</b>/10</span>
-        </div>
-        <h3 style="margin-top:10px">Perplexity startet Teammates — persistente Agenten für 200 $/Monat</h3>
-        <p><strong>Perplexity</strong> brachte Anfang November <strong>Teammates</strong>: persistente Agenten in einem nie schließenden Sidebar-Thread, die Projekte, Skills, Speicher und Rechte des Nutzers erben; Multi-Agenten-Orchestrierung, Desktop-/Browser-Nutzung, proaktives Monitoring. Vorerst nur im Web für <strong>Max</strong>-Abos (200 $/Monat), iOS geplant. Launch-Datum laut Quellen zwischen 5. und 8.11.</p>
-        <div class="news-meta">
-          <span>📅 05.11.2026</span><span>·</span><span>🏢 Perplexity</span><span>·</span>
-          <a href="https://www.techrepublic.com/article/news-perplexity-teammates-ai-agents-pricing-features/" target="_blank" rel="noreferrer">techrepublic.com</a><span>·</span>
-          <a href="https://www.digitaltrends.com/cool-tech/perplexitys-new-ai-coworkers-can-take-over-your-workload-but-they-dont-come-cheap" target="_blank" rel="noreferrer">digitaltrends.com</a>
-        </div>
-      </article>
-
-      <article class="card news-card info">
-        <div class="row">
-          <span class="pill info">M&amp;A · Markt</span>
-          <span class="score">Score <b>6</b>/10</span>
-        </div>
-        <h3 style="margin-top:10px">Funding-Welle: Kapital fließt zu vertikalen Agenten und zur Management-Schicht</h3>
-        <p>Das Geld folgt den Agenten: <strong>Rox</strong> (Vertriebs-Agenten) ~<strong>100 Mio. $</strong> @ 1,3 Mrd. $, <strong>Traversal</strong> <strong>120 Mio. $</strong> @ 1 Mrd. $ (Khosla, Kleiner, Redpoint), <strong>Blue J</strong> (Steuerrecherche) <strong>176 Mio. $</strong> @ 700 Mio. $, <strong>LangChain</strong> ~<strong>300 Mio. $</strong> fürs Agenten-Management. Zwei Richtungen: vertikale Agenten mit echtem Umsatz und die Kontroll-/Orchestrierungs-Schicht. Zahlen aus sekundären Trackern.</p>
-        <div class="news-meta">
-          <span>📅 14.11.2026</span><span>·</span><span>🏢 Rox · Traversal · Blue J · LangChain</span><span>·</span>
-          <a href="https://aifundingtracker.com/?p=8835" target="_blank" rel="noreferrer">aifundingtracker.com</a><span>·</span>
-          <a href="https://jawlah.co/en/68138" target="_blank" rel="noreferrer">jawlah.co</a>
+          <span>📅 02.12.2026</span><span>·</span><span>🏢 EU-Kommission</span><span>·</span>
+          <a href="https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force" target="_blank" rel="noreferrer">goodwinlaw.com</a><span>·</span>
+          <a href="https://commission.europa.eu/news-and-media/news/safer-and-more-transparent-ai-2026-08-02_en?hl=en-US" target="_blank" rel="noreferrer">commission.europa.eu</a>
         </div>
       </article>
 
@@ -664,7 +664,7 @@
   </section>
 
   <footer>
-    <div>Snapshot · <span class="mono" id="generated">28. November 2026</span></div>
+    <div>Snapshot · <span class="mono" id="generated">29. November 2026</span></div>
     <div>
       <a href="/sources/">📚 Quellen-Sammlung</a> ·
       <a href="/">📊 Übersicht</a>
