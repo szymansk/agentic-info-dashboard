@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T12:01:31+00:00",
+  "last_updated": "2026-11-29T05:03:25+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -182,6 +182,18 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "OvaETEQqxDA",
+      "title": "Gemini Neon Is a Great Model",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-11-28T22:25:59+00:00",
+      "url": "https://www.youtube.com/shorts/OvaETEQqxDA",
+      "thumbnail": "https://img.youtube.com/vi/OvaETEQqxDA/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
     {
       "video_id": "sPGzM3ktJVE",
       "title": "The wild world of tech in 2027...",
@@ -459,18 +471,6 @@
       "description": "Your agents can learn while they sleep.\n\nWhen an agent isn't serving requests, it can review its past runs, learn from its mistakes, and turn yesterday's traces into reusable skills. A coding agent that spends 10 minutes fixing an error tod"
     },
     {
-      "video_id": "MkeKXJzJo98",
-      "title": "Claude Just Solved Mathematics (and people are freaking out…)",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-11-24T02:30:08+00:00",
-      "url": "https://www.youtube.com/watch?v=MkeKXJzJo98",
-      "thumbnail": "https://img.youtube.com/vi/MkeKXJzJo98/mqdefault.jpg",
-      "description": "Try Grok Bot by SpaceXSI (starts at $30 with X Subscription Premium): https://tinyurl.com/yc4b4ymz\n\nThis video was fully edited by Scarlet, our free and open source AI video editor: https://github.com/Forward-Future/scarlet\n\n3Blue1Brown: ht"
-    },
-    {
       "video_id": "jP9yjEDlc4k",
       "title": "Opus just lost to the last company you'd expect...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -516,7 +516,7 @@
       "published": "2026-11-22T02:02:12+00:00",
       "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "thumbnail": "https://img.youtube.com/vi/zqzk43bSdDI/mqdefault.jpg",
-      "description": "Hypothetical no more\nAnnouncement by Levent Alpöge: https://alpo.ge/remark.pdf\n\nAnnouncement from Alessandro Maria Masullo on his work on GHR: https://sites.google.com/view/tmotp/home\n\n0:00 - Kevin Buzzard\n0:45 - Ken Ono\n1:14 - Elliot Glaze"
+      "description": "Hypothetical no more\nAnnouncement by Levent Alpöge: https://alpo.ge/remark.pdf\n\nComments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home\n\n0:00 - Kevin Buzzard\n0:45 - Ken Ono\n1:14 - Elliot Glazer\n1:"
     },
     {
       "video_id": "_EFi5y_ULE4",
@@ -744,7 +744,7 @@
       "published": "2026-11-17T16:43:16+00:00",
       "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
       "thumbnail": "https://img.youtube.com/vi/qbsb9DpdZ6s/mqdefault.jpg",
-      "description": "Arithmetic codes and what they reflect about compression & intelligence\nChannel career fair: https://3b1b.com/talent\nNew store items! https://3b1b.com/store\nEarly views for supporters: https://3b1b.com/support\n\nOn Arithmetic Codes:\n\nhttps:/"
+      "description": "Arithmetic codes and what they reflect about compression & intelligence\nChannel career fair: https://3b1b.com/talent\nNew store items: https://3b1b.com/store\nEarly views for supporters: https://3b1b.com/support\n\nOn Arithmetic Codes:\n\nhttps:/"
     },
     {
       "video_id": "0IZcjWtWmDA",
