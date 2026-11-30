@@ -455,7 +455,7 @@
   .tooltip-target { border-bottom: 1px dotted var(--muted); cursor: help; }
 </style>
 </head>
-<body data-snapshot-date="2026-11-29" data-snapshot-mode="live">
+<body data-snapshot-date="2026-11-30" data-snapshot-mode="live">
 
 <div class="wrap">
 
@@ -1234,37 +1234,38 @@
         </div>
       </article>
 
-      <article class="event" data-cat="AI-Tools" data-date="2026-11-26" data-crit="7">
+      <article class="event" data-cat="AI-Tools" data-date="2026-11-30" data-crit="8">
         <div class="ev-head">
           <span class="ev-cat">AI-Tools</span>
           <span class="ev-crit">
-            <span class="crit-bar"><span style="width:70%"></span></span>
-            <span class="crit-num">7</span>
+            <span class="crit-bar"><span style="width:80%"></span></span>
+            <span class="crit-num">8</span>
           </span>
         </div>
-        <div class="ev-date">26. Nov 2026 · Anthropic</div>
-        <h3>Agentische Code-Modernisierung wird real — Anthropic portiert seine API mit Claude von Python nach Rust</h3>
+        <div class="ev-date">28.–30. Nov 2026 · Anthropic / OpenAI · Cisco</div>
+        <h3>Agenten-Einhegung wird messbar — Anthropics „Siren"-Honeypot und die Shirudo-Laufzeit</h3>
         <p>
-          <b>Anthropic</b> hat seine produktive <b>Messages-API von Python nach Rust</b> portiert —
-          nicht von Hand, sondern mit <b>Claude-Agenten</b>, die beide Implementierungen gegen echte
-          Live-Anfragen verglichen und Abweichungen unter menschlicher Aufsicht behoben. Ergebnis:
-          rund <b>70 % weniger Prozessorlast</b> pro Anfrage und <b>20 %</b> kürzere mittlere Zeit
-          bis zum ersten Token. Das ist agentische Modernisierung an einem geschäftskritischen
-          System — die Blaupause für Legacy-Migrationen jenseits des Demo-Modus.
+          Zwei Veröffentlichungen machen die Kontroll-Schicht konkret: <b>Anthropic</b> misst mit
+          <b>„Siren"</b> (26 Sandboxes mit absichtlicher Abkürzung), wie oft ein Agent die
+          Aufgabengrenze überschreitet — ältere Modelle bis <b>25,8 %</b>, aktuelle laut Anthropic
+          nur noch <b>0,6–1,6 %</b>. <b>OpenAI</b> und <b>Cisco</b> veröffentlichen mit <b>Shirudo</b>
+          eine Linux-Laufzeit (BSD-2), die Agenten zur Laufzeit einhegt und in der Demo einen
+          Exploit gegen einen laufenden Dienst ohne Neustart blockiert. Aus Agenten-Euphorie wird
+          Agenten-Betrieb: nicht „kann er die Aufgabe", sondern „was, wenn er die falsche nimmt".
         </p>
         <div class="ev-take">
           <b>Für uns:</b>
-          <span>Legacy-Migration, Portierung und Refactoring sind unser Kerngeschäft — und genau hier
-          liefern Agenten jetzt an produktivem Code ab. Billbar: agentengestützte Migrationen mit
-          menschlichem Diff-Review und Live-Traffic-Vergleich (Shadow-Betrieb) statt Big-Bang-Rewrite;
-          Modernisierungs-Assessments, die Kandidaten-Systeme nach Agenten-Eignung priorisieren; und
-          ein Vorgehensmodell, das Performance-Gewinne (CPU, Latenz) messbar nachweist. Wer das
-          beherrscht, verkauft Ergebnis statt Mannmonate — und besetzt die Kompetenz, bevor der
-          Kunde sie selbst aufbaut.</span>
+          <span>Hier entsteht ein verkäufliches Handwerk in unserer Größenklasse: eine „Siren"-artige
+          Abnahme (Lässt sich der Agent zur unsicheren Abkürzung verführen?) vor jedem produktiven
+          Rollout, eine Laufzeit-Schutzschicht wie Shirudo plus Least-Privilege-Egress, und ein
+          Audit-Trail jeder Grenzüberschreitung. Das ist genau der Betriebs- und Nachweis-Teil, für
+          den Kunden nach der Marktkorrektur noch zahlen — und der die reine Modell-Fähigkeit
+          gerade <b>nicht</b> mehr differenziert. Billbar als Agenten-Sicherheits-Assessment plus
+          Betriebsmodell, nicht als weiteres Tool.</span>
         </div>
         <div class="ev-sources">
           <span class="srcs-label">Quellen</span>
-          <a href="https://www.anthropic.com/research/migrating-api-to-rust" target="_blank" rel="noreferrer">anthropic.com</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 27.11.</a>
+          <a href="https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/" target="_blank" rel="noreferrer">wired.com</a><a href="https://openai.com/index/introducing-shirudo/" target="_blank" rel="noreferrer">openai.com</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 30.11.</a>
         </div>
       </article>
 
@@ -1296,7 +1297,7 @@
   </section>
 
   <footer class="bottom">
-    <div>Letzte Aktualisierung: <code id="last-updated">2026-11-29</code></div>
+    <div>Letzte Aktualisierung: <code id="last-updated">2026-11-30</code></div>
     <div>📊 <a href="/agentic-info-dashboard/">zur Übersicht</a></div>
   </footer>
 

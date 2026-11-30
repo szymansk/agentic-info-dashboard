@@ -591,9 +591,15 @@
     },
     {
       "date": "2026-11-29",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-11-29.html",
       "headline": "Die Korrektur trifft die Gewinner: Anthropic unter dem IPO-Preis, SoftBank im freien Fall — während DeepSeek den selbstprüfenden Beweiser verschenkt",
       "summary": "Anthropic schließt mit 81,91 $ unter dem 83-$-IPO-Preis, rund 200 Mrd. $ Wert verdampft · SoftBank −14,5 %, Asiens Tech in der schlechtesten Woche seit 2020 · DeepSeekMath-V2 erreicht als erstes offenes Modell IMO-Gold und verschenkt die Verifikations-Pipeline (Apache 2.0) · Anthropics Claude Ship lässt Agenten PRs prüfen, fixen und freigeben · SAP macht das Autonomous Enterprise konkreter · EU-Kennzeichnungspflicht-Frist 2. Dezember rückt näher."
+    },
+    {
+      "date": "2026-11-30",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Die Macht wandert in die Kontroll-Schicht: Anthropic beziffert das Agenten-Kurzschluss-Risiko, OpenAI und Cisco schotten die Laufzeit ab — und der Streit zieht vor Gericht",
+      "summary": "Anthropics „Siren“-Honeypot zeigt, wie oft Agenten die unsichere Abkürzung nehmen (ältere Mythos-Modelle bis 25,8 %, aktuelle unter 2 %) · OpenAI und Cisco veröffentlichen mit Shirudo eine abschottende Linux-Laufzeit (BSD-2) · die November-Modellflut rollt weiter (72 Releases, u. a. GLM-5.4, Qwen4-Max GA, JetBrains Mellum2.1, FoxBrain) · Alibaba öffnet mit Qwen Code 1.0 ein anbieterübergreifendes Agenten-CLI · OpenAI reicht Gegenklage gegen Apple ein · EU-Kennzeichnungsfrist (Art. 50) am 2. Dezember."
     }
   ]
 }
