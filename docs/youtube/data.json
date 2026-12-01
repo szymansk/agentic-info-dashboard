@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T12:04:55+00:00",
+  "last_updated": "2026-12-01T05:03:18+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "C6DENY3rgqg",
-      "title": "You had us at Deployed",
+      "video_id": "S01Brt-Svdw",
+      "title": "4 years of ChatGPT",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-11-25T23:50:43+00:00",
-      "url": "https://www.youtube.com/watch?v=C6DENY3rgqg",
-      "thumbnail": "https://img.youtube.com/vi/C6DENY3rgqg/mqdefault.jpg",
-      "description": "You had us at deployed. ❤️\n\nWe’re thankful for our customers and everything we’re building together. Thank you for trusting us and sharing what you’re learning along the way.",
+      "published": "2026-11-30T18:46:13+00:00",
+      "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+      "thumbnail": "https://img.youtube.com/vi/S01Brt-Svdw/mqdefault.jpg",
+      "description": "",
       "why": ""
     },
     {
@@ -183,6 +183,126 @@
   ],
   "recent": [
     {
+      "video_id": "aCV-e2n2SZ8",
+      "title": "Would Microsoft Give an AI a Retirement Interview?",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-01T01:11:56+00:00",
+      "url": "https://www.youtube.com/shorts/aCV-e2n2SZ8",
+      "thumbnail": "https://img.youtube.com/vi/aCV-e2n2SZ8/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "2fslBcnoSJc",
+      "title": "The creativity bottleneck is real",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-01T00:52:46+00:00",
+      "url": "https://www.youtube.com/shorts/2fslBcnoSJc",
+      "thumbnail": "https://img.youtube.com/vi/2fslBcnoSJc/mqdefault.jpg",
+      "description": "The creativity bottleneck is real.\n\nIsn't it interesting that we've got these magical automation machines that can do (and optimise) almost anything we know how to ask. They're brilliant at turning a what into a how. But they can't come up "
+    },
+    {
+      "video_id": "tBEypbfzs8k",
+      "title": "Mustafa Suleyman: Recursive Self-Improvement Has Started",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-11-30T21:54:02+00:00",
+      "url": "https://www.youtube.com/shorts/tBEypbfzs8k",
+      "thumbnail": "https://img.youtube.com/vi/tBEypbfzs8k/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "jDa0PE8k-5o",
+      "title": "The three fruits puzzle",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "channel_name": "3Blue1Brown",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-11-30T21:30:49+00:00",
+      "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
+      "thumbnail": "https://img.youtube.com/vi/jDa0PE8k-5o/mqdefault.jpg",
+      "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
+    },
+    {
+      "video_id": "Me_NU5PI8Vk",
+      "title": "The biggest launch in gaming history has one major flaw...",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-11-30T20:34:51+00:00",
+      "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+      "thumbnail": "https://img.youtube.com/vi/Me_NU5PI8Vk/mqdefault.jpg",
+      "description": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/\n\nGTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive "
+    },
+    {
+      "video_id": "xIISDN1iFe8",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-11-30T19:17:07+00:00",
+      "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
+      "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
+      "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
+    },
+    {
+      "video_id": "S01Brt-Svdw",
+      "title": "4 years of ChatGPT",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-11-30T18:46:13+00:00",
+      "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+      "thumbnail": "https://img.youtube.com/vi/S01Brt-Svdw/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "Q4IuK8u0KBg",
+      "title": "I Tested NVIDIA RTX Spark on the Microsoft Surface Laptop Ultra",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-11-30T17:36:26+00:00",
+      "url": "https://www.youtube.com/shorts/Q4IuK8u0KBg",
+      "thumbnail": "https://img.youtube.com/vi/Q4IuK8u0KBg/mqdefault.jpg",
+      "description": "Explore NVIDIA RTX Spark: https://www.nvidia.com/en-us/products/rtx-spark/?ncid=so-infl-616726\n\nI tested the Microsoft Surface Laptop Ultra with NVIDIA RTX Spark for gaming, video editing, and local AI. I played Gears of War: E-Day, then tu"
+    },
+    {
+      "video_id": "mjCzwfAA7uo",
+      "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-11-30T15:38:27+00:00",
+      "url": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
+      "thumbnail": "https://img.youtube.com/vi/mjCzwfAA7uo/mqdefault.jpg",
+      "description": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles:\n\n- How models explore ideas: https://bespokelabs.ai/blog/how-models"
+    },
+    {
+      "video_id": "F-mPAkW9QoE",
+      "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-11-30T15:30:00+00:00",
+      "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE",
+      "thumbnail": "https://img.youtube.com/vi/F-mPAkW9QoE/mqdefault.jpg",
+      "description": "Founders talk constantly about network effects, flywheels, data moats, and defensibility. But how much of that language actually helps predict which companies win?\n\na16z’s Martin Casado sits down with economist Andrey Fradkin to reconcile t"
+    },
+    {
       "video_id": "wLnslF65GWU",
       "title": "AI Thinks More Like You Than You Realize...",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -229,18 +349,6 @@
       "url": "https://www.youtube.com/watch?v=oFI3ohzJDTY",
       "thumbnail": "https://img.youtube.com/vi/oFI3ohzJDTY/mqdefault.jpg",
       "description": "What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugging Science (Hugging Face’s initiative to make open-source scientific AI models, datasets, and tools a"
-    },
-    {
-      "video_id": "ZGX2NLLLYkY",
-      "title": "How Tesla Generates Its Third-Person Reality View",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-11-27T10:57:41+00:00",
-      "url": "https://www.youtube.com/shorts/ZGX2NLLLYkY",
-      "thumbnail": "https://img.youtube.com/vi/ZGX2NLLLYkY/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
       "video_id": "SUP5rlVHI0Y",
@@ -315,18 +423,6 @@
       "description": "Kenneth Stanley (Lila Sciences, author of Why Greatness Cannot Be Planned) explains why naive PhD students often have a better shot at paradigm-shifting breakthroughs than deeply entrenched experts, drawing on ideas from The Value of Not Kn"
     },
     {
-      "video_id": "ngZ1_I_RWS0",
-      "title": "This changed my life...",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-11-25T23:56:32+00:00",
-      "url": "https://www.youtube.com/shorts/ngZ1_I_RWS0",
-      "thumbnail": "https://img.youtube.com/vi/ngZ1_I_RWS0/mqdefault.jpg",
-      "description": "Don’t miss this Black Friday Deal! https://eightsleep.com/matthewberman use code MATTHEWBERMAN at checkout"
-    },
-    {
       "video_id": "C6DENY3rgqg",
       "title": "You had us at Deployed",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -337,18 +433,6 @@
       "url": "https://www.youtube.com/watch?v=C6DENY3rgqg",
       "thumbnail": "https://img.youtube.com/vi/C6DENY3rgqg/mqdefault.jpg",
       "description": "You had us at deployed. ❤️\n\nWe’re thankful for our customers and everything we’re building together. Thank you for trusting us and sharing what you’re learning along the way."
-    },
-    {
-      "video_id": "nMPyC3s4Q-0",
-      "title": "They're doing what in the arctic?!",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-11-25T21:42:34+00:00",
-      "url": "https://www.youtube.com/shorts/nMPyC3s4Q-0",
-      "thumbnail": "https://img.youtube.com/vi/nMPyC3s4Q-0/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
       "video_id": "A4UNP-axGHU",
@@ -399,18 +483,6 @@
       "description": "Finances in ChatGPT can help you get a clearer picture of your spending and find ways to make progress toward your financial goals.\n\nIn this video, we'll get you up to speed with the basics of Finances in ChatGPT: connect your bank account,"
     },
     {
-      "video_id": "KaraiGjLJAQ",
-      "title": "The Billion-Dollar Blind Spot of AI Benchmarks #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-11-25T12:44:54+00:00",
-      "url": "https://www.youtube.com/shorts/KaraiGjLJAQ",
-      "thumbnail": "https://img.youtube.com/vi/KaraiGjLJAQ/mqdefault.jpg",
-      "description": "Kenneth Stanley (Lila Sciences, author of Why Greatness Cannot Be Planned) explains why benchmark-driven AI and tree search miss truly transformative discoveries, because you cannot write a grading rubric for ideas that have not been invent"
-    },
-    {
       "video_id": "hwWlEuI359w",
       "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -421,18 +493,6 @@
       "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
       "thumbnail": "https://img.youtube.com/vi/hwWlEuI359w/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://nasqret.github.io/riemann-rev/guide/proof-guide.pdf\nhttps://alpo.ge/remark.pdf\n\nCompression and building in public:\n"
-    },
-    {
-      "video_id": "1u0hTd86_HU",
-      "title": "Experiment with SVG & 3D Design with the Codex Plugin",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-11-24T21:32:42+00:00",
-      "url": "https://www.youtube.com/watch?v=1u0hTd86_HU",
-      "thumbnail": "https://img.youtube.com/vi/1u0hTd86_HU/mqdefault.jpg",
-      "description": "Craig Dennis had never drawn an SVG by hand or used Blender. With the SVG & 3D Design plugin for Codex, he shows how to turn a reference image into an editable graphic or 3D model, then ask for changes in plain language.\n\nSee how a small ch"
     },
     {
       "video_id": "4nFA4zntF7I",
@@ -639,30 +699,6 @@
       "description": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in c"
     },
     {
-      "video_id": "Qxor6jpfSiU",
-      "title": "The only software that didn’t break this week...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-11-19T17:40:33+00:00",
-      "url": "https://www.youtube.com/watch?v=Qxor6jpfSiU",
-      "thumbnail": "https://img.youtube.com/vi/Qxor6jpfSiU/mqdefault.jpg",
-      "description": "Use all your coding agents side by side in one IDE with JetBrains Air: https://jb.gg/JetBrainsAir-in-IDEs\n\nSolid 2.0 is the framework's first major release in over five years. Why should you care? Let's dive in.\n\nWant more Fireship?\n\n🗞️ New"
-    },
-    {
-      "video_id": "gDW9An30_c0",
-      "title": "Why Nick Bostrom Thinks Superintelligence Could End Aging",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-19T15:30:01+00:00",
-      "url": "https://www.youtube.com/watch?v=gDW9An30_c0",
-      "thumbnail": "https://img.youtube.com/vi/gDW9An30_c0/mqdefault.jpg",
-      "description": "The question isn’t simply whether humanity should race toward superintelligence or stop. Nick Bostrom argues the harder challenge is preserving the ability to slow down when safety falls behind, without turning a temporary pause into perman"
-    },
-    {
       "video_id": "JDsFHmq9hlA",
       "title": "What we make of this moment, will make this moment.",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
@@ -736,7 +772,7 @@
     },
     {
       "video_id": "qbsb9DpdZ6s",
-      "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+      "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
       "channel_name": "3Blue1Brown",
       "category": "researcher",
@@ -769,22 +805,10 @@
       "url": "https://www.youtube.com/watch?v=gl2U4fGTr6g",
       "thumbnail": "https://img.youtube.com/vi/gl2U4fGTr6g/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf\nhttps://openai.com/index/building-scientific-understandin"
-    },
-    {
-      "video_id": "7Yx_7byZiFU",
-      "title": "Using Hugging Face Jobs to train a NanoGPT model",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-16T16:00:20+00:00",
-      "url": "https://www.youtube.com/watch?v=7Yx_7byZiFU",
-      "thumbnail": "https://img.youtube.com/vi/7Yx_7byZiFU/mqdefault.jpg",
-      "description": "How to use 🤗 Jobs to run any kind of training task when your GPU is too small\n\nCode: https://github.com/scienceetonnante/nanogpt-jobs\n\n00:00 Introduction\n01:21 Model and training code\n02:57 Using Jobs\n04:15 The shell script\n05:35 Run and re"
     }
   ],
   "stats": {
-    "total_videos": 50,
+    "total_videos": 52,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
