@@ -597,9 +597,15 @@
     },
     {
       "date": "2026-11-30",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-11-30.html",
       "headline": "Die Macht wandert in die Kontroll-Schicht: Anthropic beziffert das Agenten-Kurzschluss-Risiko, OpenAI und Cisco schotten die Laufzeit ab — und der Streit zieht vor Gericht",
       "summary": "Anthropics „Siren“-Honeypot zeigt, wie oft Agenten die unsichere Abkürzung nehmen (ältere Mythos-Modelle bis 25,8 %, aktuelle unter 2 %) · OpenAI und Cisco veröffentlichen mit Shirudo eine abschottende Linux-Laufzeit (BSD-2) · die November-Modellflut rollt weiter (72 Releases, u. a. GLM-5.4, Qwen4-Max GA, JetBrains Mellum2.1, FoxBrain) · Alibaba öffnet mit Qwen Code 1.0 ein anbieterübergreifendes Agenten-CLI · OpenAI reicht Gegenklage gegen Apple ein · EU-Kennzeichnungsfrist (Art. 50) am 2. Dezember."
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Anthropic tritt auf die Bremse: Amodei verschiebt das nächste Modell und fordert ein Tempolimit per Gesetz — während Google die Gegenwette auf Selbstverbesserung setzt",
+      "summary": "Anthropic verschiebt das Pretraining seines nächsten Frontier-Modells um mind. 6 Wochen (Nov → Januar), Amodei fordert in „We Must Pace the Frontier, Part 2“ fünf Gesetzesprinzipien inkl. 60–90-Tage-Tempolimit für rekursive Selbstverbesserung + freiwillige 14-Tage-Wartefrist · Google koppelt Geminis Comeback an eben diese Selbstverbesserung (Kavukcuoglu) · Anthropic stellt klar: keine Verschlüsselung gebrochen · Nvidia verschärft Chip-Kontrollen mit Standort-Tracking · OpenAI schlägt gemeinsame Safety-Standards vor · EU-Kennzeichnungsfrist (Art. 50) morgen am 2. Dezember."
     }
   ]
 }
