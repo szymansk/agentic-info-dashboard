@@ -603,9 +603,15 @@
     },
     {
       "date": "2026-12-01",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-01.html",
       "headline": "Anthropic tritt auf die Bremse: Amodei verschiebt das nächste Modell und fordert ein Tempolimit per Gesetz — während Google die Gegenwette auf Selbstverbesserung setzt",
       "summary": "Anthropic verschiebt das Pretraining seines nächsten Frontier-Modells um mind. 6 Wochen (Nov → Januar), Amodei fordert in „We Must Pace the Frontier, Part 2“ fünf Gesetzesprinzipien inkl. 60–90-Tage-Tempolimit für rekursive Selbstverbesserung + freiwillige 14-Tage-Wartefrist · Google koppelt Geminis Comeback an eben diese Selbstverbesserung (Kavukcuoglu) · Anthropic stellt klar: keine Verschlüsselung gebrochen · Nvidia verschärft Chip-Kontrollen mit Standort-Tracking · OpenAI schlägt gemeinsame Safety-Standards vor · EU-Kennzeichnungsfrist (Art. 50) morgen am 2. Dezember."
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Die Rechenleistung verlässt den Planeten: Nvidia und SpaceX bringen 72 GPUs in den Orbit, während Google die Suche selbst zum Agenten umbaut",
+      "summary": "Nvidia × SpaceX „Kyber Galaxy“ (Vera Rubin NVL72, 72 GPUs/36 CPUs im All, Start 2027) · Nvidia GTC DC: Nemotron-4-Agentenmodelle + OpenShell + 200.000 GPUs für Israel · Google will Search zum persönlichen Agenten machen (2027) + offenes CellGemma für die Krebsforschung · OpenAI beansprucht Matrix-Mathe-Durchbruch (ω = 2,25) · Ai2 DR Tulu 2 schlägt offen 10× größere Modelle · Apple wirft OpenAI Diebstahl von 481 Geschäftsgeheimnissen vor · EU-Art.-50-Kennzeichnungsfrist heute in Kraft · Claude Code v2.1.334"
     }
   ]
 }
