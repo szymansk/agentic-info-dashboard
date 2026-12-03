@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T06:15:27+00:00",
+  "last_updated": "2026-12-03T12:03:25+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -130,7 +130,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -182,6 +182,18 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "rQktQuQajV0",
+      "title": "Claude's Cryptography AI: Things Got Out of Control",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-03T09:52:34+00:00",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "thumbnail": "https://img.youtube.com/vi/rQktQuQajV0/mqdefault.jpg",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://githu"
+    },
     {
       "video_id": "xIISDN1iFe8",
       "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
@@ -316,7 +328,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -769,18 +781,6 @@
       "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
       "thumbnail": "https://img.youtube.com/vi/JDsFHmq9hlA/mqdefault.jpg",
       "description": "What we* make of this moment, will make this moment.\n\n*a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and million"
-    },
-    {
-      "video_id": "Cy7Wz6Z4TWU",
-      "title": "DeepMind Just Released The Best Thing AI Ever Did",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-11-19T09:26:19+00:00",
-      "url": "https://www.youtube.com/watch?v=Cy7Wz6Z4TWU",
-      "thumbnail": "https://img.youtube.com/vi/Cy7Wz6Z4TWU/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The DeepMind AlphaGenome paper is available here:\nhttps://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
     }
   ],
   "stats": {
