@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T12:02:10+00:00",
+  "last_updated": "2026-12-03T05:02:25+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,21 +116,21 @@
   ],
   "featured": [
     {
-      "video_id": "45YGVZc8Rp4",
-      "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
+      "video_id": "4WYkWDsXSRI",
+      "title": "One more round of ideas | OpenAI at AWS re:Invent",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-02T02:22:32+00:00",
-      "url": "https://www.youtube.com/shorts/45YGVZc8Rp4",
-      "thumbnail": "https://img.youtube.com/vi/45YGVZc8Rp4/mqdefault.jpg",
-      "description": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/",
+      "published": "2026-12-03T02:47:25+00:00",
+      "url": "https://www.youtube.com/shorts/4WYkWDsXSRI",
+      "thumbnail": "https://img.youtube.com/vi/4WYkWDsXSRI/mqdefault.jpg",
+      "description": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/",
       "why": ""
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -183,6 +183,102 @@
   ],
   "recent": [
     {
+      "video_id": "4WYkWDsXSRI",
+      "title": "One more round of ideas | OpenAI at AWS re:Invent",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-03T02:47:25+00:00",
+      "url": "https://www.youtube.com/shorts/4WYkWDsXSRI",
+      "thumbnail": "https://img.youtube.com/vi/4WYkWDsXSRI/mqdefault.jpg",
+      "description": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/"
+    },
+    {
+      "video_id": "BNzSfo-hEck",
+      "title": "He Egged Waymo 30 Times (And Got Away With It)",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-03T01:29:40+00:00",
+      "url": "https://www.youtube.com/shorts/BNzSfo-hEck",
+      "thumbnail": "https://img.youtube.com/vi/BNzSfo-hEck/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "RF7Tv4AF4tU",
+      "title": "Building Pico Cam with Codex",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-03T01:06:40+00:00",
+      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
+      "thumbnail": "https://img.youtube.com/vi/RF7Tv4AF4tU/mqdefault.jpg",
+      "description": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks "
+    },
+    {
+      "video_id": "oAZtaKR4Ws4",
+      "title": "Inside Quadrillion’s “research lab in a box”",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-02T23:49:37+00:00",
+      "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
+      "thumbnail": "https://img.youtube.com/vi/oAZtaKR4Ws4/mqdefault.jpg",
+      "description": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide wha"
+    },
+    {
+      "video_id": "NXDwvNO4_HI",
+      "title": "Unleash your creativity with Codex",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-02T20:42:54+00:00",
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+      "thumbnail": "https://img.youtube.com/vi/NXDwvNO4_HI/mqdefault.jpg",
+      "description": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. \n\nIn this conversation with Romain Huet, Head of DX at OpenAI, Chad sha"
+    },
+    {
+      "video_id": "psqFjxfPap0",
+      "title": "Meet your dot in ChatGPT | Will",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-02T20:17:07+00:00",
+      "url": "https://www.youtube.com/watch?v=psqFjxfPap0",
+      "thumbnail": "https://img.youtube.com/vi/psqFjxfPap0/mqdefault.jpg",
+      "description": "Will’s dot takes on software builds and code reviews, helping him bring ideas to life without spending his whole day at a screen."
+    },
+    {
+      "video_id": "_uakNjlJ718",
+      "title": "Did AI just crack the 49 year old math that secures the internet?",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-12-02T19:53:19+00:00",
+      "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+      "thumbnail": "https://img.youtube.com/vi/_uakNjlJ718/mqdefault.jpg",
+      "description": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description\n\nThe internet spent last weekend convinced Ant"
+    },
+    {
+      "video_id": "TO9VUcgRbj8",
+      "title": "Add voice without rebuilding the whole pipeline | Andrew Ng #deeplearningai #aiagents #vocalbridge",
+      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+      "channel_name": "DeepLearningAI",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-02T17:51:58+00:00",
+      "url": "https://www.youtube.com/shorts/TO9VUcgRbj8",
+      "thumbnail": "https://img.youtube.com/vi/TO9VUcgRbj8/mqdefault.jpg",
+      "description": "Adding voice to an AI app used to mean rebuilding the whole pipeline. \nAndrew Ng explains how @VocalBridgeAI  makes it easier to add voice to an application you’ve already built.\n\nIn Voice for AI Agents and Applications, Ashwyn Sharma teach"
+    },
+    {
       "video_id": "qDpU-JsDfz4",
       "title": "DeepMind Just Showed Us What AI Was Made For",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -193,18 +289,6 @@
       "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
       "thumbnail": "https://img.youtube.com/vi/qDpU-JsDfz4/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who mak"
-    },
-    {
-      "video_id": "45YGVZc8Rp4",
-      "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-02T02:22:32+00:00",
-      "url": "https://www.youtube.com/shorts/45YGVZc8Rp4",
-      "thumbnail": "https://img.youtube.com/vi/45YGVZc8Rp4/mqdefault.jpg",
-      "description": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/"
     },
     {
       "video_id": "87tHKfFoLoA",
@@ -219,20 +303,8 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "LmvFi7__9fc",
-      "title": "Codex Cloud Updates",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-01T21:29:07+00:00",
-      "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
-      "thumbnail": "https://img.youtube.com/vi/LmvFi7__9fc/mqdefault.jpg",
-      "description": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH.\n\nStart in the Default environment without a repo, or create an environ"
-    },
-    {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -265,42 +337,6 @@
       "url": "https://www.youtube.com/watch?v=ez4UG_tOltM",
       "thumbnail": "https://img.youtube.com/vi/ez4UG_tOltM/mqdefault.jpg",
       "description": "This video is sponsored by JetBrains. Try Kotlin for free: https://kotl.in/gi1697\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwa"
-    },
-    {
-      "video_id": "rpBDJkxxut8",
-      "title": "Inside Quadrillion’s “research lab in a box”",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-01T20:14:44+00:00",
-      "url": "https://www.youtube.com/watch?v=rpBDJkxxut8",
-      "thumbnail": "https://img.youtube.com/vi/rpBDJkxxut8/mqdefault.jpg",
-      "description": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide wha"
-    },
-    {
-      "video_id": "rO0NibB0lS4",
-      "title": "Hello from AWS re:Invent 👋",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-01T19:33:32+00:00",
-      "url": "https://www.youtube.com/shorts/rO0NibB0lS4",
-      "thumbnail": "https://img.youtube.com/vi/rO0NibB0lS4/mqdefault.jpg",
-      "description": "A little of what we’ve been up to at AWS re:Invent. Come see us at booth #1012. \n\nhttps://openai.com/events/aws-reinvent/"
-    },
-    {
-      "video_id": "JlOGuapN_5k",
-      "title": "Cooking with Codex: Ep. 2",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-01T19:24:18+00:00",
-      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
-      "thumbnail": "https://img.youtube.com/vi/JlOGuapN_5k/mqdefault.jpg",
-      "description": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove.\n\nAlso covered: creating GIFs with ChatGPT Images 2.6, classifying text "
     },
     {
       "video_id": "2Dn7iRX1S5U",
@@ -360,18 +396,6 @@
       "published": "2026-12-01T06:25:22+00:00",
       "url": "https://www.youtube.com/shorts/FRlLriqpwuo",
       "thumbnail": "https://img.youtube.com/vi/FRlLriqpwuo/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "aCV-e2n2SZ8",
-      "title": "Would Microsoft Give an AI a Retirement Interview?",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-01T01:11:56+00:00",
-      "url": "https://www.youtube.com/shorts/aCV-e2n2SZ8",
-      "thumbnail": "https://img.youtube.com/vi/aCV-e2n2SZ8/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
@@ -663,18 +687,6 @@
       "description": "Tony Xu, co-founder and CEO of DoorDash, on the Stanford football Saturday that became a company value.\n\nIt was the fall of 2013, shortly after Xu and three fellow Stanford students started the company. Refunding every customer that night t"
     },
     {
-      "video_id": "rMaMe32qQkA",
-      "title": "If you’ve deployed anything since 2015, I have bad news...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-11-20T19:49:02+00:00",
-      "url": "https://www.youtube.com/watch?v=rMaMe32qQkA",
-      "thumbnail": "https://img.youtube.com/vi/rMaMe32qQkA/mqdefault.jpg",
-      "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-1\n\nHackers hijacked 178 major websites through Optimize"
-    },
-    {
       "video_id": "TtOoLanFzGw",
       "title": "Why AI Has DHH Working 16-Hour Days",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -769,58 +781,10 @@
       "url": "https://www.youtube.com/watch?v=Cy7Wz6Z4TWU",
       "thumbnail": "https://img.youtube.com/vi/Cy7Wz6Z4TWU/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The DeepMind AlphaGenome paper is available here:\nhttps://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
-    },
-    {
-      "video_id": "v1X9Fqs5a14",
-      "title": "GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money | Lex Fridman Podcast #505",
-      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
-      "channel_name": "Lex Fridman",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-11-19T03:15:09+00:00",
-      "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
-      "thumbnail": "https://img.youtube.com/vi/v1X9Fqs5a14/mqdefault.jpg",
-      "description": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run t"
-    },
-    {
-      "video_id": "pVc6KkjeCfU",
-      "title": "Behind the scenes with Genie 4",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-11-18T18:12:24+00:00",
-      "url": "https://www.youtube.com/watch?v=pVc6KkjeCfU",
-      "thumbnail": "https://img.youtube.com/vi/pVc6KkjeCfU/mqdefault.jpg",
-      "description": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. \n\nInstead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Proje"
-    },
-    {
-      "video_id": "EDp4IoAUsXY",
-      "title": "Introducing the new Project Genie, powered by Genie 4",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-11-18T18:12:21+00:00",
-      "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
-      "thumbnail": "https://img.youtube.com/vi/EDp4IoAUsXY/mqdefault.jpg",
-      "description": "Step inside your imagination with Project Genie, now powered by Google DeepMind’s most realistic and interactive world model yet, Genie 4.\n\nProject Genie brings our most advanced world and multimodal models together with Gemini so you can t"
-    },
-    {
-      "video_id": "yvFC-X0pAZY",
-      "title": "Why agents repeat their mistakes #deeplearningai #aiagents #oracle",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-18T14:16:16+00:00",
-      "url": "https://www.youtube.com/shorts/yvFC-X0pAZY",
-      "thumbnail": "https://img.youtube.com/vi/yvFC-X0pAZY/mqdefault.jpg",
-      "description": "Why do AI agents keep making the same mistakes?\n\nMost carry nothing forward between sessions. A coding agent that spends 10 minutes fixing an error today starts from scratch tomorrow. Adaptive agents remember the fix and skip the mistake ne"
     }
   ],
   "stats": {
-    "total_videos": 53,
+    "total_videos": 50,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
