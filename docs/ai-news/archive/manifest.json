@@ -609,9 +609,15 @@
     },
     {
       "date": "2026-12-02",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-02.html",
       "headline": "Die Rechenleistung verlässt den Planeten: Nvidia und SpaceX bringen 72 GPUs in den Orbit, während Google die Suche selbst zum Agenten umbaut",
       "summary": "Nvidia × SpaceX „Kyber Galaxy“ (Vera Rubin NVL72, 72 GPUs/36 CPUs im All, Start 2027) · Nvidia GTC DC: Nemotron-4-Agentenmodelle + OpenShell + 200.000 GPUs für Israel · Google will Search zum persönlichen Agenten machen (2027) + offenes CellGemma für die Krebsforschung · OpenAI beansprucht Matrix-Mathe-Durchbruch (ω = 2,25) · Ai2 DR Tulu 2 schlägt offen 10× größere Modelle · Apple wirft OpenAI Diebstahl von 481 Geschäftsgeheimnissen vor · EU-Art.-50-Kennzeichnungsfrist heute in Kraft · Claude Code v2.1.334"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "re:Invent gehört den Agenten: AWS baut die Cloud um sie herum, stellt mit Ergo ein eigenes offenes Modell neben Claude — und lässt Claude in die Rechenzentren der Kunden ziehen",
+      "summary": "AWS re:Invent 2026 (Garman-Keynote 1.12.): Agenten als neue „Superuser“, Governance-Schicht Greenlight + IAM-für-Agenten + Assurance · Amazon Ergo — US-amerikanisches offenes 1,1-Bio.-MoE für agentisches Coding ($1/$3, 400+ Tok/s auf Trainium3SR), Amazon beansprucht 3,5× vor Claude Opus 5.5 · Claude Opus/Sonnet/Haiku on-premises via AWS AI Factories + Claude Managed Agents (Preview) + GPT-6 auf Bedrock — AWS hedged über alle Frontier-Modelle · Agenten in regulierten Branchen entfachen die Cloud-Vertrauens-Debatte · Trainium4 H2/2027 · Eon $250 Mio. @ $7 Mrd. · Claude Code v2.1.335"
     }
   ]
 }

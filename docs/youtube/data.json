@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T05:02:25+00:00",
+  "last_updated": "2026-12-03T06:15:27+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -130,7 +130,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -182,6 +182,18 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "xIISDN1iFe8",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-03T05:33:11+00:00",
+      "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
+      "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
+      "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
+    },
     {
       "video_id": "4WYkWDsXSRI",
       "title": "One more round of ideas | OpenAI at AWS re:Invent",
@@ -304,7 +316,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -433,18 +445,6 @@
       "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
       "thumbnail": "https://img.youtube.com/vi/Me_NU5PI8Vk/mqdefault.jpg",
       "description": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/\n\nGTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive "
-    },
-    {
-      "video_id": "xIISDN1iFe8",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-30T19:17:07+00:00",
-      "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
-      "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
     },
     {
       "video_id": "mjCzwfAA7uo",

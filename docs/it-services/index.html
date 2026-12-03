@@ -455,7 +455,7 @@
   .tooltip-target { border-bottom: 1px dotted var(--muted); cursor: help; }
 </style>
 </head>
-<body data-snapshot-date="2026-12-02" data-snapshot-mode="live">
+<body data-snapshot-date="2026-12-03" data-snapshot-mode="live">
 
 <div class="wrap">
 
@@ -1085,6 +1085,41 @@
         </div>
       </article>
 
+      <article class="event" data-cat="AI-Tools" data-date="2026-12-01" data-crit="9">
+        <div class="ev-head">
+          <span class="ev-cat">AI-Tools</span>
+          <span class="ev-crit">
+            <span class="crit-bar"><span style="width:90%"></span></span>
+            <span class="crit-num">9</span>
+          </span>
+        </div>
+        <div class="ev-date">01.&ndash;02. Dez 2026 &middot; AWS re:Invent / Anthropic</div>
+        <h3>Daten-souver&auml;ne Agenten werden GA-reif &mdash; Claude l&auml;uft on-premises, AWS zieht eine Governance-Schicht ein</h3>
+        <p>
+          Auf der <b>re:Invent</b> bringen <b>AWS</b> und <b>Anthropic</b> <b>Claude Opus/Sonnet/Haiku
+          on-premises</b>: &uuml;ber die <b>AWS AI Factories</b> l&auml;uft Claude im eigenen Rechenzentrum
+          des Kunden (AWS betreibt die Hardware), <b>Prompts und Ausgaben verlassen das Haus nicht</b>;
+          dazu <b>Claude Managed Agents f&uuml;r Bedrock</b> (Preview). Parallel zieht AWS eine
+          Governance-Schicht ein: <b>Greenlight</b> (unver&auml;nderliche Regeln), <b>IAM f&uuml;r Agenten</b>
+          (eigene Identit&auml;t pro Agent) und <b>Assurance</b> (Audit-Trails). Vorbehalt: Anthropics
+          Safeguards decken die Managed-Agents-Sessions derzeit noch nicht ab.
+        </p>
+        <div class="ev-take">
+          <b>F&uuml;r uns:</b>
+          <span>Das ist die konkrete Antwort auf die Datenresidenz-Frage, die Agenten-Projekte in
+          regulierten DACH-Branchen (Banking, Versicherung, &Ouml;V, Gesundheit) bisher blockiert hat.
+          Billbar: AI-Factory-Aufbau und -Betrieb, Datenresidenz-Nachweis, Agenten-Identit&auml;ten plus
+          Audit- und Eskalations-Architektur &mdash; ein mehrj&auml;hriges Integrationsprojekt, genau unsere
+          Gr&ouml;&szlig;enklasse. Zwei N&uuml;chternheiten: Der Safeguard-Schirm deckt die Managed-Agents-Preview
+          noch nicht ab, die Absicherung muss von uns kommen; und tiefe Hyperscaler-Verzahnung
+          verlangt eine ehrliche Exit-Options-Story, sonst verkauft man nur Lock-in.</span>
+        </div>
+        <div class="ev-sources">
+          <span class="srcs-label">Quellen</span>
+          <a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents" target="_blank" rel="noreferrer">aboutamazon.com</a><a href="https://tbreak.com/aws-ai-factories-claude-on-premises-anthropic/" target="_blank" rel="noreferrer">tbreak.com</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 03.12.</a>
+        </div>
+      </article>
+
       <article class="event" data-cat="Kunden" data-date="2026-11-20" data-crit="8">
         <div class="ev-head">
           <span class="ev-cat">Kunden</span>
@@ -1116,41 +1151,6 @@
         <div class="ev-sources">
           <span class="srcs-label">Quellen</span>
           <a href="https://www.computerwoche.de/article/4225878/ki-agenten-viel-aufwand-noch-wenig-ertrag.html" target="_blank" rel="noreferrer">computerwoche.de</a><a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-november-18-2026" target="_blank" rel="noreferrer">aiagentsdirectory.com</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 21.11.</a>
-        </div>
-      </article>
-
-      <article class="event" data-cat="AI-Tools" data-date="2026-11-13" data-crit="8">
-        <div class="ev-head">
-          <span class="ev-cat">AI-Tools</span>
-          <span class="ev-crit">
-            <span class="crit-bar"><span style="width:80%"></span></span>
-            <span class="crit-num">8</span>
-          </span>
-        </div>
-        <div class="ev-date">13. Nov 2026 · Anthropic / OpenAI</div>
-        <h3>Souveräne Agenten werden Produkt — Claude Managed Agents gehen self-hosted</h3>
-        <p>
-          <b>Anthropic</b> öffnet eine <b>self-hosted</b> Variante der <b>Claude Managed Agents</b>
-          in Private Beta: Unternehmen lassen Agenten auf <b>eigenen Servern</b> laufen, speichern
-          die Session-Historie dort und steuern, wohin die Claude-Anfragen überhaupt geschickt
-          werden — eine direkte Antwort auf Datenresidenz und Nachvollziehbarkeit. Parallel macht
-          <b>OpenAI</b> mit <b>Daybreak Red Team</b> und <b>Defense Factory</b> das automatisierte
-          Prüfen und Patchen von Agenten-Anwendungen zum Produkt. Die Reifefrage verschiebt sich
-          vom „Was kann der Agent?" zum „Wo läuft er und wer auditiert ihn?".
-        </p>
-        <div class="ev-take">
-          <b>Für uns:</b>
-          <span>Self-hosted Managed Agents sind das Argument, das Agenten-Projekte in Banken,
-          Versicherung, Gesundheit und ÖV überhaupt anschlussfähig macht — unsere
-          Branchenschwerpunkte. Billbar: souveränes On-Prem-Deployment, Datenresidenz- und
-          Audit-Architektur von Tag eins, plus Red-Teaming/Schwachstellen-Prüfung (Daybreak-artig)
-          früh in die Agenten-Pipeline. Wer datensouveräne Agenten beherrscht, hat im DACH-Markt
-          einen Hebel, den reine Modell-Anbindung nie bietet — und er zahlt direkt auf die
-          EU-AI-Act-Pflichten ein.</span>
-        </div>
-        <div class="ev-sources">
-          <span class="srcs-label">Quellen</span>
-          <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-13-2026/" target="_blank" rel="noreferrer">theneuron.ai</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 14.11.</a>
         </div>
       </article>
 
@@ -1288,7 +1288,7 @@
   </section>
 
   <footer class="bottom">
-    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-02</code></div>
+    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-03</code></div>
     <div>📊 <a href="/agentic-info-dashboard/">zur Übersicht</a></div>
   </footer>
 
