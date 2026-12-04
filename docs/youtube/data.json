@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:15:26+00:00",
+  "last_updated": "2026-12-04T12:02:42+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "Rfe_6ItDEiI",
-      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+      "video_id": "la8wDFOcAbM",
+      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T03:46:51+00:00",
-      "url": "https://www.youtube.com/shorts/Rfe_6ItDEiI",
-      "thumbnail": "https://img.youtube.com/vi/Rfe_6ItDEiI/mqdefault.jpg",
-      "description": "A little learning, a lot of building.\n\nhttps://openai.com/events/aws-reinvent/",
+      "published": "2026-12-04T07:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+      "thumbnail": "https://img.youtube.com/vi/la8wDFOcAbM/mqdefault.jpg",
+      "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to cho",
       "why": ""
     },
     {
@@ -143,7 +143,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Danger of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -157,64 +157,76 @@
   ],
   "recent": [
     {
-      "video_id": "Rfe_6ItDEiI",
-      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+      "video_id": "la8wDFOcAbM",
+      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T03:46:51+00:00",
-      "url": "https://www.youtube.com/shorts/Rfe_6ItDEiI",
-      "thumbnail": "https://img.youtube.com/vi/Rfe_6ItDEiI/mqdefault.jpg",
-      "description": "A little learning, a lot of building.\n\nhttps://openai.com/events/aws-reinvent/"
+      "published": "2026-12-04T07:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+      "thumbnail": "https://img.youtube.com/vi/la8wDFOcAbM/mqdefault.jpg",
+      "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to cho"
     },
     {
-      "video_id": "1Wg2EFB9hvs",
-      "title": "Built-in delegation with Decisions",
+      "video_id": "Y0TCFh57s2A",
+      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T02:50:36+00:00",
-      "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
-      "thumbnail": "https://img.youtube.com/vi/1Wg2EFB9hvs/mqdefault.jpg",
-      "description": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how to configure delegation. We’ll also explore Decisions triggers, which can monitor"
+      "published": "2026-12-04T07:00:26+00:00",
+      "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
+      "thumbnail": "https://img.youtube.com/vi/Y0TCFh57s2A/mqdefault.jpg",
+      "description": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we "
     },
     {
-      "video_id": "KaJxrRVUeDE",
-      "title": "Built-in delegation with Responses",
+      "video_id": "7WAElql7uJM",
+      "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T02:50:36+00:00",
-      "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
-      "thumbnail": "https://img.youtube.com/vi/KaJxrRVUeDE/mqdefault.jpg",
-      "description": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegation, then configure the Responses integration and follow a request through the ba"
+      "published": "2026-12-04T07:00:15+00:00",
+      "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
+      "thumbnail": "https://img.youtube.com/vi/7WAElql7uJM/mqdefault.jpg",
+      "description": "So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a comic book portrait of yourself. We’ll show you how to get started with the OpenAI "
     },
     {
-      "video_id": "Sxn7LP2ijrg",
-      "title": "Evaluating GPT-Live",
+      "video_id": "rjs6HzIq_xc",
+      "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T02:50:36+00:00",
-      "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
-      "thumbnail": "https://img.youtube.com/vi/Sxn7LP2ijrg/mqdefault.jpg",
-      "description": "In this final lesson, we’ll learn how to evaluate GPT-Live performance along two axes, conversation quality and task completion. We’ll look at which metrics to use and how to choose test scenarios, then use the Crawl, Walk, and Run framewor"
+      "published": "2026-12-04T07:00:12+00:00",
+      "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+      "thumbnail": "https://img.youtube.com/vi/rjs6HzIq_xc/mqdefault.jpg",
+      "description": "You can call your dot to make changes to a Site while you’re on the go. We try it with a Site for booking courts and ask to see how it would look in dark mode. If you’d like to see the before and after every time, we’ll show you how to add "
     },
     {
-      "video_id": "_ilyEipQSSA",
-      "title": "Client delegation",
+      "video_id": "tivikEpFTIY",
+      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T02:50:36+00:00",
-      "url": "https://www.youtube.com/watch?v=_ilyEipQSSA",
-      "thumbnail": "https://img.youtube.com/vi/_ilyEipQSSA/mqdefault.jpg",
-      "description": "In this lesson, we’ll use client delegation to control what context is sent to the backend and what results are passed back to GPT-Live. We’ll see how our application handles delegation requests and sends updates as the backend works.\n\n00:0"
+      "published": "2026-12-04T07:00:10+00:00",
+      "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
+      "thumbnail": "https://img.youtube.com/vi/tivikEpFTIY/mqdefault.jpg",
+      "description": "In this series, we share a few tips for building with ChatGPT Sites. You don’t have to be a developer to get started. In this first episode, we build an app to plan and log our runs. One tip: ask ChatGPT to show you three layouts before it "
+    },
+    {
+      "video_id": "2Dn7iRX1S5U",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-04T06:43:24+00:00",
+      "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
+      "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
+      "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
     },
     {
       "video_id": "yetJtXkN96M",
@@ -386,7 +398,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Danger of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -395,18 +407,6 @@
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "thumbnail": "https://img.youtube.com/vi/69lmLakvDdE/mqdefault.jpg",
       "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Che"
-    },
-    {
-      "video_id": "2Dn7iRX1S5U",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-01T19:15:58+00:00",
-      "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
-      "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
     },
     {
       "video_id": "OMJP67YRNXc",
