@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T12:03:25+00:00",
+  "last_updated": "2026-12-04T05:01:13+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,21 +116,34 @@
   ],
   "featured": [
     {
-      "video_id": "4WYkWDsXSRI",
-      "title": "One more round of ideas | OpenAI at AWS re:Invent",
+      "video_id": "Rfe_6ItDEiI",
+      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-03T02:47:25+00:00",
-      "url": "https://www.youtube.com/shorts/4WYkWDsXSRI",
-      "thumbnail": "https://img.youtube.com/vi/4WYkWDsXSRI/mqdefault.jpg",
-      "description": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/",
+      "published": "2026-12-04T03:46:51+00:00",
+      "url": "https://www.youtube.com/shorts/Rfe_6ItDEiI",
+      "thumbnail": "https://img.youtube.com/vi/Rfe_6ItDEiI/mqdefault.jpg",
+      "description": "A little learning, a lot of building.\n\nhttps://openai.com/events/aws-reinvent/",
+      "why": ""
+    },
+    {
+      "video_id": "XIuZWuY_MB0",
+      "title": "AI, jobs and the future of the economy",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-03T18:09:58+00:00",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "thumbnail": "https://img.youtube.com/vi/XIuZWuY_MB0/mqdefault.jpg",
+      "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers",
       "why": ""
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -140,51 +153,156 @@
       "thumbnail": "https://img.youtube.com/vi/69lmLakvDdE/mqdefault.jpg",
       "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Che",
       "why": ""
-    },
-    {
-      "video_id": "OMJP67YRNXc",
-      "title": "CellGemma: Simulating how cells respond to drugs",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-01T17:05:42+00:00",
-      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
-      "thumbnail": "https://img.youtube.com/vi/OMJP67YRNXc/mqdefault.jpg",
-      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months",
-      "why": ""
-    },
-    {
-      "video_id": "sof3vW4mHTs",
-      "title": "The making of Anthropic",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-19T21:03:23+00:00",
-      "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-      "thumbnail": "https://img.youtube.com/vi/sof3vW4mHTs/mqdefault.jpg",
-      "description": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead. \n\nTold by Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Chris Olah.",
-      "why": ""
-    },
-    {
-      "video_id": "KGA7B_c_S4s",
-      "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-11-19T20:03:10+00:00",
-      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
-      "thumbnail": "https://img.youtube.com/vi/KGA7B_c_S4s/mqdefault.jpg",
-      "description": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent RSI. And even all t",
-      "why": ""
     }
   ],
   "recent": [
     {
+      "video_id": "Rfe_6ItDEiI",
+      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T03:46:51+00:00",
+      "url": "https://www.youtube.com/shorts/Rfe_6ItDEiI",
+      "thumbnail": "https://img.youtube.com/vi/Rfe_6ItDEiI/mqdefault.jpg",
+      "description": "A little learning, a lot of building.\n\nhttps://openai.com/events/aws-reinvent/"
+    },
+    {
+      "video_id": "1Wg2EFB9hvs",
+      "title": "Built-in delegation with Decisions",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T02:50:36+00:00",
+      "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
+      "thumbnail": "https://img.youtube.com/vi/1Wg2EFB9hvs/mqdefault.jpg",
+      "description": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how to configure delegation. We’ll also explore Decisions triggers, which can monitor"
+    },
+    {
+      "video_id": "KaJxrRVUeDE",
+      "title": "Built-in delegation with Responses",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T02:50:36+00:00",
+      "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
+      "thumbnail": "https://img.youtube.com/vi/KaJxrRVUeDE/mqdefault.jpg",
+      "description": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegation, then configure the Responses integration and follow a request through the ba"
+    },
+    {
+      "video_id": "Sxn7LP2ijrg",
+      "title": "Evaluating GPT-Live",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T02:50:36+00:00",
+      "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
+      "thumbnail": "https://img.youtube.com/vi/Sxn7LP2ijrg/mqdefault.jpg",
+      "description": "In this final lesson, we’ll learn how to evaluate GPT-Live performance along two axes, conversation quality and task completion. We’ll look at which metrics to use and how to choose test scenarios, then use the Crawl, Walk, and Run framewor"
+    },
+    {
+      "video_id": "_ilyEipQSSA",
+      "title": "Client delegation",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T02:50:36+00:00",
+      "url": "https://www.youtube.com/watch?v=_ilyEipQSSA",
+      "thumbnail": "https://img.youtube.com/vi/_ilyEipQSSA/mqdefault.jpg",
+      "description": "In this lesson, we’ll use client delegation to control what context is sent to the backend and what results are passed back to GPT-Live. We’ll see how our application handles delegation requests and sends updates as the backend works.\n\n00:0"
+    },
+    {
+      "video_id": "yetJtXkN96M",
+      "title": "Everything You Need to Know About the “Emergency” AI Situation",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-04T02:28:38+00:00",
+      "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
+      "thumbnail": "https://img.youtube.com/vi/yetJtXkN96M/mqdefault.jpg",
+      "description": "Thanks to Grok Bot for sponsoring this video. Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=matthew-berman-integration-2\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwa"
+    },
+    {
+      "video_id": "2xWJLszSXc0",
+      "title": "Google’s AI might change how EVERY company runs",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-03T19:25:42+00:00",
+      "url": "https://www.youtube.com/shorts/2xWJLszSXc0",
+      "thumbnail": "https://img.youtube.com/vi/2xWJLszSXc0/mqdefault.jpg",
+      "description": "Gemini is also available for businesses, and it can take on tasks for your team as an AI agent and I had early access. #GoogleCloudPartner\n\nGive it one prompt and it builds its own team of AI agents to get the work done. Decks, spreadsheets"
+    },
+    {
+      "video_id": "XIuZWuY_MB0",
+      "title": "AI, jobs and the future of the economy",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-03T18:09:58+00:00",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "thumbnail": "https://img.youtube.com/vi/XIuZWuY_MB0/mqdefault.jpg",
+      "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers"
+    },
+    {
+      "video_id": "7M8ugrWxm2A",
+      "title": "Fans Are Trying to Port GTA 6 to PC With AI",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-03T15:37:37+00:00",
+      "url": "https://www.youtube.com/shorts/7M8ugrWxm2A",
+      "thumbnail": "https://img.youtube.com/vi/7M8ugrWxm2A/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "2q3hhDDmgpQ",
+      "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-03T15:30:01+00:00",
+      "url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
+      "thumbnail": "https://img.youtube.com/vi/2q3hhDDmgpQ/mqdefault.jpg",
+      "description": "As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and more “Do we know what we’re looking at?”\n\na16z’s Olivia Moore sits down with Pangram co-founder and CEO Max Spero to discu"
+    },
+    {
+      "video_id": "yqXJsX9E5tk",
+      "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-03T14:38:22+00:00",
+      "url": "https://www.youtube.com/shorts/yqXJsX9E5tk",
+      "thumbnail": "https://img.youtube.com/vi/yqXJsX9E5tk/mqdefault.jpg",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
+    },
+    {
+      "video_id": "2xupbb_ULxg",
+      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-03T13:09:31+00:00",
+      "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+      "thumbnail": "https://img.youtube.com/vi/2xupbb_ULxg/mqdefault.jpg",
+      "description": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London. \n\nVisualisations at 7m"
+    },
+    {
       "video_id": "rQktQuQajV0",
-      "title": "Claude's Cryptography AI: Things Got Out of Control",
+      "title": "Claude’s New Discovery Is Not What You Think",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "channel_name": "Two Minute Papers",
       "category": "researcher",
@@ -207,18 +325,6 @@
       "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
     },
     {
-      "video_id": "4WYkWDsXSRI",
-      "title": "One more round of ideas | OpenAI at AWS re:Invent",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-03T02:47:25+00:00",
-      "url": "https://www.youtube.com/shorts/4WYkWDsXSRI",
-      "thumbnail": "https://img.youtube.com/vi/4WYkWDsXSRI/mqdefault.jpg",
-      "description": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent.\n\nhttps://openai.com/events/aws-reinvent/"
-    },
-    {
       "video_id": "BNzSfo-hEck",
       "title": "He Egged Waymo 30 Times (And Got Away With It)",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -229,54 +335,6 @@
       "url": "https://www.youtube.com/shorts/BNzSfo-hEck",
       "thumbnail": "https://img.youtube.com/vi/BNzSfo-hEck/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "RF7Tv4AF4tU",
-      "title": "Building Pico Cam with Codex",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-03T01:06:40+00:00",
-      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-      "thumbnail": "https://img.youtube.com/vi/RF7Tv4AF4tU/mqdefault.jpg",
-      "description": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks "
-    },
-    {
-      "video_id": "oAZtaKR4Ws4",
-      "title": "Inside Quadrillion’s “research lab in a box”",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-02T23:49:37+00:00",
-      "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
-      "thumbnail": "https://img.youtube.com/vi/oAZtaKR4Ws4/mqdefault.jpg",
-      "description": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide wha"
-    },
-    {
-      "video_id": "NXDwvNO4_HI",
-      "title": "Unleash your creativity with Codex",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-02T20:42:54+00:00",
-      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
-      "thumbnail": "https://img.youtube.com/vi/NXDwvNO4_HI/mqdefault.jpg",
-      "description": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. \n\nIn this conversation with Romain Huet, Head of DX at OpenAI, Chad sha"
-    },
-    {
-      "video_id": "psqFjxfPap0",
-      "title": "Meet your dot in ChatGPT | Will",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-02T20:17:07+00:00",
-      "url": "https://www.youtube.com/watch?v=psqFjxfPap0",
-      "thumbnail": "https://img.youtube.com/vi/psqFjxfPap0/mqdefault.jpg",
-      "description": "Will’s dot takes on software builds and code reviews, helping him bring ideas to life without spending his whole day at a screen."
     },
     {
       "video_id": "_uakNjlJ718",
@@ -328,7 +386,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -337,30 +395,6 @@
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "thumbnail": "https://img.youtube.com/vi/69lmLakvDdE/mqdefault.jpg",
       "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Che"
-    },
-    {
-      "video_id": "sEYpIkrFAUA",
-      "title": "Mustafa Suleyman Warns About the Next 6 to 18 Months of AI",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-01T20:46:17+00:00",
-      "url": "https://www.youtube.com/shorts/sEYpIkrFAUA",
-      "thumbnail": "https://img.youtube.com/vi/sEYpIkrFAUA/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "ez4UG_tOltM",
-      "title": "Anthropic emergency response council",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-01T20:26:51+00:00",
-      "url": "https://www.youtube.com/watch?v=ez4UG_tOltM",
-      "thumbnail": "https://img.youtube.com/vi/ez4UG_tOltM/mqdefault.jpg",
-      "description": "This video is sponsored by JetBrains. Try Kotlin for free: https://kotl.in/gi1697\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwa"
     },
     {
       "video_id": "2Dn7iRX1S5U",
@@ -400,7 +434,7 @@
     },
     {
       "video_id": "5SLCzk56hb8",
-      "title": "Why AI Could Help Players Build the Next Minecraft?",
+      "title": "How Spawn Uses Claude to Build Games and Run the Company",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
       "category": "industry",
@@ -409,18 +443,6 @@
       "url": "https://www.youtube.com/watch?v=5SLCzk56hb8",
       "thumbnail": "https://img.youtube.com/vi/5SLCzk56hb8/mqdefault.jpg",
       "description": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent.\n\nJ"
-    },
-    {
-      "video_id": "FRlLriqpwuo",
-      "title": "Why Mustafa Suleyman Doubts AI Is Conscious",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-01T06:25:22+00:00",
-      "url": "https://www.youtube.com/shorts/FRlLriqpwuo",
-      "thumbnail": "https://img.youtube.com/vi/FRlLriqpwuo/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
       "video_id": "2fslBcnoSJc",
@@ -444,7 +466,7 @@
       "published": "2026-11-30T21:30:49+00:00",
       "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "thumbnail": "https://img.youtube.com/vi/jDa0PE8k-5o/mqdefault.jpg",
-      "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
+      "description": "Artwork by Claire Vermillion, animations by Aaron Gostein\nPart of a series of monthly puzzlers: https://momath.org/mindbenders/"
     },
     {
       "video_id": "Me_NU5PI8Vk",
@@ -697,94 +719,10 @@
       "url": "https://www.youtube.com/shorts/_EFi5y_ULE4",
       "thumbnail": "https://img.youtube.com/vi/_EFi5y_ULE4/mqdefault.jpg",
       "description": "Tony Xu, co-founder and CEO of DoorDash, on the Stanford football Saturday that became a company value.\n\nIt was the fall of 2013, shortly after Xu and three fellow Stanford students started the company. Refunding every customer that night t"
-    },
-    {
-      "video_id": "TtOoLanFzGw",
-      "title": "Why AI Has DHH Working 16-Hour Days",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-20T15:39:04+00:00",
-      "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
-      "thumbnail": "https://img.youtube.com/vi/TtOoLanFzGw/mqdefault.jpg",
-      "description": "David Heinemeier Hansson thinks the agent era is reopening a window in computing that has been closed for decades: the chance to build a new operating system people actually want to use.\n\nDHH joins a16z General Partners Martin Casado and An"
-    },
-    {
-      "video_id": "sof3vW4mHTs",
-      "title": "The making of Anthropic",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-19T21:03:23+00:00",
-      "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-      "thumbnail": "https://img.youtube.com/vi/sof3vW4mHTs/mqdefault.jpg",
-      "description": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead. \n\nTold by Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Chris Olah."
-    },
-    {
-      "video_id": "KGA7B_c_S4s",
-      "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-11-19T20:03:10+00:00",
-      "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
-      "thumbnail": "https://img.youtube.com/vi/KGA7B_c_S4s/mqdefault.jpg",
-      "description": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent RSI. And even all t"
-    },
-    {
-      "video_id": "8cPAg4KEtNM",
-      "title": "Andrew Ng on adding voice to his daughter’s math quiz #deeplearningai #aiagents",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-19T20:00:20+00:00",
-      "url": "https://www.youtube.com/shorts/8cPAg4KEtNM",
-      "thumbnail": "https://img.youtube.com/vi/8cPAg4KEtNM/mqdefault.jpg",
-      "description": "How do you want people to feel when they use your app? A friendly spoken question and the chance to answer aloud can make a familiar activity feel more personal. Think about where that kind of exchange could fit in your own project.\nExplore"
-    },
-    {
-      "video_id": "FORdPIWOH5k",
-      "title": "Is Gemini our path to AGI?",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-11-19T19:58:06+00:00",
-      "url": "https://www.youtube.com/watch?v=FORdPIWOH5k",
-      "thumbnail": "https://img.youtube.com/vi/FORdPIWOH5k/mqdefault.jpg",
-      "description": "Seven years after their last conversation at Google DeepMind’s London office, Professor Hannah Fry reunites with Koray Kavukcuoglu, SVP at Google DeepMind and Chief AI Architect at Google. Back then, DeepMind was focused on specialized brea"
-    },
-    {
-      "video_id": "H2tmNDX9FnQ",
-      "title": "Full Course: AI Coding Workflows From Cloud to Local",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-19T18:02:34+00:00",
-      "url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
-      "thumbnail": "https://img.youtube.com/vi/H2tmNDX9FnQ/mqdefault.jpg",
-      "description": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in c"
-    },
-    {
-      "video_id": "JDsFHmq9hlA",
-      "title": "What we make of this moment, will make this moment.",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-19T15:02:49+00:00",
-      "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
-      "thumbnail": "https://img.youtube.com/vi/JDsFHmq9hlA/mqdefault.jpg",
-      "description": "What we* make of this moment, will make this moment.\n\n*a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and million"
     }
   ],
   "stats": {
-    "total_videos": 50,
+    "total_videos": 47,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
