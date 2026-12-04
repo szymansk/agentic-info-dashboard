@@ -615,9 +615,15 @@
     },
     {
       "date": "2026-12-03",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-03.html",
       "headline": "re:Invent gehört den Agenten: AWS baut die Cloud um sie herum, stellt mit Ergo ein eigenes offenes Modell neben Claude — und lässt Claude in die Rechenzentren der Kunden ziehen",
       "summary": "AWS re:Invent 2026 (Garman-Keynote 1.12.): Agenten als neue „Superuser“, Governance-Schicht Greenlight + IAM-für-Agenten + Assurance · Amazon Ergo — US-amerikanisches offenes 1,1-Bio.-MoE für agentisches Coding ($1/$3, 400+ Tok/s auf Trainium3SR), Amazon beansprucht 3,5× vor Claude Opus 5.5 · Claude Opus/Sonnet/Haiku on-premises via AWS AI Factories + Claude Managed Agents (Preview) + GPT-6 auf Bedrock — AWS hedged über alle Frontier-Modelle · Agenten in regulierten Branchen entfachen die Cloud-Vertrauens-Debatte · Trainium4 H2/2027 · Eon $250 Mio. @ $7 Mrd. · Claude Code v2.1.335"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Vom Demo zum Beweis: Berkeley lässt KI-Agenten echte Forschung schlagen — während OpenAI seine erste Agenten-Baukasten-Generation beerdigt und das Kapital in die Sicherungs-Schicht fließt",
+      "summary": "Berkeley FrontierCS 2: Agenten müssen 48 publizierte CS-Paper übertreffen (Kern-Code entfernt, 5 h) — Claude Opus 5.5 28/48 (58 %), Gemini 4 Carbon/Argon je 26, 16 Aufgaben löst keiner · OpenAI schaltet Agent Builder, Evals & /v1/prompts ab (30.11.) → Agents SDK/Promptfoo, Frist 15.12.; Persistent & Microsoft starten „Forward Deployed Engineering“ · Kapital in die Schicht unter den Modellen: Mint Security $35 Mio. Series A (Accel, Agenten-Sicherheit), Eon $250 Mio. @ $7 Mrd., GovAI $18 Mio. (Kommunal-Agenten) · Agenten erreichen Handgelenk & Posteingang: OpenAI „Dots“ weltweit, Claude auf der Apple Watch, Mirai lokal; Exa: Agenten überholen Menschen im Web-Anfragevolumen · Claude Code v2.1.336"
     }
   ]
 }
