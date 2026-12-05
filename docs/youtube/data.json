@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:02:42+00:00",
+  "last_updated": "2026-12-05T05:00:37+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,34 +116,34 @@
   ],
   "featured": [
     {
-      "video_id": "la8wDFOcAbM",
-      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+      "video_id": "v_8JKG3rwQc",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T07:00:38+00:00",
-      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
-      "thumbnail": "https://img.youtube.com/vi/la8wDFOcAbM/mqdefault.jpg",
-      "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to cho",
+      "published": "2026-12-04T22:31:42+00:00",
+      "url": "https://www.youtube.com/shorts/v_8JKG3rwQc",
+      "thumbnail": "https://img.youtube.com/vi/v_8JKG3rwQc/mqdefault.jpg",
+      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling ",
       "why": ""
     },
     {
-      "video_id": "XIuZWuY_MB0",
-      "title": "AI, jobs and the future of the economy",
+      "video_id": "3fdXzARBH3s",
+      "title": "How 1 photo can teach a robot a brand-new task",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
       "channel_name": "Google DeepMind",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-03T18:09:58+00:00",
-      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
-      "thumbnail": "https://img.youtube.com/vi/XIuZWuY_MB0/mqdefault.jpg",
-      "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers",
+      "published": "2026-12-04T14:51:39+00:00",
+      "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
+      "thumbnail": "https://img.youtube.com/vi/3fdXzARBH3s/mqdefault.jpg",
+      "description": "",
       "why": ""
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Danger of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -156,6 +156,114 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "v_8JKG3rwQc",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T22:31:42+00:00",
+      "url": "https://www.youtube.com/shorts/v_8JKG3rwQc",
+      "thumbnail": "https://img.youtube.com/vi/v_8JKG3rwQc/mqdefault.jpg",
+      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling "
+    },
+    {
+      "video_id": "HyOg_PdrvGg",
+      "title": "Getting started with dots",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T18:00:05+00:00",
+      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+      "thumbnail": "https://img.youtube.com/vi/HyOg_PdrvGg/mqdefault.jpg",
+      "description": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention.\n\nIn this video, we’ll show you how to set up and personalize your dot, con"
+    },
+    {
+      "video_id": "7qbCM2pCfy0",
+      "title": "This AI Tried to Say the Letter A 100 Times",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-04T17:51:15+00:00",
+      "url": "https://www.youtube.com/shorts/7qbCM2pCfy0",
+      "thumbnail": "https://img.youtube.com/vi/7qbCM2pCfy0/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "jB7dhzsucMs",
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-12-04T16:48:06+00:00",
+      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+      "thumbnail": "https://img.youtube.com/vi/jB7dhzsucMs/mqdefault.jpg",
+      "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alte"
+    },
+    {
+      "video_id": "82q_tzFR-BI",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T16:00:37+00:00",
+      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+      "thumbnail": "https://img.youtube.com/vi/82q_tzFR-BI/mqdefault.jpg",
+      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling "
+    },
+    {
+      "video_id": "vbLFDuAKZE0",
+      "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-04T15:30:02+00:00",
+      "url": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
+      "thumbnail": "https://img.youtube.com/vi/vbLFDuAKZE0/mqdefault.jpg",
+      "description": "Modern warfare requires missiles by the thousands, but many of today’s most capable systems were designed to be produced by the dozens. Covenant’s answer is Anthem: a long-range precision strike system designed from day one for mass product"
+    },
+    {
+      "video_id": "lu3m3ROlnfE",
+      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-04T15:00:05+00:00",
+      "url": "https://www.youtube.com/shorts/lu3m3ROlnfE",
+      "thumbnail": "https://img.youtube.com/vi/lu3m3ROlnfE/mqdefault.jpg",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
+    },
+    {
+      "video_id": "3fdXzARBH3s",
+      "title": "How 1 photo can teach a robot a brand-new task",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T14:51:39+00:00",
+      "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
+      "thumbnail": "https://img.youtube.com/vi/3fdXzARBH3s/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "2EJh6l_JXss",
+      "title": "The Math that Protects Your Data - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-04T13:00:12+00:00",
+      "url": "https://www.youtube.com/shorts/2EJh6l_JXss",
+      "thumbnail": "https://img.youtube.com/vi/2EJh6l_JXss/mqdefault.jpg",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
+    },
     {
       "video_id": "la8wDFOcAbM",
       "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
@@ -179,42 +287,6 @@
       "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
       "thumbnail": "https://img.youtube.com/vi/Y0TCFh57s2A/mqdefault.jpg",
       "description": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we "
-    },
-    {
-      "video_id": "7WAElql7uJM",
-      "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T07:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
-      "thumbnail": "https://img.youtube.com/vi/7WAElql7uJM/mqdefault.jpg",
-      "description": "So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a comic book portrait of yourself. We’ll show you how to get started with the OpenAI "
-    },
-    {
-      "video_id": "rjs6HzIq_xc",
-      "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T07:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
-      "thumbnail": "https://img.youtube.com/vi/rjs6HzIq_xc/mqdefault.jpg",
-      "description": "You can call your dot to make changes to a Site while you’re on the go. We try it with a Site for booking courts and ask to see how it would look in dark mode. If you’d like to see the before and after every time, we’ll show you how to add "
-    },
-    {
-      "video_id": "tivikEpFTIY",
-      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T07:00:10+00:00",
-      "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
-      "thumbnail": "https://img.youtube.com/vi/tivikEpFTIY/mqdefault.jpg",
-      "description": "In this series, we share a few tips for building with ChatGPT Sites. You don’t have to be a developer to get started. In this first episode, we build an app to plan and log our runs. One tip: ask ChatGPT to show you three layouts before it "
     },
     {
       "video_id": "2Dn7iRX1S5U",
@@ -385,20 +457,8 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who mak"
     },
     {
-      "video_id": "87tHKfFoLoA",
-      "title": "Why Mustafa Suleyman Thinks Healthcare Is Next for AI",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-02T00:50:11+00:00",
-      "url": "https://www.youtube.com/shorts/87tHKfFoLoA",
-      "thumbnail": "https://img.youtube.com/vi/87tHKfFoLoA/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "69lmLakvDdE",
-      "title": "Danger of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -625,18 +685,6 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://nasqret.github.io/riemann-rev/guide/proof-guide.pdf\nhttps://alpo.ge/remark.pdf\n\nCompression and building in public:\n"
     },
     {
-      "video_id": "4nFA4zntF7I",
-      "title": "Java4Shell Exploit - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-11-24T19:07:58+00:00",
-      "url": "https://www.youtube.com/watch?v=4nFA4zntF7I",
-      "thumbnail": "https://img.youtube.com/vi/4nFA4zntF7I/mqdefault.jpg",
-      "description": "Another week, another exploit has Dr Steve Bagley urging people to \"Patch, Patch, Patch!\"\n\nExploit discovered by: https://calif.io/java4shell \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunit"
-    },
-    {
       "video_id": "K8rdrWQRd20",
       "title": "How AI is finding the hidden rules of the human brain",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
@@ -659,18 +707,6 @@
       "url": "https://www.youtube.com/shorts/RrepvxPUGko",
       "thumbnail": "https://img.youtube.com/vi/RrepvxPUGko/mqdefault.jpg",
       "description": "Your agents can learn while they sleep.\n\nWhen an agent isn't serving requests, it can review its past runs, learn from its mistakes, and turn yesterday's traces into reusable skills. A coding agent that spends 10 minutes fixing an error tod"
-    },
-    {
-      "video_id": "jP9yjEDlc4k",
-      "title": "Opus just lost to the last company you'd expect...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-11-23T19:14:30+00:00",
-      "url": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
-      "thumbnail": "https://img.youtube.com/vi/jP9yjEDlc4k/mqdefault.jpg",
-      "description": "Railway is the smoothest way to deploy software: https://railway.com/?referralCode=fireship\n\nGoogle just dropped Gemini 4 Neon, a mid tier model that somehow outscores its own three week old flagship. Let's break it down.\n\nWant more Fireshi"
     },
     {
       "video_id": "RwYz8XhZiu0",
@@ -707,22 +743,10 @@
       "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "thumbnail": "https://img.youtube.com/vi/zqzk43bSdDI/mqdefault.jpg",
       "description": "Hypothetical no more\nAnnouncement by Levent Alpöge: https://alpo.ge/remark.pdf\n\nComments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home\n\n0:00 - Kevin Buzzard\n0:45 - Ken Ono\n1:14 - Elliot Glazer\n1:"
-    },
-    {
-      "video_id": "_EFi5y_ULE4",
-      "title": "How one college football game nearly bankrupted DoorDash.",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-20T20:00:18+00:00",
-      "url": "https://www.youtube.com/shorts/_EFi5y_ULE4",
-      "thumbnail": "https://img.youtube.com/vi/_EFi5y_ULE4/mqdefault.jpg",
-      "description": "Tony Xu, co-founder and CEO of DoorDash, on the Stanford football Saturday that became a company value.\n\nIt was the fall of 2013, shortly after Xu and three fellow Stanford students started the company. Refunding every customer that night t"
     }
   ],
   "stats": {
-    "total_videos": 47,
+    "total_videos": 49,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
