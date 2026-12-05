@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T06:15:26+00:00",
+  "last_updated": "2026-12-05T12:01:01+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -143,7 +143,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -156,6 +156,30 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "_UAuT0lICmg",
+      "title": "Why Firing Linguists Made AI Smarter | Paul Lessard",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-05T11:16:38+00:00",
+      "url": "https://www.youtube.com/shorts/_UAuT0lICmg",
+      "thumbnail": "https://img.youtube.com/vi/_UAuT0lICmg/mqdefault.jpg",
+      "description": "Fred Jelinek famously joked that every time he fired a linguist, his NLP system improved. Category theorist and mathematician Paul Lessard explains why ripping hand-crafted parse trees out of language models like BERT worked, and why he wan"
+    },
+    {
+      "video_id": "RDgVafTlQAk",
+      "title": "We're Paying AI Labs to Own Our Math | Paul Lessard",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-05T10:43:56+00:00",
+      "url": "https://www.youtube.com/shorts/RDgVafTlQAk",
+      "thumbnail": "https://img.youtube.com/vi/RDgVafTlQAk/mqdefault.jpg",
+      "description": "When researchers ask frontier models whether a mathematical result is already known, they are feeding unpublished ideas straight into future training runs. Mathematician Paul Lessard argues that mathematical knowledge should remain a public"
+    },
     {
       "video_id": "v_8JKG3rwQc",
       "title": "How GoDaddy scales security with OpenAI Daybreak",
@@ -458,7 +482,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -635,30 +659,6 @@
       "url": "https://www.youtube.com/shorts/4HGQvNT8guw",
       "thumbnail": "https://img.youtube.com/vi/4HGQvNT8guw/mqdefault.jpg",
       "description": "TV static has maximum Kolmogorov complexity, yet it is completely meaningless. Julian Gould (Sakana AI) explains the paradox of random noise, sophistication, and why algorithmic statistics spent forty years waiting to find its use in modern"
-    },
-    {
-      "video_id": "nD1X9iYsHT4",
-      "title": "Why Rewarding AI for Creativity Causes Mode Collapse #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-11-26T02:19:31+00:00",
-      "url": "https://www.youtube.com/shorts/nD1X9iYsHT4",
-      "thumbnail": "https://img.youtube.com/vi/nD1X9iYsHT4/mqdefault.jpg",
-      "description": "Kenneth Stanley (Lila Sciences, author of Why Greatness Cannot Be Planned) explains why training AI with reinforcement learning to reward creative outputs causes mode collapse immediately, and how Creative Priming avoids collapsing to a sin"
-    },
-    {
-      "video_id": "cgveN7Hc8bE",
-      "title": "Why Naive PhD Students Beat Entrenched Experts in AI #Shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-11-26T02:19:08+00:00",
-      "url": "https://www.youtube.com/shorts/cgveN7Hc8bE",
-      "thumbnail": "https://img.youtube.com/vi/cgveN7Hc8bE/mqdefault.jpg",
-      "description": "Kenneth Stanley (Lila Sciences, author of Why Greatness Cannot Be Planned) explains why naive PhD students often have a better shot at paradigm-shifting breakthroughs than deeply entrenched experts, drawing on ideas from The Value of Not Kn"
     },
     {
       "video_id": "Jatwf_XOncE",
