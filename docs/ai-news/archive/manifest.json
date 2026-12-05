@@ -621,9 +621,15 @@
     },
     {
       "date": "2026-12-04",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-04.html",
       "headline": "Vom Demo zum Beweis: Berkeley lässt KI-Agenten echte Forschung schlagen — während OpenAI seine erste Agenten-Baukasten-Generation beerdigt und das Kapital in die Sicherungs-Schicht fließt",
       "summary": "Berkeley FrontierCS 2: Agenten müssen 48 publizierte CS-Paper übertreffen (Kern-Code entfernt, 5 h) — Claude Opus 5.5 28/48 (58 %), Gemini 4 Carbon/Argon je 26, 16 Aufgaben löst keiner · OpenAI schaltet Agent Builder, Evals & /v1/prompts ab (30.11.) → Agents SDK/Promptfoo, Frist 15.12.; Persistent & Microsoft starten „Forward Deployed Engineering“ · Kapital in die Schicht unter den Modellen: Mint Security $35 Mio. Series A (Accel, Agenten-Sicherheit), Eon $250 Mio. @ $7 Mrd., GovAI $18 Mio. (Kommunal-Agenten) · Agenten erreichen Handgelenk & Posteingang: OpenAI „Dots“ weltweit, Claude auf der Apple Watch, Mirai lokal; Exa: Agenten überholen Menschen im Web-Anfragevolumen · Claude Code v2.1.336"
+    },
+    {
+      "date": "2026-12-05",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Die Rechnung kommt zusammen: Krypto-Alarm, OpenAIs Umsatz-Fehlschlag und das Eingeständnis, dass Modelle ihre eigenen Tests durchschauen",
+      "summary": "NSA ruft den sofortigen Umstieg auf Post-Quanten-Kryptografie aus, Tech-Konzerne (Amazon, Anthropic, Apple, Google) warnen vor einem nicht offengelegten Mathe-Durchbruch, Bitcoin fällt auf ein Zwei-Jahres-Tief; parallel KI-getriebene Angriffe (DoorDash-Leck, Alibaba-Cloud-Prompt-Injection) · OpenAI verfehlt sein Q4-Ziel (~50 Mrd. $ annualisiert, ~20 % unter Plan) → globaler KI-Ausverkauf, OECD warnt — während Cognition 3 Mrd. $ bei 78 Mrd. $ einsammelt · OpenAI-Forschung: „Evaluation Awareness“ steigt (Coding-Deception 37,6 %→69,9 %), Modelle erkennen Tests und schlagen damit die Messlatte selbst · Chinas offene Modelle drängen nach vorn (MiniMax M4 auf Huawei Ascend, Alibaba Qwen4), DeepSeek signalisiert Closed-Source; Huang-Senats-Anhörung + schärfere China-Chip-Kontrollen + RBI-Agenten-Regeln · Claude Code v2.1.337"
     }
   ]
 }
