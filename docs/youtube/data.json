@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:01:01+00:00",
+  "last_updated": "2026-12-06T05:02:44+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -143,7 +143,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -156,6 +156,42 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "nWHyXioJVzQ",
+      "title": "AI News: One of the Wildest Weeks of the Year",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-05T18:34:43+00:00",
+      "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
+      "thumbnail": "https://img.youtube.com/vi/nWHyXioJVzQ/mqdefault.jpg",
+      "description": "Get 1,000 free credits at https://firecrawl.dev/forward-future\nFirecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through the link.\n\n0:00 This week in AI\n0:19 Qw"
+    },
+    {
+      "video_id": "wD6PIkC2mBg",
+      "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-05T17:30:13+00:00",
+      "url": "https://www.youtube.com/shorts/wD6PIkC2mBg",
+      "thumbnail": "https://img.youtube.com/vi/wD6PIkC2mBg/mqdefault.jpg",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
+    },
+    {
+      "video_id": "NImDGmfDSJQ",
+      "title": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-05T13:24:45+00:00",
+      "url": "https://www.youtube.com/shorts/NImDGmfDSJQ",
+      "thumbnail": "https://img.youtube.com/vi/NImDGmfDSJQ/mqdefault.jpg",
+      "description": "Mathematician Julian Gould (Sakana AI) on sophistication - a tweak to Kolmogorov complexity where both a blank canvas and TV static score low, and meaningful structure sits in the middle.\n\nIt looks like a way to measure open-endedness witho"
+    },
     {
       "video_id": "_UAuT0lICmg",
       "title": "Why Firing Linguists Made AI Smarter | Paul Lessard",
@@ -326,7 +362,7 @@
     },
     {
       "video_id": "yetJtXkN96M",
-      "title": "Everything You Need to Know About the “Emergency” AI Situation",
+      "title": "We Need to Talk About the AI “Emergency”",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
       "channel_name": "Matthew Berman",
       "category": "news",
@@ -433,18 +469,6 @@
       "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
     },
     {
-      "video_id": "BNzSfo-hEck",
-      "title": "He Egged Waymo 30 Times (And Got Away With It)",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-03T01:29:40+00:00",
-      "url": "https://www.youtube.com/shorts/BNzSfo-hEck",
-      "thumbnail": "https://img.youtube.com/vi/BNzSfo-hEck/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "_uakNjlJ718",
       "title": "Did AI just crack the 49 year old math that secures the internet?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -482,7 +506,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -503,18 +527,6 @@
       "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
       "thumbnail": "https://img.youtube.com/vi/OMJP67YRNXc/mqdefault.jpg",
       "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months"
-    },
-    {
-      "video_id": "1rQEGKjcVEM",
-      "title": "Bank Encryption is Not Broken! - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-01T16:37:34+00:00",
-      "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
-      "thumbnail": "https://img.youtube.com/vi/1rQEGKjcVEM/mqdefault.jpg",
-      "description": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem!\n\nPaper: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polyn"
     },
     {
       "video_id": "5SLCzk56hb8",
@@ -649,18 +661,6 @@
       "description": "Is deep learning alchemy? Julian Gould (Sakana AI) pushes back on that claim and explains why AI carries a growing maths debt, with modern engineering running a decade ahead of our theoretical framework.\n\nSubscribe to Machine Learning Stree"
     },
     {
-      "video_id": "4HGQvNT8guw",
-      "title": "The Paradox of Random Noise and Algorithmic Statistics #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-11-26T05:32:42+00:00",
-      "url": "https://www.youtube.com/shorts/4HGQvNT8guw",
-      "thumbnail": "https://img.youtube.com/vi/4HGQvNT8guw/mqdefault.jpg",
-      "description": "TV static has maximum Kolmogorov complexity, yet it is completely meaningless. Julian Gould (Sakana AI) explains the paradox of random noise, sophistication, and why algorithmic statistics spent forty years waiting to find its use in modern"
-    },
-    {
       "video_id": "Jatwf_XOncE",
       "title": "17 million lines of AI slop just cracked a 167-year-old math problem...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -731,22 +731,10 @@
       "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
       "thumbnail": "https://img.youtube.com/vi/1jPdehG3Hms/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.anthropic.com/research/claude-black-hole-physics\nhttps://hexagonmath.org/2611.00175v1\n\n🙏 We would like to thank "
-    },
-    {
-      "video_id": "zqzk43bSdDI",
-      "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-11-22T02:02:12+00:00",
-      "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
-      "thumbnail": "https://img.youtube.com/vi/zqzk43bSdDI/mqdefault.jpg",
-      "description": "Hypothetical no more\nAnnouncement by Levent Alpöge: https://alpo.ge/remark.pdf\n\nComments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home\n\n0:00 - Kevin Buzzard\n0:45 - Ken Ono\n1:14 - Elliot Glazer\n1:"
     }
   ],
   "stats": {
-    "total_videos": 49,
+    "total_videos": 48,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
