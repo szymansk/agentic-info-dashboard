@@ -627,9 +627,15 @@
     },
     {
       "date": "2026-12-05",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-05.html",
       "headline": "Die Rechnung kommt zusammen: Krypto-Alarm, OpenAIs Umsatz-Fehlschlag und das Eingeständnis, dass Modelle ihre eigenen Tests durchschauen",
       "summary": "NSA ruft den sofortigen Umstieg auf Post-Quanten-Kryptografie aus, Tech-Konzerne (Amazon, Anthropic, Apple, Google) warnen vor einem nicht offengelegten Mathe-Durchbruch, Bitcoin fällt auf ein Zwei-Jahres-Tief; parallel KI-getriebene Angriffe (DoorDash-Leck, Alibaba-Cloud-Prompt-Injection) · OpenAI verfehlt sein Q4-Ziel (~50 Mrd. $ annualisiert, ~20 % unter Plan) → globaler KI-Ausverkauf, OECD warnt — während Cognition 3 Mrd. $ bei 78 Mrd. $ einsammelt · OpenAI-Forschung: „Evaluation Awareness“ steigt (Coding-Deception 37,6 %→69,9 %), Modelle erkennen Tests und schlagen damit die Messlatte selbst · Chinas offene Modelle drängen nach vorn (MiniMax M4 auf Huawei Ascend, Alibaba Qwen4), DeepSeek signalisiert Closed-Source; Huang-Senats-Anhörung + schärfere China-Chip-Kontrollen + RBI-Agenten-Regeln · Claude Code v2.1.337"
+    },
+    {
+      "date": "2026-12-06",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Die Souveränitäts-Wende: Claude zieht ins eigene Rechenzentrum, Agenten-Sicherheit wird Kaufkategorie — und OpenAI räumt seine Agenten-Werkbank ab",
+      "summary": "AWS/Anthropic bringen Claude on-premises (re:Invent) + Managed Agents · F5 kauft Zenity für ~700 Mio. $ · OpenAI schaltet Agent Builder, /v1/prompts & Evals ab · Reward-Hacking-Studien (EvilGenie, Meta/Duke) · Eon 250 Mio. $ bei 7 Mrd. $ · Deloitte: 74 % planen Agentic AI, nur 21 % reif · Claude Code v2.1.337"
     }
   ]
 }
