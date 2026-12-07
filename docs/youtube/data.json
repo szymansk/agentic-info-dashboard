@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:15:27+00:00",
+  "last_updated": "2026-12-07T12:01:09+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -157,6 +157,42 @@
   ],
   "recent": [
     {
+      "video_id": "SmqupF28MIk",
+      "title": "Thoughts Are Soft, Fuzzy Legos — Paul Lessard",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-07T11:35:30+00:00",
+      "url": "https://www.youtube.com/shorts/SmqupF28MIk",
+      "thumbnail": "https://img.youtube.com/vi/SmqupF28MIk/mqdefault.jpg",
+      "description": "Mathematician and category theorist Paul Lessard argues that human thought isn't a rigid formal language, but a soft algebraic structure — thoughts built like fuzzy, bendable Legos with approximate interfaces that still obey real compositio"
+    },
+    {
+      "video_id": "k22vOVX8fBE",
+      "title": "Turing Saw Both Roads to AI — Math Is Ground Zero | Jeremy Avigad #Shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-07T10:36:24+00:00",
+      "url": "https://www.youtube.com/shorts/k22vOVX8fBE",
+      "thumbnail": "https://img.youtube.com/vi/k22vOVX8fBE/mqdefault.jpg",
+      "description": "In the final paragraph of Alan Turing's 1950 paper, he saw both roads to AI: neural learning and formal symbolic reasoning — and pointed to mathematics as ground zero for where they meet.\n\nJeremy Avigad (Carnegie Mellon University) on Machi"
+    },
+    {
+      "video_id": "wn4Sy7CUe7s",
+      "title": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-07T09:08:01+00:00",
+      "url": "https://www.youtube.com/shorts/wn4Sy7CUe7s",
+      "thumbnail": "https://img.youtube.com/vi/wn4Sy7CUe7s/mqdefault.jpg",
+      "description": "Symbolic AI gives you rule-following, independently checkable artefacts, but gets lost in search without seeing the forest for the trees. Neural networks synthesize huge amounts of data from five thousand feet, yet struggle to get the exact"
+    },
+    {
       "video_id": "yZS9o1nhwBw",
       "title": "Don't Train the Model, Evolve the Harness",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
@@ -251,30 +287,6 @@
       "url": "https://www.youtube.com/shorts/NImDGmfDSJQ",
       "thumbnail": "https://img.youtube.com/vi/NImDGmfDSJQ/mqdefault.jpg",
       "description": "Mathematician Julian Gould (Sakana AI) on sophistication - a tweak to Kolmogorov complexity where both a blank canvas and TV static score low, and meaningful structure sits in the middle.\n\nIt looks like a way to measure open-endedness witho"
-    },
-    {
-      "video_id": "_UAuT0lICmg",
-      "title": "Why Firing Linguists Made AI Smarter | Paul Lessard",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-05T11:16:38+00:00",
-      "url": "https://www.youtube.com/shorts/_UAuT0lICmg",
-      "thumbnail": "https://img.youtube.com/vi/_UAuT0lICmg/mqdefault.jpg",
-      "description": "Fred Jelinek famously joked that every time he fired a linguist, his NLP system improved. Category theorist and mathematician Paul Lessard explains why ripping hand-crafted parse trees out of language models like BERT worked, and why he wan"
-    },
-    {
-      "video_id": "RDgVafTlQAk",
-      "title": "We're Paying AI Labs to Own Our Math | Paul Lessard",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-05T10:43:56+00:00",
-      "url": "https://www.youtube.com/shorts/RDgVafTlQAk",
-      "thumbnail": "https://img.youtube.com/vi/RDgVafTlQAk/mqdefault.jpg",
-      "description": "When researchers ask frontier models whether a mathematical result is already known, they are feeding unpublished ideas straight into future training runs. Mathematician Paul Lessard argues that mathematical knowledge should remain a public"
     },
     {
       "video_id": "v_8JKG3rwQc",
@@ -577,18 +589,6 @@
       "description": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent.\n\nJ"
     },
     {
-      "video_id": "2fslBcnoSJc",
-      "title": "The creativity bottleneck is real",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-01T00:52:46+00:00",
-      "url": "https://www.youtube.com/shorts/2fslBcnoSJc",
-      "thumbnail": "https://img.youtube.com/vi/2fslBcnoSJc/mqdefault.jpg",
-      "description": "The creativity bottleneck is real.\n\nIsn't it interesting that we've got these magical automation machines that can do (and optimise) almost anything we know how to ask. They're brilliant at turning a what into a how. But they can't come up "
-    },
-    {
       "video_id": "jDa0PE8k-5o",
       "title": "The three fruits puzzle",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -719,22 +719,10 @@
       "url": "https://www.youtube.com/shorts/RrepvxPUGko",
       "thumbnail": "https://img.youtube.com/vi/RrepvxPUGko/mqdefault.jpg",
       "description": "Your agents can learn while they sleep.\n\nWhen an agent isn't serving requests, it can review its past runs, learn from its mistakes, and turn yesterday's traces into reusable skills. A coding agent that spends 10 minutes fixing an error tod"
-    },
-    {
-      "video_id": "1jPdehG3Hms",
-      "title": "Claude AI Solved The Secret Of Black Holes",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-11-23T07:37:52+00:00",
-      "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
-      "thumbnail": "https://img.youtube.com/vi/1jPdehG3Hms/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://www.anthropic.com/research/claude-black-hole-physics\nhttps://hexagonmath.org/2611.00175v1\n\n🙏 We would like to thank "
     }
   ],
   "stats": {
-    "total_videos": 48,
+    "total_videos": 47,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
