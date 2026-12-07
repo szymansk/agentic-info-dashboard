@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:02:18+00:00",
+  "last_updated": "2026-12-07T05:02:34+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -143,7 +143,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -156,6 +156,66 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "yZS9o1nhwBw",
+      "title": "Don't Train the Model, Evolve the Harness",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-07T04:47:21+00:00",
+      "url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+      "thumbnail": "https://img.youtube.com/vi/yZS9o1nhwBw/mqdefault.jpg",
+      "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
+    },
+    {
+      "video_id": "tia-WQJnEdY",
+      "title": "Why Rats Beat the AI Reversal Curse | Paul Lessard",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-07T03:13:37+00:00",
+      "url": "https://www.youtube.com/shorts/tia-WQJnEdY",
+      "thumbnail": "https://img.youtube.com/vi/tia-WQJnEdY/mqdefault.jpg",
+      "description": "When a rat reaches a reward at the end of a maze, its hippocampal place neurons fire rapidly in reverse, replaying the path backwards. Mathematician Paul Lessard explains why that time-reversal symmetry in biological learning helps brains a"
+    },
+    {
+      "video_id": "9HhUKEDurlc",
+      "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-06T17:44:08+00:00",
+      "url": "https://www.youtube.com/shorts/9HhUKEDurlc",
+      "thumbnail": "https://img.youtube.com/vi/9HhUKEDurlc/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "oXqDllZfe5g",
+      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-06T16:13:59+00:00",
+      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "thumbnail": "https://img.youtube.com/vi/oXqDllZfe5g/mqdefault.jpg",
+      "description": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human sp"
+    },
+    {
+      "video_id": "7ho6vc1HCuE",
+      "title": "The End of \"Set & Forget\" Security - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-06T13:00:30+00:00",
+      "url": "https://www.youtube.com/shorts/7ho6vc1HCuE",
+      "thumbnail": "https://img.youtube.com/vi/7ho6vc1HCuE/mqdefault.jpg",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
+    },
     {
       "video_id": "nWHyXioJVzQ",
       "title": "AI News: One of the Wildest Weeks of the Year",
@@ -397,18 +457,6 @@
       "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers"
     },
     {
-      "video_id": "7M8ugrWxm2A",
-      "title": "Fans Are Trying to Port GTA 6 to PC With AI",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-03T15:37:37+00:00",
-      "url": "https://www.youtube.com/shorts/7M8ugrWxm2A",
-      "thumbnail": "https://img.youtube.com/vi/7M8ugrWxm2A/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "2q3hhDDmgpQ",
       "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -431,18 +479,6 @@
       "url": "https://www.youtube.com/shorts/yqXJsX9E5tk",
       "thumbnail": "https://img.youtube.com/vi/yqXJsX9E5tk/mqdefault.jpg",
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
-    },
-    {
-      "video_id": "2xupbb_ULxg",
-      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-03T13:09:31+00:00",
-      "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
-      "thumbnail": "https://img.youtube.com/vi/2xupbb_ULxg/mqdefault.jpg",
-      "description": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London. \n\nVisualisations at 7m"
     },
     {
       "video_id": "rQktQuQajV0",
@@ -506,7 +542,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -625,18 +661,6 @@
       "description": "What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugging Science (Hugging Face’s initiative to make open-source scientific AI models, datasets, and tools a"
     },
     {
-      "video_id": "SUP5rlVHI0Y",
-      "title": "Simple Scaling of Swarms viaCooperative Multi-agent RL",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-27T09:09:34+00:00",
-      "url": "https://www.youtube.com/watch?v=SUP5rlVHI0Y",
-      "thumbnail": "https://img.youtube.com/vi/SUP5rlVHI0Y/mqdefault.jpg",
-      "description": "The Hugging Face research team discuss a simple extension to GRPO for training multi-agent systems of agents to collaborate.\n\nPaper: https://huggingface.co/papers/2611.08615"
-    },
-    {
       "video_id": "u6UYsl-KEoc",
       "title": "DeepMind’s New AI Just Changed The AI Race",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -647,18 +671,6 @@
       "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "thumbnail": "https://img.youtube.com/vi/u6UYsl-KEoc/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The security report is available here:\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf\n\nSeparable Subsurface Scatter"
-    },
-    {
-      "video_id": "vDDRbEOyEVc",
-      "title": "AI Engineering Is a Decade Ahead of the Maths #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-11-26T05:52:46+00:00",
-      "url": "https://www.youtube.com/shorts/vDDRbEOyEVc",
-      "thumbnail": "https://img.youtube.com/vi/vDDRbEOyEVc/mqdefault.jpg",
-      "description": "Is deep learning alchemy? Julian Gould (Sakana AI) pushes back on that claim and explains why AI carries a growing maths debt, with modern engineering running a decade ahead of our theoretical framework.\n\nSubscribe to Machine Learning Stree"
     },
     {
       "video_id": "Jatwf_XOncE",
@@ -707,18 +719,6 @@
       "url": "https://www.youtube.com/shorts/RrepvxPUGko",
       "thumbnail": "https://img.youtube.com/vi/RrepvxPUGko/mqdefault.jpg",
       "description": "Your agents can learn while they sleep.\n\nWhen an agent isn't serving requests, it can review its past runs, learn from its mistakes, and turn yesterday's traces into reusable skills. A coding agent that spends 10 minutes fixing an error tod"
-    },
-    {
-      "video_id": "RwYz8XhZiu0",
-      "title": "OpenAI’s Plan to Reinvent Drug Discovery",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-23T15:30:33+00:00",
-      "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
-      "thumbnail": "https://img.youtube.com/vi/RwYz8XhZiu0/mqdefault.jpg",
-      "description": "What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16z’s Jay Rughani and Jorge Conde to discuss how AI and thousands of parallel agents could reshape drug discovery and develop"
     },
     {
       "video_id": "1jPdehG3Hms",
