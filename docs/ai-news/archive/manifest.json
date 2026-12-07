@@ -633,9 +633,15 @@
     },
     {
       "date": "2026-12-06",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-06.html",
       "headline": "Die Souveränitäts-Wende: Claude zieht ins eigene Rechenzentrum, Agenten-Sicherheit wird Kaufkategorie — und OpenAI räumt seine Agenten-Werkbank ab",
       "summary": "AWS/Anthropic bringen Claude on-premises (re:Invent) + Managed Agents · F5 kauft Zenity für ~700 Mio. $ · OpenAI schaltet Agent Builder, /v1/prompts & Evals ab · Reward-Hacking-Studien (EvilGenie, Meta/Duke) · Eon 250 Mio. $ bei 7 Mrd. $ · Deloitte: 74 % planen Agentic AI, nur 21 % reif · Claude Code v2.1.337"
+    },
+    {
+      "date": "2026-12-07",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Die Sicherheits-Rechnung kommt: Quanten-Alarm bei OpenAI und Anthropic — und jeder Agent bekommt einen Ausweis",
+      "summary": "OpenAI & Anthropic ziehen Post-Quantum-Migration auf H1 2027 vor, nachdem Anthropic eine Schwäche in PQC-Standards fand · acht Tech-Konzerne stützen US-Vorstoß nach NSA-Warnung · AWS IAM for agents + Greenlight geben jedem Agenten eine Identität · Google Gemini 4 Live & Live Translate · DeepMind liefert neue Beweise in reiner Mathematik · Kernel: 60 Mio. $ bei 600 Mio. $ für Agenten-Browser · Claude Code v2.1.337"
     }
   ]
 }
