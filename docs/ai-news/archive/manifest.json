@@ -639,9 +639,15 @@
     },
     {
       "date": "2026-12-07",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-07.html",
       "headline": "Die Sicherheits-Rechnung kommt: Quanten-Alarm bei OpenAI und Anthropic — und jeder Agent bekommt einen Ausweis",
       "summary": "OpenAI & Anthropic ziehen Post-Quantum-Migration auf H1 2027 vor, nachdem Anthropic eine Schwäche in PQC-Standards fand · acht Tech-Konzerne stützen US-Vorstoß nach NSA-Warnung · AWS IAM for agents + Greenlight geben jedem Agenten eine Identität · Google Gemini 4 Live & Live Translate · DeepMind liefert neue Beweise in reiner Mathematik · Kernel: 60 Mio. $ bei 600 Mio. $ für Agenten-Browser · Claude Code v2.1.337"
+    },
+    {
+      "date": "2026-12-08",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Der Agenten-Ausweis wird Produkt: Salesforce schaltet Identität und Scoped Access heute live — und die Sicherheitsanbieter konsolidieren",
+      "summary": "Salesforce bringt Agent Identity + Scoped Access (heute GA) und Agent Memory auf Data 360 · Sicherheits-Konsolidierung: F5 kauft Zenity für ~700 Mio. $, Akamai startet Agent Security, Method Security holt 140 Mio. $ · TECHnalysis: 74 % der Unternehmen mit Agenten in Produktion, 42 % erwarten Stellenabbau · Viktor: 100 Mio. $ Series B bei 2 Mrd. $ für AI-Mitarbeiter-Plattform · Claude Code v2.1.339"
     }
   ]
 }
