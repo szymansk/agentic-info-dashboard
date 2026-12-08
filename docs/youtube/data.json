@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T12:01:09+00:00",
+  "last_updated": "2026-12-08T05:03:34+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,29 @@
   ],
   "featured": [
     {
-      "video_id": "v_8JKG3rwQc",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
+      "video_id": "rS0mS78XcGY",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-04T22:31:42+00:00",
-      "url": "https://www.youtube.com/shorts/v_8JKG3rwQc",
-      "thumbnail": "https://img.youtube.com/vi/v_8JKG3rwQc/mqdefault.jpg",
-      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling ",
+      "published": "2026-12-07T20:26:37+00:00",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "thumbnail": "https://img.youtube.com/vi/rS0mS78XcGY/mqdefault.jpg",
+      "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use.\n\nCo-founders Aman Go",
+      "why": ""
+    },
+    {
+      "video_id": "S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel_name": "AI Explained",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-07T15:40:40+00:00",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
+      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks",
       "why": ""
     },
     {
@@ -143,7 +156,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -156,6 +169,90 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "phJuX__-a5Q",
+      "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-07T21:14:08+00:00",
+      "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+      "thumbnail": "https://img.youtube.com/vi/phJuX__-a5Q/mqdefault.jpg",
+      "description": "Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat down with him to talk about what formal verification actually does for mathemati"
+    },
+    {
+      "video_id": "rS0mS78XcGY",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-07T20:26:37+00:00",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "thumbnail": "https://img.youtube.com/vi/rS0mS78XcGY/mqdefault.jpg",
+      "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use.\n\nCo-founders Aman Go"
+    },
+    {
+      "video_id": "ICptdNWO4S0",
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-12-07T20:21:17+00:00",
+      "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+      "thumbnail": "https://img.youtube.com/vi/ICptdNWO4S0/mqdefault.jpg",
+      "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsle"
+    },
+    {
+      "video_id": "L3HA-SeP1wo",
+      "title": "Sam Altman.",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-07T20:03:14+00:00",
+      "url": "https://www.youtube.com/shorts/L3HA-SeP1wo",
+      "thumbnail": "https://img.youtube.com/vi/L3HA-SeP1wo/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "No8_3LLhmrw",
+      "title": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-07T17:22:24+00:00",
+      "url": "https://www.youtube.com/shorts/No8_3LLhmrw",
+      "thumbnail": "https://img.youtube.com/vi/No8_3LLhmrw/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel_name": "AI Explained",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-07T15:40:40+00:00",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
+      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks"
+    },
+    {
+      "video_id": "My0x4AyITVk",
+      "title": "AI Is Changing the Future of Encryption",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-07T15:20:06+00:00",
+      "url": "https://www.youtube.com/shorts/My0x4AyITVk",
+      "thumbnail": "https://img.youtube.com/vi/My0x4AyITVk/mqdefault.jpg",
+      "description": "Four days before this conversation, OpenAI signed a joint statement with Amazon, Anthropic, Apple, Google, Meta, Microsoft and others backing the U.S. government's call to move faster to post-quantum encryption.\n\nHere's Sam Altman on why no"
+    },
     {
       "video_id": "SmqupF28MIk",
       "title": "Thoughts Are Soft, Fuzzy Legos — Paul Lessard",
@@ -205,18 +302,6 @@
       "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
     },
     {
-      "video_id": "tia-WQJnEdY",
-      "title": "Why Rats Beat the AI Reversal Curse | Paul Lessard",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-07T03:13:37+00:00",
-      "url": "https://www.youtube.com/shorts/tia-WQJnEdY",
-      "thumbnail": "https://img.youtube.com/vi/tia-WQJnEdY/mqdefault.jpg",
-      "description": "When a rat reaches a reward at the end of a maze, its hippocampal place neurons fire rapidly in reverse, replaying the path backwards. Mathematician Paul Lessard explains why that time-reversal symmetry in biological learning helps brains a"
-    },
-    {
       "video_id": "9HhUKEDurlc",
       "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -230,7 +315,7 @@
     },
     {
       "video_id": "oXqDllZfe5g",
-      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "title": "OpenAI CEO on Why The Future is Getting Harder to Predict",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
       "category": "industry",
@@ -409,18 +494,6 @@
       "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to cho"
     },
     {
-      "video_id": "Y0TCFh57s2A",
-      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T07:00:26+00:00",
-      "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
-      "thumbnail": "https://img.youtube.com/vi/Y0TCFh57s2A/mqdefault.jpg",
-      "description": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we "
-    },
-    {
       "video_id": "2Dn7iRX1S5U",
       "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
@@ -443,18 +516,6 @@
       "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
       "thumbnail": "https://img.youtube.com/vi/yetJtXkN96M/mqdefault.jpg",
       "description": "Thanks to Grok Bot for sponsoring this video. Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=matthew-berman-integration-2\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwa"
-    },
-    {
-      "video_id": "2xWJLszSXc0",
-      "title": "Google’s AI might change how EVERY company runs",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-03T19:25:42+00:00",
-      "url": "https://www.youtube.com/shorts/2xWJLszSXc0",
-      "thumbnail": "https://img.youtube.com/vi/2xWJLszSXc0/mqdefault.jpg",
-      "description": "Gemini is also available for businesses, and it can take on tasks for your team as an AI agent and I had early access. #GoogleCloudPartner\n\nGive it one prompt and it builds its own team of AI agents to get the work done. Decks, spreadsheets"
     },
     {
       "video_id": "XIuZWuY_MB0",
@@ -554,7 +615,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -575,18 +636,6 @@
       "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
       "thumbnail": "https://img.youtube.com/vi/OMJP67YRNXc/mqdefault.jpg",
       "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months"
-    },
-    {
-      "video_id": "5SLCzk56hb8",
-      "title": "How Spawn Uses Claude to Build Games and Run the Company",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-01T15:30:03+00:00",
-      "url": "https://www.youtube.com/watch?v=5SLCzk56hb8",
-      "thumbnail": "https://img.youtube.com/vi/5SLCzk56hb8/mqdefault.jpg",
-      "description": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent.\n\nJ"
     },
     {
       "video_id": "jDa0PE8k-5o",
@@ -625,18 +674,6 @@
       "description": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles:\n\n- How models explore ideas: https://bespokelabs.ai/blog/how-models"
     },
     {
-      "video_id": "F-mPAkW9QoE",
-      "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-30T15:30:00+00:00",
-      "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE",
-      "thumbnail": "https://img.youtube.com/vi/F-mPAkW9QoE/mqdefault.jpg",
-      "description": "Founders talk constantly about network effects, flywheels, data moats, and defensibility. But how much of that language actually helps predict which companies win?\n\na16z’s Martin Casado sits down with economist Andrey Fradkin to reconcile t"
-    },
-    {
       "video_id": "sPGzM3ktJVE",
       "title": "The wild world of tech in 2027...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -671,18 +708,6 @@
       "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "thumbnail": "https://img.youtube.com/vi/u6UYsl-KEoc/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The security report is available here:\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf\n\nSeparable Subsurface Scatter"
-    },
-    {
-      "video_id": "Jatwf_XOncE",
-      "title": "17 million lines of AI slop just cracked a 167-year-old math problem...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-11-25T17:19:51+00:00",
-      "url": "https://www.youtube.com/watch?v=Jatwf_XOncE",
-      "thumbnail": "https://img.youtube.com/vi/Jatwf_XOncE/mqdefault.jpg",
-      "description": "Start a free 14-day CodeRabbit Explain trial, no credit card required: https://coderabbit.link/fireship-012\n\nA 41 day conversation with Claude just spat out 17 million lines of Lean that claim to prove the Riemann Hypothesis, the most famou"
     },
     {
       "video_id": "hwWlEuI359w",
@@ -722,7 +747,7 @@
     }
   ],
   "stats": {
-    "total_videos": 47,
+    "total_videos": 48,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
