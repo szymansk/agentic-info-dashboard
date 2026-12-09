@@ -645,9 +645,15 @@
     },
     {
       "date": "2026-12-08",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-08.html",
       "headline": "Der Agenten-Ausweis wird Produkt: Salesforce schaltet Identität und Scoped Access heute live — und die Sicherheitsanbieter konsolidieren",
       "summary": "Salesforce bringt Agent Identity + Scoped Access (heute GA) und Agent Memory auf Data 360 · Sicherheits-Konsolidierung: F5 kauft Zenity für ~700 Mio. $, Akamai startet Agent Security, Method Security holt 140 Mio. $ · TECHnalysis: 74 % der Unternehmen mit Agenten in Produktion, 42 % erwarten Stellenabbau · Viktor: 100 Mio. $ Series B bei 2 Mrd. $ für AI-Mitarbeiter-Plattform · Claude Code v2.1.339"
+    },
+    {
+      "date": "2026-12-09",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Das Kapital verdoppelt auf die Bauer: Cognition springt auf 78 Mrd. — während die Agentenschicht zugleich Verbraucher-Alltag und Enterprise-Pflicht wird",
+      "summary": "Cognition (Devin) holt >3 Mrd. $ bei 78 Mrd. $ — Coding-Agenten sind die am schnellsten wachsende Software der Welt (Run-Rate ~900 Mio.→1,4 Mrd. $ in drei Monaten) · Red Hat AI 3.6 bringt autonome Agenten unter Enterprise-Kontrolle (OpenShell, Gateway-Governance) · Meta Muse kommt in die EU (18+, WhatsApp, DMA offen) · Kora Security startet mit 20 Mio. $ · Guidewire Concierge · Claude Code v2.1.340"
     }
   ]
 }

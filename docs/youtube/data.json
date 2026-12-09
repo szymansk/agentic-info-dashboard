@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T05:03:23+00:00",
+  "last_updated": "2026-12-09T06:15:34+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -171,7 +171,7 @@
   "recent": [
     {
       "video_id": "FKAAgghZliI",
-      "title": "AI Is Already Editing YouTube Videos",
+      "title": "So AI just BROKE Video Editing... Let's talk about it.",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
       "channel_name": "Matthew Berman",
       "category": "news",
@@ -422,18 +422,6 @@
       "description": "Symbolic AI gives you rule-following, independently checkable artefacts, but gets lost in search without seeing the forest for the trees. Neural networks synthesize huge amounts of data from five thousand feet, yet struggle to get the exact"
     },
     {
-      "video_id": "yZS9o1nhwBw",
-      "title": "Don't Train the Model, Evolve the Harness",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-07T04:47:21+00:00",
-      "url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
-      "thumbnail": "https://img.youtube.com/vi/yZS9o1nhwBw/mqdefault.jpg",
-      "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
-    },
-    {
       "video_id": "9HhUKEDurlc",
       "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -554,18 +542,6 @@
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
     },
     {
-      "video_id": "2Dn7iRX1S5U",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-04T06:43:24+00:00",
-      "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
-      "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
-    },
-    {
       "video_id": "XIuZWuY_MB0",
       "title": "AI, jobs and the future of the economy",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
@@ -600,18 +576,6 @@
       "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
       "thumbnail": "https://img.youtube.com/vi/rQktQuQajV0/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://githu"
-    },
-    {
-      "video_id": "xIISDN1iFe8",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-03T05:33:11+00:00",
-      "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
-      "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
     },
     {
       "video_id": "_uakNjlJ718",
@@ -698,18 +662,6 @@
       "description": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/\n\nGTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive "
     },
     {
-      "video_id": "mjCzwfAA7uo",
-      "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-30T15:38:27+00:00",
-      "url": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
-      "thumbnail": "https://img.youtube.com/vi/mjCzwfAA7uo/mqdefault.jpg",
-      "description": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles:\n\n- How models explore ideas: https://bespokelabs.ai/blog/how-models"
-    },
-    {
       "video_id": "sPGzM3ktJVE",
       "title": "The wild world of tech in 2027...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -720,18 +672,6 @@
       "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
       "thumbnail": "https://img.youtube.com/vi/sPGzM3ktJVE/mqdefault.jpg",
       "description": "Get 67% off VPS hosting with Hostinger's Black Friday sale. Use code FIRESHIP for an extra discount - https://hostinger.com/fireship\n\nThe junior dev job is dead, open source is drowning in slop, and npm install is a gamble. Here are 10 tren"
-    },
-    {
-      "video_id": "oFI3ohzJDTY",
-      "title": "AI for Science at Hugging Face",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-27T14:00:18+00:00",
-      "url": "https://www.youtube.com/watch?v=oFI3ohzJDTY",
-      "thumbnail": "https://img.youtube.com/vi/oFI3ohzJDTY/mqdefault.jpg",
-      "description": "What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugging Science (Hugging Face’s initiative to make open-source scientific AI models, datasets, and tools a"
     },
     {
       "video_id": "u6UYsl-KEoc",
@@ -759,10 +699,13 @@
     }
   ],
   "stats": {
-    "total_videos": 49,
+    "total_videos": 44,
     "total_channels": 16,
-    "successful_channels": 16,
-    "failed_channels": [],
+    "successful_channels": 14,
+    "failed_channels": [
+      "Andrej Karpathy",
+      "Hugging Face"
+    ],
     "window_days": 14
   }
 }
