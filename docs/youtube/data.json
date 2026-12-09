@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T12:04:43+00:00",
+  "last_updated": "2026-12-09T05:03:23+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,29 @@
   ],
   "featured": [
     {
-      "video_id": "rS0mS78XcGY",
-      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "video_id": "5dsbNngehvs",
+      "title": "Now available: ChatGPT for Real Estate",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-07T20:26:37+00:00",
-      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
-      "thumbnail": "https://img.youtube.com/vi/rS0mS78XcGY/mqdefault.jpg",
-      "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use.\n\nCo-founders Aman Go",
+      "published": "2026-12-08T23:25:27+00:00",
+      "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+      "thumbnail": "https://img.youtube.com/vi/5dsbNngehvs/mqdefault.jpg",
+      "description": "Just listed 🏡: ChatGPT for Real Estate.\n\nHere’s what our new Real Estate Agent plugin and partner plugins can help you do:\n\n- Build personalized home search sites\n- Draft buyer follow-ups with Cloze and Follow Up Boss\n- Virtually stage room",
+      "why": ""
+    },
+    {
+      "video_id": "Np09kWcQXzU",
+      "title": "Nano Banana 3: Built for creative work",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-08T16:56:53+00:00",
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "thumbnail": "https://img.youtube.com/vi/Np09kWcQXzU/mqdefault.jpg",
+      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize ele",
       "why": ""
     },
     {
@@ -142,21 +155,8 @@
       "why": ""
     },
     {
-      "video_id": "3fdXzARBH3s",
-      "title": "How 1 photo can teach a robot a brand-new task",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T14:51:39+00:00",
-      "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
-      "thumbnail": "https://img.youtube.com/vi/3fdXzARBH3s/mqdefault.jpg",
-      "description": "",
-      "why": ""
-    },
-    {
       "video_id": "69lmLakvDdE",
-      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -169,6 +169,138 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "FKAAgghZliI",
+      "title": "AI Is Already Editing YouTube Videos",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-09T04:33:20+00:00",
+      "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
+      "thumbnail": "https://img.youtube.com/vi/FKAAgghZliI/mqdefault.jpg",
+      "description": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet\n\nJoin My News"
+    },
+    {
+      "video_id": "5dsbNngehvs",
+      "title": "Now available: ChatGPT for Real Estate",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-08T23:25:27+00:00",
+      "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+      "thumbnail": "https://img.youtube.com/vi/5dsbNngehvs/mqdefault.jpg",
+      "description": "Just listed 🏡: ChatGPT for Real Estate.\n\nHere’s what our new Real Estate Agent plugin and partner plugins can help you do:\n\n- Build personalized home search sites\n- Draft buyer follow-ups with Cloze and Follow Up Boss\n- Virtually stage room"
+    },
+    {
+      "video_id": "tJM1wvycAXg",
+      "title": "The music of 3blue1brown",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "channel_name": "3Blue1Brown",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-08T22:26:15+00:00",
+      "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
+      "thumbnail": "https://img.youtube.com/vi/tJM1wvycAXg/mqdefault.jpg",
+      "description": "Celebrating a 10 year collaboration"
+    },
+    {
+      "video_id": "xs5EmF0Wg_g",
+      "title": "How Sierra used Codex to test 100+ pull requests",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-08T18:38:59+00:00",
+      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+      "thumbnail": "https://img.youtube.com/vi/xs5EmF0Wg_g/mqdefault.jpg",
+      "description": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it.\n\nAllen explains how Codex a"
+    },
+    {
+      "video_id": "jMTZpXBFiaw",
+      "title": "How Sierra built role-based access control in 2 days with Codex",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-08T18:37:36+00:00",
+      "url": "https://www.youtube.com/shorts/jMTZpXBFiaw",
+      "thumbnail": "https://img.youtube.com/vi/jMTZpXBFiaw/mqdefault.jpg",
+      "description": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex.\n\nR"
+    },
+    {
+      "video_id": "HqgS4PBNJdY",
+      "title": "Mark Hyman rarely snacks.",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-08T17:00:06+00:00",
+      "url": "https://www.youtube.com/shorts/HqgS4PBNJdY",
+      "thumbnail": "https://img.youtube.com/vi/HqgS4PBNJdY/mqdefault.jpg",
+      "description": "Mark Hyman, co-founder of Function Health, on staying out of what he calls a food emergency.\n\nThe idea is that once blood sugar drops, willpower rarely wins, so the fix is to pack food before it happens.\n\nHe’s joined by a16z partner Daisy W"
+    },
+    {
+      "video_id": "Np09kWcQXzU",
+      "title": "Nano Banana 3: Built for creative work",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-08T16:56:53+00:00",
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "thumbnail": "https://img.youtube.com/vi/Np09kWcQXzU/mqdefault.jpg",
+      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize ele"
+    },
+    {
+      "video_id": "gv5jE511B9o",
+      "title": "I SOLVED AI Video Editing",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-08T16:32:04+00:00",
+      "url": "https://www.youtube.com/shorts/gv5jE511B9o",
+      "thumbnail": "https://img.youtube.com/vi/gv5jE511B9o/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "bZEEQGVNAdA",
+      "title": "How ChatGPT saved my wedding",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-08T15:42:57+00:00",
+      "url": "https://www.youtube.com/shorts/bZEEQGVNAdA",
+      "thumbnail": "https://img.youtube.com/vi/bZEEQGVNAdA/mqdefault.jpg",
+      "description": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites.\n\nLearn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/"
+    },
+    {
+      "video_id": "ly7cXmnB1-Y",
+      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-08T15:30:06+00:00",
+      "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+      "thumbnail": "https://img.youtube.com/vi/ly7cXmnB1-Y/mqdefault.jpg",
+      "description": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr., he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.\n\nKatzenberg looks back at the resistance Pixar faced inside Hollywood, including the "
+    },
+    {
+      "video_id": "9cAkSBXcPUk",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-08T14:23:44+00:00",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "thumbnail": "https://img.youtube.com/vi/9cAkSBXcPUk/mqdefault.jpg",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witchee"
+    },
     {
       "video_id": "phJuX__-a5Q",
       "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
@@ -315,7 +447,7 @@
     },
     {
       "video_id": "oXqDllZfe5g",
-      "title": "OpenAI CEO on Why The Future is Getting Harder to Predict",
+      "title": "OpenAI CEO on Where AI Takes Us Next",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
       "category": "industry",
@@ -374,42 +506,6 @@
       "description": "Mathematician Julian Gould (Sakana AI) on sophistication - a tweak to Kolmogorov complexity where both a blank canvas and TV static score low, and meaningful structure sits in the middle.\n\nIt looks like a way to measure open-endedness witho"
     },
     {
-      "video_id": "v_8JKG3rwQc",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T22:31:42+00:00",
-      "url": "https://www.youtube.com/shorts/v_8JKG3rwQc",
-      "thumbnail": "https://img.youtube.com/vi/v_8JKG3rwQc/mqdefault.jpg",
-      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling "
-    },
-    {
-      "video_id": "HyOg_PdrvGg",
-      "title": "Getting started with dots",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T18:00:05+00:00",
-      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
-      "thumbnail": "https://img.youtube.com/vi/HyOg_PdrvGg/mqdefault.jpg",
-      "description": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention.\n\nIn this video, we’ll show you how to set up and personalize your dot, con"
-    },
-    {
-      "video_id": "7qbCM2pCfy0",
-      "title": "This AI Tried to Say the Letter A 100 Times",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-04T17:51:15+00:00",
-      "url": "https://www.youtube.com/shorts/7qbCM2pCfy0",
-      "thumbnail": "https://img.youtube.com/vi/7qbCM2pCfy0/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "jB7dhzsucMs",
       "title": "I tried Amazon's new open-weight model... can it beat China?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -420,30 +516,6 @@
       "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
       "thumbnail": "https://img.youtube.com/vi/jB7dhzsucMs/mqdefault.jpg",
       "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alte"
-    },
-    {
-      "video_id": "82q_tzFR-BI",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T16:00:37+00:00",
-      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
-      "thumbnail": "https://img.youtube.com/vi/82q_tzFR-BI/mqdefault.jpg",
-      "description": "“It’s not humanly possible to scale security at the pace at which we are moving.”\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling "
-    },
-    {
-      "video_id": "vbLFDuAKZE0",
-      "title": "Why Cheaper Missiles Could Help Prevent the Next War",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-04T15:30:02+00:00",
-      "url": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
-      "thumbnail": "https://img.youtube.com/vi/vbLFDuAKZE0/mqdefault.jpg",
-      "description": "Modern warfare requires missiles by the thousands, but many of today’s most capable systems were designed to be produced by the dozens. Covenant’s answer is Anthem: a long-range precision strike system designed from day one for mass product"
     },
     {
       "video_id": "lu3m3ROlnfE",
@@ -482,18 +554,6 @@
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
     },
     {
-      "video_id": "la8wDFOcAbM",
-      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T07:00:38+00:00",
-      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
-      "thumbnail": "https://img.youtube.com/vi/la8wDFOcAbM/mqdefault.jpg",
-      "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to cho"
-    },
-    {
       "video_id": "2Dn7iRX1S5U",
       "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
@@ -506,18 +566,6 @@
       "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
     },
     {
-      "video_id": "yetJtXkN96M",
-      "title": "We Need to Talk About the AI “Emergency”",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-04T02:28:38+00:00",
-      "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
-      "thumbnail": "https://img.youtube.com/vi/yetJtXkN96M/mqdefault.jpg",
-      "description": "Thanks to Grok Bot for sponsoring this video. Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=video&utm_campaign=grok-bot&utm_content=matthew-berman-integration-2\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwa"
-    },
-    {
       "video_id": "XIuZWuY_MB0",
       "title": "AI, jobs and the future of the economy",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
@@ -528,18 +576,6 @@
       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
       "thumbnail": "https://img.youtube.com/vi/XIuZWuY_MB0/mqdefault.jpg",
       "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers"
-    },
-    {
-      "video_id": "2q3hhDDmgpQ",
-      "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-03T15:30:01+00:00",
-      "url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
-      "thumbnail": "https://img.youtube.com/vi/2q3hhDDmgpQ/mqdefault.jpg",
-      "description": "As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and more “Do we know what we’re looking at?”\n\na16z’s Olivia Moore sits down with Pangram co-founder and CEO Max Spero to discu"
     },
     {
       "video_id": "yqXJsX9E5tk",
@@ -615,7 +651,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -720,34 +756,10 @@
       "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
       "thumbnail": "https://img.youtube.com/vi/hwWlEuI359w/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://nasqret.github.io/riemann-rev/guide/proof-guide.pdf\nhttps://alpo.ge/remark.pdf\n\nCompression and building in public:\n"
-    },
-    {
-      "video_id": "K8rdrWQRd20",
-      "title": "How AI is finding the hidden rules of the human brain",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-11-24T17:51:08+00:00",
-      "url": "https://www.youtube.com/watch?v=K8rdrWQRd20",
-      "thumbnail": "https://img.youtube.com/vi/K8rdrWQRd20/mqdefault.jpg",
-      "description": "The human brain remains one of the greatest unsolved mysteries in science. We have roughly 86 billion neurons firing in a way that somehow produces intelligence, and yet the brain is still largely a black box. In the early days of AI, resea"
-    },
-    {
-      "video_id": "RrepvxPUGko",
-      "title": "Agents that learn while they're idle #deeplearningai #aiagents #oracle",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-11-24T16:00:17+00:00",
-      "url": "https://www.youtube.com/shorts/RrepvxPUGko",
-      "thumbnail": "https://img.youtube.com/vi/RrepvxPUGko/mqdefault.jpg",
-      "description": "Your agents can learn while they sleep.\n\nWhen an agent isn't serving requests, it can review its past runs, learn from its mistakes, and turn yesterday's traces into reusable skills. A coding agent that spends 10 minutes fixing an error tod"
     }
   ],
   "stats": {
-    "total_videos": 48,
+    "total_videos": 49,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
