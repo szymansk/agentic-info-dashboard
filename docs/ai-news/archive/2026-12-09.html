@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tagesbriefing · Agentic AI</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --bg-2: #11141c;
+    --panel: #161a24;
+    --panel-2: #1b2030;
+    --line: #232a3a;
+    --text: #e7ecf3;
+    --body: #d8dce6;
+    --muted: #8b94a8;
+    --dim: #5d6577;
+    --accent: #c39a4a;       /* warm gold */
+    --accent-2: #7aa2f7;
+    --good: #6ec38b;
+    --warn: #e0a857;
+    --hot:  #e15a5a;
+    --crit: #b04bd1;
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(0,0,0,.35), 0 1px 0 rgba(255,255,255,.03) inset;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--bg); color: var(--text); }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, 'Helvetica Neue', sans-serif;
+    margin: 0; line-height: 1.55;
+    background:
+      radial-gradient(1100px 700px at 90% -10%, rgba(195,154,74,.08), transparent 60%),
+      radial-gradient(900px 600px at -10% 10%, rgba(122,162,247,.07), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  a { color: var(--accent-2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+  /* ── Layout ──────────────────────────────────────────────── */
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 28px 28px 80px; }
+
+  /* ── Top Nav ─────────────────────────────────────────────── */
+  .topnav {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-bottom: 22px;
+    font-size: 13px;
+  }
+  .topnav a {
+    color: var(--muted); padding: 6px 12px; border-radius: 999px;
+    border: 1px solid var(--line);
+    transition: color .12s ease, border-color .12s ease, background .12s ease;
+  }
+  .topnav a:hover { color: var(--text); border-color: var(--accent); text-decoration: none; }
+  .topnav a.active {
+    color: var(--accent); border-color: var(--accent);
+    background: rgba(195,154,74,.08);
+  }
+
+  /* ── Timeline strip ──────────────────────────────────────── */
+  .timeline-bar {
+    display: flex; align-items: center; gap: 8px;
+    padding: 12px 14px; margin-bottom: 24px;
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    overflow-x: auto;
+    scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  }
+  .timeline-bar::-webkit-scrollbar { height: 6px; }
+  .timeline-bar::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
+  .timeline-bar .label {
+    color: var(--dim); font-size: 11px; letter-spacing: .08em;
+    text-transform: uppercase; padding-right: 8px; flex-shrink: 0;
+    border-right: 1px solid var(--line); margin-right: 4px;
+  }
+  .tl-pill {
+    display: inline-flex; flex-direction: column; align-items: center;
+    flex-shrink: 0;
+    padding: 6px 12px; border-radius: 10px;
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,.02);
+    color: var(--muted);
+    font-size: 11px; text-decoration: none;
+    transition: all .12s ease;
+    min-width: 64px;
+  }
+  .tl-pill:hover {
+    color: var(--text); border-color: var(--accent);
+    background: rgba(195,154,74,.06); text-decoration: none;
+  }
+  .tl-pill.active {
+    color: var(--bg); background: var(--accent); border-color: var(--accent);
+    font-weight: 700;
+  }
+  .tl-pill .dow { font-size: 10px; opacity: .8; letter-spacing: .04em; text-transform: uppercase; }
+  .tl-pill .date { font-family: ui-monospace, monospace; font-size: 13px; margin-top: 2px; font-weight: 600; }
+  .tl-pill.future { opacity: .4; pointer-events: none; }
+
+  /* ── Header ──────────────────────────────────────────────── */
+  header.main {
+    display: flex; align-items: end; justify-content: space-between;
+    gap: 24px; padding-bottom: 22px; margin-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+  }
+  header.main .title { display: flex; align-items: baseline; gap: 14px; }
+  header.main .title h1 {
+    margin: 0; font-size: 30px; letter-spacing: -.02em; font-weight: 800;
+  }
+  header.main .title .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--hot); box-shadow: 0 0 0 4px rgba(225,90,90,.18);
+    animation: pulse 2.4s infinite;
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 0 0 4px rgba(225,90,90,.18); }
+    50%     { box-shadow: 0 0 0 9px rgba(225,90,90,.05); }
+  }
+  header.main .subtitle { color: var(--muted); font-size: 14px; }
+  header.main .meta { text-align: right; font-size: 13px; color: var(--muted); }
+  header.main .meta .date { color: var(--text); font-weight: 600; font-size: 15px; }
+  header.main .meta .tag {
+    display: inline-block; margin-top: 6px; padding: 3px 8px;
+    border: 1px solid var(--line); border-radius: 999px;
+    color: var(--muted); font-size: 11px; letter-spacing: .04em; text-transform: uppercase;
+  }
+
+  /* ── Section heading ─────────────────────────────────────── */
+  section { margin-top: 40px; }
+  .section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .section-head h2 {
+    margin: 0; font-size: 18px; font-weight: 700;
+    letter-spacing: .02em; text-transform: uppercase;
+  }
+  .section-head .rule { flex: 1; height: 1px; background: var(--line); }
+  .section-head .hint { color: var(--dim); font-size: 12px; }
+
+  /* ── BRIEFING (editorial) ────────────────────────────────── */
+  .briefing-wrap {
+    max-width: 740px; margin: 0 auto;
+  }
+  .briefing-head {
+    text-align: left; margin-bottom: 28px;
+    padding-bottom: 22px; border-bottom: 1px solid var(--line);
+  }
+  .briefing-head h2.kicker {
+    margin: 0; font-size: 12px; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--accent); font-weight: 700;
+  }
+  .briefing-head h1 {
+    margin: 8px 0 10px; font-size: 32px; line-height: 1.2;
+    letter-spacing: -.02em; font-weight: 800; color: var(--text);
+  }
+  .briefing-head .byline {
+    color: var(--muted); font-size: 13px;
+    display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+  }
+  .briefing-head .byline .dot-sep { color: var(--dim); }
+  .briefing-head .lede {
+    margin-top: 22px; font-size: 18px; line-height: 1.55;
+    color: var(--text); font-weight: 400;
+  }
+  .briefing-head .lede::first-letter {
+    font-size: 56px; line-height: 1; font-weight: 800;
+    float: left; padding: 4px 10px 0 0; color: var(--accent);
+  }
+
+  .briefing-body { font-size: 16px; line-height: 1.7; color: var(--body); }
+  .briefing-body section { margin-top: 36px; }
+  .briefing-body h3 {
+    margin: 0 0 12px; font-size: 22px; line-height: 1.25;
+    letter-spacing: -.01em; font-weight: 700; color: var(--text);
+  }
+  .briefing-body h3 .num {
+    color: var(--accent); margin-right: 10px; font-family: ui-monospace, monospace;
+    font-size: 18px; font-weight: 600;
+  }
+  .briefing-body p { margin: 0 0 14px; }
+  .briefing-body p strong { color: var(--text); font-weight: 600; }
+  .briefing-body em { color: var(--text); font-style: italic; }
+  .briefing-body ol, .briefing-body ul { margin: 12px 0 16px; padding-left: 20px; }
+  .briefing-body li { margin-bottom: 8px; }
+  .briefing-body blockquote.takeaway {
+    margin: 22px 0; padding: 14px 18px;
+    border-left: 3px solid var(--accent);
+    background: rgba(195,154,74,.06);
+    border-radius: 0 8px 8px 0;
+    color: var(--text); font-size: 15px; line-height: 1.6;
+  }
+  .briefing-body blockquote.takeaway strong { color: var(--accent); letter-spacing: .04em; text-transform: uppercase; font-size: 11px; display: block; margin-bottom: 6px; }
+  .sec-sources {
+    display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center;
+    margin: 4px 0 0; font-size: 12px; line-height: 1.4;
+  }
+  .sec-sources .lbl {
+    color: var(--dim); font-size: 10.5px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; margin-right: 2px;
+  }
+  .sec-sources a {
+    color: var(--muted); text-decoration: none;
+    padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px;
+  }
+  .sec-sources a:hover { color: var(--text); border-color: var(--accent); }
+  .src-index { margin-top: 0; }
+  .src-index ol { margin: 0; padding-left: 0; list-style: none; columns: 2 380px; column-gap: 28px; }
+  .src-index li { break-inside: avoid; margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+  .src-index li .ctx { display: block; color: var(--dim); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 3px; }
+  .src-index li a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line); word-break: break-word; }
+  .src-index li a:hover { border-color: var(--accent); }
+  .src-index li .host { color: var(--dim); font-size: 12px; margin-left: 6px; }
+  .briefing-end {
+    margin-top: 36px; padding-top: 22px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; text-align: center;
+  }
+
+  /* ── Grid for cards (Breaking News + Claude Code) ────────── */
+  .grid { display: grid; gap: 14px; }
+  .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 980px) { .grid.cols-3, .grid.cols-2 { grid-template-columns: 1fr; } }
+
+  .card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 18px 16px; box-shadow: var(--shadow);
+    position: relative; overflow: hidden;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; letter-spacing: -.005em; }
+  .card p  { margin: 0 0 10px; color: var(--muted); font-size: 13.5px; }
+  .card .row { display: flex; align-items: center; gap: 8px; }
+  .card ul { margin: 8px 0 0; padding-left: 18px; }
+  .card li { font-size: 13.5px; color: var(--muted); margin-bottom: 4px; }
+
+  /* ── Breaking News ───────────────────────────────────────── */
+  .news-card { padding-left: 18px; }
+  .news-card::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 4px; background: var(--accent-2);
+  }
+  .news-card.crit::before { background: var(--crit); }
+  .news-card.hot::before  { background: var(--hot); }
+  .news-card.warn::before { background: var(--warn); }
+  .news-card.info::before { background: var(--accent-2); }
+  .news-meta {
+    display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+    font-size: 12px; color: var(--dim); margin-top: 10px;
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 9px; border-radius: 999px;
+    border: 1px solid var(--line); color: var(--muted);
+    font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  }
+  .pill.crit { color: #f1bdfb; border-color: rgba(176,75,209,.45); background: rgba(176,75,209,.10); }
+  .pill.hot  { color: #ffc4c4; border-color: rgba(225,90,90,.4);  background: rgba(225,90,90,.08); }
+  .pill.warn { color: #ffd99a; border-color: rgba(224,168,87,.4); background: rgba(224,168,87,.08); }
+  .pill.info { color: #cfe0ff; border-color: rgba(122,162,247,.4); background: rgba(122,162,247,.08); }
+  .score {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 9px; border-radius: 999px;
+    background: rgba(255,255,255,.04); border: 1px solid var(--line);
+    font-family: ui-monospace, monospace; font-size: 11px; color: var(--text);
+  }
+  .score b { color: var(--accent); }
+
+  /* ── Claude Code ─────────────────────────────────────────── */
+  .cc-grid { grid-template-columns: 1.2fr .8fr; }
+  @media (max-width: 980px) { .cc-grid { grid-template-columns: 1fr; } }
+  .release {
+    display: flex; align-items: flex-start; gap: 12px; padding: 10px 0;
+    border-bottom: 1px dashed var(--line);
+  }
+  .release:last-child { border-bottom: none; }
+  .release .ver {
+    flex: 0 0 auto; min-width: 76px;
+    font-family: ui-monospace, monospace; font-size: 12.5px;
+    color: var(--accent); font-weight: 600;
+  }
+  .release .when { flex: 0 0 78px; color: var(--dim); font-size: 12px; font-family: ui-monospace, monospace; }
+  .release .what { color: var(--text); font-size: 13.5px; }
+  .release .what em { color: var(--muted); font-style: normal; }
+  .release .what strong { color: var(--text); }
+  .badge { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; }
+  .badge.feat { color: #b9efcb; background: rgba(110,195,139,.12); border: 1px solid rgba(110,195,139,.3); }
+  .badge.sec  { color: #ffc4c4; background: rgba(225,90,90,.12);  border: 1px solid rgba(225,90,90,.35); }
+  .badge.fix  { color: #ffd99a; background: rgba(224,168,87,.12); border: 1px solid rgba(224,168,87,.3); }
+  .src-card .links { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .src-card .links a {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 10px; border-radius: 8px;
+    border: 1px solid var(--line); background: rgba(255,255,255,.02);
+    color: var(--text); font-size: 13.5px;
+    transition: background .12s ease, border-color .12s ease;
+  }
+  .src-card .links a:hover { background: rgba(122,162,247,.06); border-color: rgba(122,162,247,.4); text-decoration: none; }
+  .src-card .links a .arrow { color: var(--dim); font-size: 12px; }
+
+  /* ── Snapshot banner (archive only) ──────────────────────── */
+  .snap-banner {
+    display: none;
+    background: rgba(195,154,74,.10);
+    border: 1px solid rgba(195,154,74,.3);
+    border-radius: 10px; padding: 10px 14px; margin-bottom: 18px;
+    color: var(--accent); font-size: 13px;
+    align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .snap-banner.show { display: flex; }
+
+  /* ── Footer ──────────────────────────────────────────────── */
+  footer {
+    margin-top: 60px; padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--dim); font-size: 12px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  footer .mono { color: var(--muted); }
+</style>
+</head>
+<body data-snapshot-date="2026-12-09" data-snapshot-mode="archive">
+<div class="wrap">
+
+  <!-- ─── Top Nav ─── -->
+  <nav class="topnav">
+    <a href="/agentic-info-dashboard/">📊 Übersicht</a>
+    <a href="/agentic-info-dashboard/ai-news/" class="active">📰 AI News (Tagesbriefing)</a>
+    <a href="/agentic-info-dashboard/youtube/">▶ YouTube Hot</a>
+    <a href="/agentic-info-dashboard/whoiswho/">👥 Who is Who</a>
+    <a href="/agentic-info-dashboard/sources/">📚 Quellen</a>
+    <a href="/agentic-info-dashboard/it-services/">🏢 IT-Services-Radar</a>
+    <a href="/agentic-info-dashboard/regulation/">⚖ Regulatorik</a>
+    <a href="/agentic-info-dashboard/coding-tools/">⌘ Coding-Tools</a>
+    <a href="/agentic-info-dashboard/calendar/">📅 Kalender</a>
+    <a href="/agentic-info-dashboard/extensions/">🧩 Extensions</a>
+  </nav>
+
+  <!-- ─── Timeline strip ─── -->
+  <div class="timeline-bar" id="timeline">
+    <span class="label">Zeitstrahl</span>
+    <!-- JS füllt aus archive/manifest.json. Fallback statisch: -->
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-20.html" data-date="2026-11-20">
+      <span class="dow">Fr</span><span class="date">20.11.</span>
+    </a>
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-21.html" data-date="2026-11-21">
+      <span class="dow">Sa</span><span class="date">21.11.</span>
+    </a>
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-22.html" data-date="2026-11-22">
+      <span class="dow">So</span><span class="date">22.11.</span>
+    </a>
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-23.html" data-date="2026-11-23">
+      <span class="dow">Mo</span><span class="date">23.11.</span>
+    </a>
+    <a class="tl-pill active" href="/agentic-info-dashboard/ai-news/" data-date="2026-11-24">
+      <span class="dow">Di</span><span class="date">24.11.</span>
+    </a>
+  </div>
+
+  <!-- ─── Snapshot Banner (nur in Archiv-Versionen) ─── -->
+  <div class="snap-banner" id="snap-banner">
+    <span>📌 Du siehst einen archivierten Snapshot.</span>
+    <a href="/agentic-info-dashboard/ai-news/">← Zurück zum heutigen Briefing</a>
+  </div>
+
+  <!-- ─── Header ─── -->
+  <header class="main">
+    <div class="title">
+      <span class="dot" title="Live"></span>
+      <div>
+        <h1>Agentic AI · Tagesbriefing</h1>
+        <div class="subtitle">Was heute zählt — in 10 Minuten Lesezeit auf den Punkt.</div>
+      </div>
+    </div>
+    <div class="meta">
+      <div class="date" id="today">Mittwoch, 9. Dezember 2026</div>
+      <div class="tag">Snapshot · KW 50 / 2026</div>
+    </div>
+  </header>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ════════════════ TAGESBRIEFING (Editorial) ═══════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <article class="briefing-wrap">
+
+    <header class="briefing-head">
+      <h2 class="kicker">Mittwoch &middot; Agentic AI &amp; GenAI</h2>
+      <h1>Coding-Agenten werden zur schnellsten Software der Welt: Cognition springt auf 78&nbsp;Milliarden &mdash; w&auml;hrend sich die Agentenschicht zwischen Verbraucher-Alltag und Enterprise-Kontrolle aufspannt</h1>
+      <div class="byline">
+        <span>&#9997;&#65039; Kuratiert &amp; analysiert</span>
+        <span class="dot-sep">&middot;</span>
+        <span>~9 Min Lesezeit</span>
+        <span class="dot-sep">&middot;</span>
+        <span id="byline-date">9. Dezember 2026</span>
+      </div>
+      <p class="lede">
+        Das Kapital hat eine klare Antwort darauf gegeben, wo in der Agenten-&Ouml;konomie das Geld hinflie&szlig;t: zu denen, die bauen. <strong>Cognition</strong>, Hersteller des Coding-Agenten <strong>Devin</strong>, sammelt <strong>&uuml;ber 3&nbsp;Mrd.&nbsp;$</strong> bei einer Bewertung von <strong>78&nbsp;Mrd.&nbsp;$</strong> ein &mdash; die dritte Runde des Jahres, nachdem die Marke im Mai noch bei 26 und im September bei 48&nbsp;Mrd.&nbsp;$ stand. Gemessen am Umsatzwachstum sind Coding-Agenten damit die am schnellsten wachsende Softwarekategorie der Welt. Zugleich teilt sich die Agentenschicht sichtbar in zwei Richtungen: Sie wird <strong>Verbraucher-Alltag</strong> &mdash; <strong>Meta</strong> bringt seinen pers&ouml;nlichen Agenten <strong>Muse</strong> in die EU, mitten in den strengsten Regulierungsraum der Welt &mdash; und zugleich <strong>Enterprise-Pflicht</strong>: <strong>Red&nbsp;Hat</strong> stellt mit AI&nbsp;3.6 autonome Agenten unter betriebliche Kontrolle, und frisches Sicherheits-Kapital (Kora&nbsp;Security, 20&nbsp;Mio.&nbsp;$) zieht nach. Bauen, nutzen, einhegen &mdash; alle drei Bewegungen beschleunigen heute gleichzeitig, und sie geh&ouml;ren zusammen.
+      </p>
+    </header>
+
+    <div class="briefing-body">
+
+      <section>
+        <h3><span class="num">01</span>Cognition auf 78&nbsp;Milliarden: Coding-Agenten sind die am schnellsten wachsende Software der Welt</h3>
+        <p>Die klarste Nachricht des Tages ist eine Zahl. <strong>Cognition</strong>, das Unternehmen hinter dem autonomen Coding-Agenten <strong>Devin</strong>, hat <strong>mehr als 3&nbsp;Mrd.&nbsp;$</strong> frisches Kapital bei einer Post-Money-Bewertung von <strong>78&nbsp;Mrd.&nbsp;$</strong> eingesammelt &mdash; angef&uuml;hrt von Founders&nbsp;Fund, General&nbsp;Catalyst, Lightspeed, Khosla&nbsp;Ventures und Avenir. Es ist bereits die dritte Runde dieses Jahres: Im Mai lag die Marke bei 26, im September bei 48&nbsp;Mrd.&nbsp;$. Bloomberg hatte die Gespr&auml;che am 21.&nbsp;November zuerst bei einer 75-Mrd.-$-Bewertung gemeldet. Den Sprung rechtfertigt Cognition mit Wachstum, das selbst f&uuml;r diesen Markt ungew&ouml;hnlich ist: Die annualisierte Umsatz-Run-Rate sei in rund drei Monaten von knapp <strong>900&nbsp;Mio.&nbsp;$ auf &uuml;ber 1,4&nbsp;Mrd.&nbsp;$</strong> gestiegen.</p>
+        <p>Man sollte beide Seiten dieser Zahl ernst nehmen. Die Wachstumsrate ist real und beschreibt eine Kategorie, die vor zw&ouml;lf Monaten noch als Demo galt &mdash; Coding-Agenten sind, am Umsatztempo gemessen, die am schnellsten wachsende Softwareklasse der Gegenwart; es ist dieselbe These, die im Fr&uuml;hjahr Cursors 60-Mrd.-$-Marke trug, nur eine Stufe h&ouml;her. Zugleich ist das implizite Vielfache &mdash; rund das 56-Fache der gemeldeten Run-Rate &mdash; eine Wette auf Ausf&uuml;hrung, nicht auf heutige Gewinne: Die Run-Rate ist eine Momentaufnahme, keine Jahresbilanz, und die Konkurrenz (Claude Code, OpenAIs Codex, Cursor, Googles Antigravity) dr&uuml;ckt gleichzeitig auf Preise und Differenzierung. Die n&uuml;chterne Lesart: Der Kapitalmarkt bepreist nicht, was Devin heute verdient, sondern dass das Schreiben von Software selbst zur Agenten-Dom&auml;ne wird. Trifft das zu, ist 78&nbsp;Mrd.&nbsp;$ fr&uuml;h; trifft es nicht in diesem Tempo zu, ist es die teuerste Korrektur des Zyklus.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html" target="_blank" rel="noreferrer">Yahoo&nbsp;Finance &mdash; Cognition AI holt 3&nbsp;Mrd.&nbsp;$ bei 78&nbsp;Mrd.&nbsp;$ Bewertung (03.12.2026)</a><a href="https://skills-hub.ai/blog/cognition-78b-devin-ai-coding-agents-2026" target="_blank" rel="noreferrer">Skills&nbsp;Hub &mdash; Cognition erreicht 78&nbsp;Mrd.&nbsp;$: Coding-Agenten als schnellstwachsende Software</a><a href="https://aifundingtracker.com/cognition-funding/" target="_blank" rel="noreferrer">AI&nbsp;Funding&nbsp;Tracker &mdash; Cognition: &uuml;ber 3&nbsp;Mrd.&nbsp;$ bei 78&nbsp;Mrd.&nbsp;$ (Run-Rate-Verlauf)</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          Wenn das Schreiben von Code zur Agenten-Dom&auml;ne wird, verschiebt sich der Wert von der geschriebenen Zeile zur Architektur, Integration und Abnahme darum herum. F&uuml;r Dienstleister hei&szlig;t das: klassisches Zeit-und-Material-Gesch&auml;ft im Mid-Level-Coding ger&auml;t unter Mengendruck, w&auml;hrend Nachfrage nach dem entsteht, was ein Agent gerade <em>nicht</em> allein kann &mdash; Problemschnitt, Datenmodell, Review-Gates, Betrieb. Und die Bewertung ist eine Mahnung f&uuml;rs Erwartungsmanagement: 78&nbsp;Mrd.&nbsp;$ beschreiben eine Zukunftswette, kein Reifezeugnis einer Technologie, die Kunden heute produktiv absichern m&uuml;ssen.
+        </blockquote>
+      </section>
+
+      <section>
+        <h3><span class="num">02</span>Die Agentenschicht geht unter Kontrolle: Red&nbsp;Hat zieht Leitplanken ein, das Sicherheits-Kapital zieht nach</h3>
+        <p>W&auml;hrend das Kapital die Erbauer feiert, arbeitet die andere H&auml;lfte des Marktes daran, die Agenten einzuhegen &mdash; und sie tut es jetzt im Betriebssystem-Unterbau. <strong>Red&nbsp;Hat</strong> ver&ouml;ffentlichte am <strong>8.&nbsp;Dezember</strong> <strong>Red&nbsp;Hat&nbsp;AI&nbsp;3.6</strong>, ein Update seiner Enterprise-AI-Plattform mit dem ausdr&uuml;cklichen Ziel, autonome Agenten unter betriebliche Kontrolle zu bringen. Zwei Bausteine stechen hervor: <strong>OpenShell</strong> f&uuml;hrt Agenten in einer isolierten Ausf&uuml;hrungsumgebung aus &mdash; ein Agent, der Werkzeuge aufruft und Code ausf&uuml;hrt, tut das in einer abgeschotteten Zelle statt direkt auf dem Produktivsystem &mdash;, und eine erweiterte <strong>Gateway-Governance</strong> regelt den Zugriff auf Gesch&auml;ftswerkzeuge und externe Modelle. Das ist die infrastrukturnahe Antwort auf dieselbe Frage, die vergangene Woche F5s 700-Mio.-$-Kauf von Zenity, Akamais Agent-Security-Produkt und AWS&rsquo; AI&nbsp;Factories trieb: nicht <em>ob</em> Agenten laufen, sondern <em>in welchem K&auml;fig</em>.</p>
+        <p>Dass daraus eine eigene Investitionskategorie geworden ist, zeigt der Blick auf das Kapital: <strong>Kora&nbsp;Security</strong> trat am <strong>7.&nbsp;Dezember</strong> mit <strong>20&nbsp;Mio.&nbsp;$</strong> Seed-Finanzierung aus dem Stand an, um KI-Agenten f&uuml;r Sicherheitsteams zu bauen. Die Bewegung der Vorwoche setzt sich damit nahtlos fort: Innerhalb von Tagen verdichten sich Betriebssystem-Leitplanken (Red&nbsp;Hat), Plattform-Governance (AWS, Salesforce), Zukauf (F5/Zenity) und frisches Startup-Geld (Kora) zu einer gemeinsamen Wette &mdash; die n&auml;chste gro&szlig;e Ausgabenposition der Unternehmen ist nicht das Modell, sondern dessen Einhegung. Bemerkenswert ist die Konsistenz &uuml;ber die Ebenen: Isolation, Identit&auml;t, Least-Privilege und Audit tauchen in jedem dieser Produkte wieder auf, nur an jeweils anderer Stelle des Stacks.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36" target="_blank" rel="noreferrer">Red&nbsp;Hat &mdash; Autonome AI-Agenten unter Enterprise-Kontrolle: Red&nbsp;Hat&nbsp;AI&nbsp;3.6 (08.12.2026)</a><a href="https://scworld.com/brief/kora-security-launches-with-20-million-dollars-to-deploy-enterprise-ai-agents" target="_blank" rel="noreferrer">SC&nbsp;World &mdash; Kora&nbsp;Security startet mit 20&nbsp;Mio.&nbsp;$ f&uuml;r Enterprise-AI-Agenten (07.12.2026)</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          Agenten-Einhegung ist keine Produktfunktion mehr, sondern eine Schicht, die &uuml;ber mehrere Ebenen integriert, konfiguriert und betrieben werden will &mdash; vom isolierten Runtime (OpenShell) &uuml;ber das Gateway bis zur Identit&auml;t. Das ist Integrations- und Betriebsarbeit, keine Lizenz: Agenten-Inventar, Isolations- und Egress-Policies, Least-Privilege je Werkzeug, revisionssichere Audit-Trails &mdash; andockend an NIS-2 und DORA. Wichtig fürs Angebot: herstellerneutral bleiben, weil die Konsolidierung noch l&auml;uft; wer sich heute an ein einzelnes Werkzeug kettet, kauft das Lock-in der n&auml;chsten &Uuml;bernahme gleich mit.
+        </blockquote>
+      </section>
+
+      <section>
+        <h3><span class="num">03</span>Der Verbraucher-Agent erreicht Europa: Meta&nbsp;Muse startet in der EU &mdash; mit offener DMA-Frage</h3>
+        <p>Am anderen Ende des Marktes wird der Agent zum Alltagsgegenstand. <strong>Meta</strong> hat am <strong>7.&nbsp;Dezember</strong> seinen pers&ouml;nlichen Agenten <strong>Muse</strong> EU-weit f&uuml;r Erwachsene ab 18 freigeschaltet &mdash; kostenlos, mit optionalen Bezahlstufen f&uuml;r intensive Nutzung. Erreichbar ist er &uuml;ber iOS, Android und das Web, und dieselbe Instanz antwortet auch in <strong>WhatsApp</strong>; das Ged&auml;chtnis wandert zwischen App und Messenger mit. Nutzer benennen den Agenten, w&auml;hlen Aussehen und Charakter und entscheiden, ob er in der App, in WhatsApp oder in beidem l&auml;uft. Technisch l&auml;uft Muse in einer dedizierten virtuellen Maschine, die Agent und Nutzerdaten h&auml;lt; Meta betont, die Gespr&auml;che und die Daten darin flössen nicht in die Werbesysteme. Gestartet war Muse im September in den USA.</p>
+        <p>Interessant ist weniger das Produkt als der Ort: Ein handelnder Verbraucher-Agent, der E-Mails schreibt, bucht und bezahlt, trifft in der EU auf den dichtesten Regulierungsraum der Welt. Die EU-Kommission erkl&auml;rte, Muse sei <em>noch nicht</em> als zentraler Plattformdienst unter dem Digital&nbsp;Markets&nbsp;Act eingestuft; Meta habe den Start vorab angek&uuml;ndigt. Auff&auml;llig ist zudem, dass Meta &mdash; anders als beim UK-Start am 24.&nbsp;November, wo 15&nbsp;Partner namentlich genannt wurden &mdash; in der EU <em>keine</em> Connector-Partner benennt. Beides zusammen zeichnet das eigentliche Bild: Der handelnde Agent ist schneller am Markt als die Regeln, unter denen er handeln soll. Wer er anrufen, was er in fremden Diensten tun darf und wer haftet, wenn er fehlbucht, bleibt im Moment des Starts offen &mdash; genau die Fragen, die Citi vergangenen Monat per AGB auf die Kunden abw&auml;lzte.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noreferrer">Meta Newsroom &mdash; Muse ist jetzt in der EU verf&uuml;gbar (07.12.2026)</a><a href="https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/" target="_blank" rel="noreferrer">9to5Mac &mdash; Metas Muse-Agent expandiert in die EU (07.12.2026)</a><a href="https://ppc.land/metas-muse-reaches-the-eu-with-no-named-partners-after-15-in-the-uk/" target="_blank" rel="noreferrer">PPC&nbsp;Land &mdash; Muse erreicht die EU ohne benannte Partner (nach 15 in UK)</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          Der Verbraucher-Agent zieht die Haftungs- und Compliance-Frage in die Breite: Wenn Millionen EU-Nutzer einen handelnden Agenten in WhatsApp haben, wird &bdquo;wer haftet, wenn der Agent handelt&ldquo; vom Rand- zum Massenthema &mdash; mit DMA-, DSGVO- und Art.-50-Transparenzbezug. F&uuml;r regulierte DACH-Branchen ist die Lehre doppelt: Erstens treffen Kunden-Agenten jetzt auf eine Nutzerschaft, die private Agenten gewohnt ist; zweitens wird die ungekl&auml;rte Partner-/Connector-Frage zur Blaupause daf&uuml;r, wie heikel die Integration handelnder Agenten in Drittdienste bleibt.
+        </blockquote>
+      </section>
+
+      <div class="briefing-end">
+        <strong>Was als N&auml;chstes zu beobachten ist:</strong> Bei <strong>Cognition</strong> z&auml;hlt, ob die 1,4-Mrd.-$-Run-Rate in eine belastbare Jahresbilanz m&uuml;ndet und wie sich das Vielfache h&auml;lt, wenn Claude&nbsp;Code, Codex und Cursor den Preisdruck erh&ouml;hen. Bei <strong>Red&nbsp;Hat&nbsp;AI&nbsp;3.6</strong> ist offen, wie schnell OpenShell und die Gateway-Governance in realen Enterprise-Landschaften ankommen &mdash; und ob sich die Einhegungs-Werkzeuge der verschiedenen Ebenen (Red&nbsp;Hat, AWS, F5/Zenity) auf gemeinsame Standards statt Silos zubewegen. Bei <strong>Meta&nbsp;Muse</strong> ist die DMA-Einstufung der eigentliche Beobachtungspunkt: Stuft die EU-Kommission den handelnden Agenten sp&auml;ter als zentralen Plattformdienst ein, &auml;ndert das die Regeln f&uuml;r alle Verbraucher-Agenten. Und beim <strong>Sicherheits-Kapital</strong> (Kora und Folgende) lohnt der Blick, ob daraus Produkte werden, die &uuml;ber das reine Inventarisieren hinaus wirklich Aktionen zur Laufzeit stoppen. Claude Code steht aktuell bei <code>v2.1.340</code>.
+      </div>
+
+    </div>
+
+  </article>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ════════════════════ BREAKING NEWS ═══════════════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <section>
+    <div class="section-head">
+      <h2>⚡ Breaking News</h2>
+      <div class="rule"></div>
+      <div class="hint">LLM-Score 1–10 · letzte 7 Tage</div>
+    </div>
+
+    <div class="grid cols-3">
+
+      <article class="card news-card crit">
+        <div class="row">
+          <span class="pill crit">M&amp;A</span>
+          <span class="score">Score <b>9</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Cognition holt &uuml;ber 3&nbsp;Mrd.&nbsp;$ bei 78&nbsp;Mrd.&nbsp;$ &mdash; dritte Runde des Jahres</h3>
+        <p><strong>Cognition</strong> (Coding-Agent <strong>Devin</strong>) sammelt <strong>&gt;3&nbsp;Mrd.&nbsp;$</strong> bei <strong>78&nbsp;Mrd.&nbsp;$</strong> Post-Money (Founders&nbsp;Fund, General&nbsp;Catalyst, Lightspeed, Khosla, Avenir) &mdash; nach 26&nbsp;Mrd. im Mai und 48&nbsp;Mrd. im September. Die Run-Rate sei in ~3&nbsp;Monaten von ~900&nbsp;Mio. auf &gt;1,4&nbsp;Mrd.&nbsp;$ gestiegen (~56&times;). Coding-Agenten sind die schnellstwachsende Softwareklasse.</p>
+        <div class="news-meta">
+          <span>&#128197; 03.12.2026</span><span>&middot;</span><span>&#127970; Cognition</span><span>&middot;</span>
+          <a href="https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html" target="_blank" rel="noreferrer">finance.yahoo.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card warn">
+        <div class="row">
+          <span class="pill warn">Tooling</span>
+          <span class="score">Score <b>7</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Meta Muse startet EU-weit &mdash; pers&ouml;nlicher Agent in App und WhatsApp</h3>
+        <p><strong>Meta</strong> schaltet <strong>Muse</strong> EU-weit f&uuml;r Erwachsene (18+) frei: kostenlos mit Bezahlstufen, &uuml;ber iOS/Android/Web und <strong>WhatsApp</strong>, Ged&auml;chtnis wandert mit, l&auml;uft in dedizierter VM (nicht f&uuml;r Werbung). Die EU-Kommission: noch <em>nicht</em> als DMA-Plattformdienst eingestuft; anders als in UK <em>keine</em> benannten EU-Partner.</p>
+        <div class="news-meta">
+          <span>&#128197; 07.12.2026</span><span>&middot;</span><span>&#127970; Meta</span><span>&middot;</span>
+          <a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noreferrer">about.fb.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Tooling</span>
+          <span class="score">Score <b>7</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Red&nbsp;Hat&nbsp;AI&nbsp;3.6 bringt autonome Agenten unter Enterprise-Kontrolle</h3>
+        <p><strong>Red&nbsp;Hat</strong> bringt mit <strong>AI&nbsp;3.6</strong> <strong>OpenShell</strong> (isolierte Agenten-Ausf&uuml;hrung) und eine erweiterte <strong>Gateway-Governance</strong> f&uuml;r Gesch&auml;ftswerkzeuge und externe Modelle &mdash; die infrastrukturnahe Antwort auf dieselbe Frage wie F5/Zenity und AWS: nicht <em>ob</em> Agenten laufen, sondern in welchem K&auml;fig.</p>
+        <div class="news-meta">
+          <span>&#128197; 08.12.2026</span><span>&middot;</span><span>&#127970; Red&nbsp;Hat</span><span>&middot;</span>
+          <a href="https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36" target="_blank" rel="noreferrer">redhat.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Security</span>
+          <span class="score">Score <b>5</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Kora Security startet mit 20&nbsp;Mio.&nbsp;$ f&uuml;r Enterprise-Sicherheits-Agenten</h3>
+        <p><strong>Kora&nbsp;Security</strong> tritt mit <strong>20&nbsp;Mio.&nbsp;$</strong> Seed aus dem Stand an, um KI-Agenten f&uuml;r Sicherheitsteams zu bauen. Ein weiterer Beleg, dass die Agenten-Sicherheit zur eigenst&auml;ndigen, kapitalgetriebenen Kategorie geworden ist &mdash; parallel zu F5/Zenity und Red&nbsp;Hats Leitplanken.</p>
+        <div class="news-meta">
+          <span>&#128197; 07.12.2026</span><span>&middot;</span><span>&#127970; Kora Security</span><span>&middot;</span>
+          <a href="https://scworld.com/brief/kora-security-launches-with-20-million-dollars-to-deploy-enterprise-ai-agents" target="_blank" rel="noreferrer">scworld.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Tooling</span>
+          <span class="score">Score <b>5</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">ACTAVA startet Agent Cloud &mdash; baut, testet und steuert Enterprise-Agenten</h3>
+        <p><strong>ACTAVA</strong> bringt <strong>Agent Cloud</strong>: eine Plattform, die das Bauen, Testen und Ausrollen von Enterprise-KI-Systemen automatisiert und auch Agenten governt, die mit <strong>Claude&nbsp;Code</strong> und OpenAIs <strong>Codex</strong> gebaut wurden. Teil der Dezember-Welle an Enterprise-Agenten-Plattformen.</p>
+        <div class="news-meta">
+          <span>&#128197; 08.12.2026</span><span>&middot;</span><span>&#127970; ACTAVA</span><span>&middot;</span>
+          <a href="https://www.globenewswire.com/news-release/2026/12/08/3417128/0/en/actava-launches-agent-cloud-to-accelerate-enterprise-ai-deployment.html" target="_blank" rel="noreferrer">globenewswire.com</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ═══════════════ QUELLEN (Gerüst, JS füllt) ═══════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <section id="quellen">
+    <div class="section-head">
+      <h2>📎 Quellen dieses Briefings</h2>
+      <div class="rule"></div>
+      <div class="hint">aus Briefing-Abschnitten und Breaking News</div>
+    </div>
+    <div class="card src-index"><ol id="src-index-list"><li>Quellen stehen direkt unter jedem Abschnitt und auf jeder Karte.</li></ol></div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ═════════════════════ CLAUDE CODE ═══════════════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <section>
+    <div class="section-head">
+      <h2>🛠 Claude Code · Releases &amp; Watch</h2>
+      <div class="rule"></div>
+      <div class="hint">Quelle: anthropics/claude-code · GitHub Releases</div>
+    </div>
+
+    <div class="grid cc-grid">
+
+      <article class="card">
+        <h3>Letzte Releases</h3>
+        <p>Aktuelle Version <code>v2.1.340</code> (08.12.) ist ein Admin- und Stabilit&auml;ts-Release mit mehreren f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen zentralen Fixes: <code>claude -p</code> <strong>warnt jetzt, wenn es sein Transcript nicht speichern kann</strong>; der <strong>H&auml;nger, wenn git nicht antwortet</strong> (beim Beenden, Fortsetzen oder im Worktree), ist behoben; <strong>nach einem Kill mitten in der Antwort fehlen keine Nachrichten mehr</strong> in der fortgesetzten Konversation; und der <strong>Auto-Modus verweigert nicht mehr viele Aktionen, die einer deiner Hooks ge&auml;ndert hat</strong>. F&uuml;r verwaltete Orgs kommen <code>lockedEffortLevel</code> in den Managed Settings, Google-Sign-in im <code>/login</code> f&uuml;r Vertex-Orgs, Gateway-<code>managed.require_loaded_settings</code> (weist Anfragen ab, deren Claude Code die Org-Settings nicht geladen hat) samt IP/User-Agent in den Audit-Events und eine Warnung zu vier Claude-Desktop-Settings, die am 17.&nbsp;Dezember auslaufen, hinzu; dazu ein Fix f&uuml;r abst&uuml;rzende Intel-x64-Linux-Container auf Apple-Silicon-Macs. Davor war <code>v2.1.339</code> (07.12.) ein riesiger Stabilit&auml;ts-Sweep mit mehreren f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen zentralen Fixes: <strong>Worktrees werden nicht mehr gel&ouml;scht</strong>, obwohl gerade Arbeit darin gesichert wurde, ein Workflow darin lief oder die Session darin gestartet wurde; die <strong>erste Nachricht nach Pause/Resume</strong> wird nicht mehr doppelt gesendet und doppelt auf die Nutzung gez&auml;hlt; <strong>wiederkehrende geplante Tasks</strong> &uuml;berspringen nach Resume/Neustart keinen Lauf mehr und feuern nicht mehr zus&auml;tzlich bei <code>*/11</code>- und <code>*/55</code>-Schedules; Konversationen gehen auf <strong>verschl&uuml;sselten Linux-Home-Verzeichnissen</strong> mit langem Projektpfad nicht mehr verloren; Subagenten w&auml;hlen seltener ungefragt ein teureres Modell, und der Speicherverbrauch in Ordnern mit sehr vielen Dateien (Home-Verzeichnis) sinkt. Dazu: <strong>Haiku&nbsp;5.5</strong> in <code>/model</code> auf Bedrock/Vertex/Foundry, eine Warnung, dass der eingebaute Safety-Check des Auto-Modus ausl&auml;uft (serverseitig ersetzt), numerische Env-Variablen verlieren ihre Einheit nicht mehr (<code>64k</code> = 64000, <code>60s</code>-Dauern werden ignoriert statt als 60 gelesen), <code>~</code> wird auch in <code>--settings=~/...</code>-Flags expandiert &mdash; und der 2.1.337-Fix f&uuml;r wiederholt abgelehnte Cloud-Anfragen am Usage-Limit wurde <em>zur&uuml;ckgenommen</em> (er konnte Claude nach &bdquo;Stop&ldquo; erneut starten lassen). Davor war <code>v2.1.337</code> (04.12.) einer der gr&ouml;&szlig;ten Bugfix-Sweeps seit Wochen &mdash; und f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen genau an der richtigen Stelle: <code>claude -p</code> und SDK-L&auml;ufe beenden jetzt mit <strong><code>is_error: true</code> und Exit&nbsp;1</strong>, wenn der Auto-Modus eine Aktion <em>nicht pr&uuml;fen</em> konnte (Opt-out via <code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code>) &mdash; ein weiterer stiller Falsch-Erfolg ist damit zu; dazu behoben: <code>--model default</code> scheiterte auf Amazon&nbsp;Bedrock (Mantle) in Headless-L&auml;ufen, wenn das neueste Opus-Modell nicht aktiviert war, der <strong>Git-Branch/Status ging nach Kompaktierung</strong> in Ordnern mit langsamem <code>git status</code> verloren, Background-Sessions wurden mit &bdquo;Session not responding&ldquo; neu gestartet, obwohl sie nur langsam starteten, Cloud-Sessions an einem Usage-Limit schickten pro Benachrichtigung eine abgelehnte Anfrage, und die <strong>Regression aus 2.1.333</strong> (Start scheiterte bei altem Tool-Namen oder blo&szlig;em <code>*</code> in <code>--allowedTools</code>/<code>--tools</code>) ist gefixt; der Speicherverbrauch von <code>claude -p</code> sinkt. Davor war <code>v2.1.336</code> (03.12.) vor allem ein riesiger Stabilit&auml;ts- und Enterprise-Sweep: Hooks &amp; Statuszeile aus Anthropics <strong>Enterprise Admin Console</strong>, Base-URL-Unterst&uuml;tzung f&uuml;r Bedrock/Mantle/Vertex/Foundry in verwalteten Orgs &mdash; und f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen zwei gezielte Stellschrauben: <code>CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS</code> (beendet die Wartezeit eines Subagenten an manchen Usage-Limits, statt bis zum Reset zu schlafen) und <code>BASH_DEFAULT_BACKGROUND_TIMEOUT_MS</code>. Behoben u.&nbsp;a.: ein h&auml;ngendes <code>claude -p</code> beim Beenden, wenn eine Plugin-npm-Registry blockt, ein bis zu 10&nbsp;min h&auml;ngender Worktree-Exit bei langsamem git, ein One-shot-<code>-p</code>, das innerhalb einer Desktop-/Cloud-/Remote-Session auf einen Background-Status-Request wartete, und eine <strong>Regression aus 2.1.335</strong> (Session antwortet ohne Fehler nicht mehr). Davor brachte <code>v2.1.335</code> (03.12.) <code>claude mcp add --web</code> (f&uuml;gt einen Remote-MCP-Server vom Terminal aus als claude.ai-Connector hinzu, auf bezahlten Pl&auml;nen) und <strong>Tab-Vervollst&auml;ndigung f&uuml;r die Argumente von <code>/model</code>, <code>/effort</code>, <code>/mcp</code>, <code>/advisor</code>, <code>/tui</code> und <code>/color</code></strong> (in diesen sowie den <code>/plugin</code>- und <code>/config</code>-Men&uuml;s f&uuml;hrt Enter die markierte Auswahl aus). Davor brachte <code>v2.1.334</code> (01.12.) eine <strong>Suchbox in <code>/model</code></strong> (ab 25+ Modellen, matcht Namen und Modell-IDs), <strong>folder-level <code>REVIEW.md</code></strong> in <code>/code-review</code> (lokale Reviews folgen auch REVIEW.md-Dateien oberhalb einer Änderung), eine <strong>Auto-Compact-Window-Zeile</strong> in <code>/config</code> sowie neue Cache-/Long-Prompt-Preise in <code>modelPricing</code>. Für unbeaufsichtigte Läufe wie diesen zählen vor allem die Fixes: Anfragen mit <strong>abgeschaltetem Thinking</strong> scheitern auf Modellen, die das nicht erlauben, nicht mehr — Claude sendet ohne die Einstellung erneut; mTLS-Sessions wechseln nach einem einzelnen temporären 400er-Zertifikatsfehler nicht mehr auf abgelaufene Zertifikatsdateien; und mehrere <strong>Worktree-Fehler</strong> (falscher Startbranch nach Repo-Wechsel, verlorener unpushed-Commit beim Fortsetzen) sind behoben; dazu prüft <code>claude gateway --check config</code> eine Config ohne Start. Davor war <code>v2.1.333</code> (30.11.) für unbeaufsichtigte Läufe wie diesen besonders wichtig: <code>claude -p</code> verliert auf macOS/Linux nicht mehr das <strong>Ende der gepipten Ausgabe</strong> (wartet bis zu 30 s und warnt, falls etwas ungelesen bleibt), der erste Prompt bzw. <code>-p</code> hängt bei <strong>langsamem <code>git status</code></strong> nicht mehr bis zu 10 min (macht nach 30 s weiter), große Datei- und MCP-Reads, <code>@</code>-Mentions und <code>/context</code> hängen nicht mehr endlos, und der <strong>Background-Fallback auf ein nicht verfügbares Modell</strong> nach <code>--model default</code> ist behoben. Dazu kommen <strong>REVIEW.md-Support in <code>/code-review</code></strong> (lokale Reviews folgen der REVIEW.md im Default-Branch), die Möglichkeit, <strong>einen einzelnen Workflow-Agenten zu stoppen</strong>, während die übrigen weiterlaufen, ein <code>spend_limit_reached</code>-Fehlercode im Gateway-429 und ein breiter Ausbau der Mod-/Plugin-API. Davor brachte <code>v2.1.332</code> (25.11.) <strong>Skills aus MCP-Servern</strong> (Beta): Sie erscheinen im <code>/</code>-Menü als <code>server:skill</code>, andere Skills behalten ihren Namen. Dazu kommt der Hook-Event <code>PreSkillShellCommand</code>, der die <strong>Inline-Shell-Befehle eines Skills oder Commands beim Laden ablehnen</strong> kann (auf 2.1.331 und älter öffnet eine Settings-Datei, die ihn nennt, beim Start einen Dialog) — ein Sicherheits-Baustein, der für unbeaufsichtigte Läufe wie diesen zählt; sowie „Always deliver" im Prompt für zurückgehaltene Nachrichten anderer Sessions. Davor erweiterte <code>v2.1.331</code> (23.11.) die Enterprise- und Gateway-Linie: <strong>Code Mode</strong> läuft jetzt auch in Terminal-Sessions auf <strong>Amazon Bedrock</strong>, Google Clouds Agent Platform, Microsoft Foundry und der Claude Platform auf AWS; die Claude-Apps-Gateway liest mit <code>oidc.groups_jsonpath</code> Gruppen aus verschachtelten OIDC-Claims (ein kleiner JSONPath-Teil nach RFC 9535); und <code>claude doctor</code> bekommt einen <strong>API-Connectivity-Abschnitt</strong>, der meldet, ob die API erreichbar ist — für unbeaufsichtigte Läufe wie diesen ein nützlicher Preflight. Davor war <code>v2.1.330</code> (20.11.) ein breiter Stabilitäts- und Governance-Release: Neu sind die <strong>Anmeldung an Organisationen aus Anthropics Enterprise Admin Console</strong> (Claude Code übernimmt nach <code>claude auth login</code> die Org-Settings und deren Cloud-Provider/Gateway), der eingebaute Mod <strong>easel</strong> (zeichnet auf Wunsch Charts, in <code>/config</code> abschaltbar) und zahlreiche <code>--start-dir</code>/Metrics-Optionen für Self-hosted-Runner. Für unbeaufsichtigte Läufe wie diesen zählen zwei Fixes besonders: <code>claude -p</code> beendet jetzt mit <strong>Exit 1 statt stiller 0</strong>, wenn der Output auf eine volle Platte läuft, und ein auf Bedrock <strong>gepinntes Opus-Modell wird nicht mehr ignoriert</strong> (kein stiller Fallback auf ein nicht verfügbares Default-Modell mehr). Dazu behoben: Einfrieren nach dem Kompaktieren langer Konversationen, hängende/leere <strong>WebFetch</strong>-Aufrufe, <code>ExitWorktree</code>, das das Worktree einer anderen laufenden Session löschte, und verlorene User-Settings bei gleichzeitigem Speichern. <strong>Geändert</strong>: wiederkehrende Tasks und <code>/loop</code> laufen jetzt bis zu <strong>30 statt 7 Tage</strong>, solange die Session lebt; mehr <code>rm</code>-Befehle Richtung Root/Home/Arbeitsordner fragen nach (wo niemand antworten kann, werden sie verweigert); und der automatische <code>max_tokens</code>-Retry aus 2.1.329 ist <strong>wieder da</strong>. Davor ergänzte <code>v2.1.329</code> (19.11.) eine <strong>Trust-Dialog-Warnung</strong>, die anzeigt, wo die Hooks eines Ordners deklariert sind, eine <strong>Warnung in Claude Desktop und anderen nicht-interaktiven Hosts</strong>, wenn Hooks aus Managed Settings nicht laden, und nimmt <strong>geplante Tasks, <code>/loop</code>-Wakeups, das Ziel und Forks dieser Session in <code>/tasks</code></strong> auf (<code>x</code> stoppt einen nach Rückfrage) — dazu eine „Server message"-Zeile. Davor brachte <code>v2.1.328</code> (19.11.) den <strong>Auto-Modus für Claude Opus 4.6 und Sonnet 4.6</strong> auf Amazon Bedrock, Google Clouds Agent Platform, Microsoft Foundry und das Claude-Apps-Gateway — interaktive Sessions ohne gesetzten Permission-Modus starten jetzt darin — sowie <code>onFailure: "block"</code> für <code>mcp_tool</code>-Hooks (wie schon für Command- und HTTP-Hooks). Davor ergänzte <code>v2.1.327</code> (17.11.) eine <strong>Bestätigung, bevor <code>/install-github-app</code></strong> ein Repository verändert, <code>claude mcp add-json &lt;name&gt; -</code> zum Einlesen der Server-JSON aus stdin (hält Tokens von der Kommandozeile fern; nicht innerhalb einer Session), einen Hinweis, wenn sich ältere Nachrichten einer fortgesetzten Session nicht laden lassen, und eine Liste in <code>/status</code> defekter Agent-, Skill-, Command- und Output-Style-Dateien, Keybinding-Fehler, einer nicht verfügbaren Sandbox, ignorierter Permission-Settings und Hook-Matcher. Davor schaltet <code>v2.1.326</code> (16.11.) <strong>Code Mode</strong> automatisch ein, wenn <strong>Agent-Teams</strong> aktiv sind — Sessions mit eingeschalteten Teams starten jetzt im Code Mode —, warnt beim Start, wenn ein <code>--allowedTools</code>-, <code>--disallowedTools</code>- oder <code>--tools</code>-Wert einen Eintrag enthält, der nicht wie eine vollständige Regel aussieht, und erklärt in einer neuen Meldung, warum MCP-Server nicht mehr geladen werden, sobald ein Administrator Managed Settings setzt. Davor schloss <code>v2.1.325</code> (13.11.) eine <strong>Sicherheitslücke im zstd-Decoding</strong> komprimierter Responses, ergänzte einen Spinner-Hinweis in VS Code zum erneuten Ausführen einer Notebook-Zelle (sobald Claude ein Jupyter-Notebook gelesen oder editiert hat) und eine Zusatzzeile unter der Org-Fehlermeldung. Davor führte <code>v2.1.323</code> (12.11.) <strong>Code Mode</strong> ein — ein experimentelles Opt-in, in dem Claude <strong>JavaScript schreibt, um seine Tools aufzurufen</strong> (org-weit abschaltbar); dazu kommen <code>engines["claude-code"]</code> in <code>plugin.json</code> (Plugins außerhalb ihres angegebenen Versionsbereichs werden nicht installiert/geladen), Type-Checking der TypeScript-Hooks eines Plugins in <code>claude plugin validate</code> und <code>CLAUDE_CODE_AUTO_MODE_MODEL</code> in Managed-Settings für Claude-Desktop-Sessions auf Drittanbietern. Davor ergänzte <code>v2.1.322</code> (10.11.) den <strong>Fast-Mode auf Vertex</strong> (global, us, eu — mit Fallback auf Standard-Tempo, falls Vertex ihn verweigert). Das Highlight der Vorwoche steht in <code>v2.1.321</code> (09.11.): Claude Code führt <strong>Claude Fable 5.2</strong> (<code>claude-fable-5-2</code>) als neues <strong>Default-Fable-Modell</strong> ein — 1M Kontext, <strong>8/40 $ pro Mio. Token</strong>, 0,20 $/Mtok Cache-Reads; dazu kommt <code>--settings &lt;file&gt;</code> für <code>claude remote-control</code> (wendet eine Settings-Datei auf jede gestartete Session an) und ein Fix für MCP-OAuth-Requests. Das erklärt, warum die 5.2-Generation unmittelbar im Werkzeug verfügbar war. Davor war <code>v2.1.319</code> (06.11.) das für unbeaufsichtigte Läufe wie diesen wichtigste Release: <code>claude -p</code> im Auto-Modus <strong>beendet jetzt mit Exit 1 statt 0</strong>, wenn Aktionen mangels Safety-Check verweigert wurden (Text- und JSON-Output) — ein stiller Falsch-Erfolg ist damit behoben. Dazu <strong><code>permissions.denyInsteadOfPrompting</code></strong>, eine Auto-Modus-Umstellung ohne Klassifikator-Fallback bei abgeschalteter Telemetrie (<code>CLAUDE_CODE_AUTO_MODE_SERVER=0</code> hält ihn), MCP-Tasks im Terminal und harte <strong>Security-Fixes</strong> (Bash-Permission-Bypass via Environment-Präfix, <code>sed</code>-Check-Skip im Auto-Modus, Sandbox-Escape beim Worktree, <code>/rewind</code>-Symlink-Durchgriff). <code>v2.1.318</code> (04.11.) brachte Mod-Aktivierungs-Protokoll, <code>assume_role</code> auf <code>mantle</code>-Upstreams und eine <code>effort</code>-Option für Mods; <code>v2.1.317</code> (03.11.) ließ einen Check nachfragen, bevor ein Web-/Shell-Tool die Account-E-Mail ins Netz schickt, <code>/schedule</code> vor ungefragten Connectors warnen und <code>onFailure: "block"</code> für Agent-SDK-Hook-Callbacks blockieren; <code>v2.1.316</code> (31.10.) ergänzte <code>CLAUDE_CODE_DISABLE_ULTRATHINK</code>, pooled Group-Budgets und <code>CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP</code>. Die Linie bleibt: Modelle schnell verfügbar, dazu Governance, Sicherheit und Robustheit für genau die Oneshot- und Cron-Läufe, die dieses Briefing erzeugen.</p>
+
+        <div class="release">
+          <div class="ver">v2.1.340</div>
+          <div class="when">08.12.</div>
+          <div class="what">
+            <strong>Admin- &amp; Enterprise-Steuerung &middot; Oneshot-Fixes f&uuml;r Transcript, git-H&auml;nger &amp; Hook-Aktionen</strong> &mdash; f&uuml;r unbeaufsichtigte L&auml;ufe zentral: <code>claude -p</code> <strong>warnt, wenn es sein Transcript nicht speichern kann</strong>; der <strong>git-H&auml;nger</strong> beim Beenden/Fortsetzen/Worktree ist behoben; <strong>nach einem Kill mitten in der Antwort</strong> fehlen keine Nachrichten mehr in der fortgesetzten Konversation; der <strong>Auto-Modus verweigert keine Aktionen mehr, die ein Hook ge&auml;ndert hat</strong> &middot; verwaltete Orgs: <code>lockedEffortLevel</code>, Google-Sign-in im <code>/login</code> f&uuml;r Vertex, Gateway-<code>managed.require_loaded_settings</code> + IP/User-Agent in Audit-Events, Warnung zu vier Claude-Desktop-Settings (Ende 17.12.) &middot; Fixes: Absturz in Intel-x64-Linux-Containern auf Apple-Silicon, verlorener Doppel-Paste, Code-Mode schlie&szlig;t Prompts nicht mehr vorzeitig und wartet bis 5&nbsp;min auf Datei-Reads
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.339</div>
+          <div class="when">07.12.</div>
+          <div class="what">
+            <strong>Riesiger Stabilit&auml;ts-Sweep &middot; Worktree- &amp; Scheduler-Fixes f&uuml;r unbeaufsichtigte L&auml;ufe &middot; Haiku&nbsp;5.5 in <code>/model</code></strong> &mdash; zentral f&uuml;r Oneshot/Cron: <strong>Worktrees</strong> werden nicht mehr gel&ouml;scht, obwohl darin gerade gesichert wurde, ein Workflow lief oder die Session darin startete; <strong>erste Nachricht nach Pause/Resume</strong> wird nicht mehr doppelt gesendet/gez&auml;hlt; <strong>wiederkehrende geplante Tasks</strong> &uuml;berspringen nach Resume/Neustart keinen Lauf mehr und feuern nicht mehr zus&auml;tzlich bei <code>*/11</code>/<code>*/55</code>; Konversationen gehen auf <strong>verschl&uuml;sselten Linux-Home-Verzeichnissen</strong> mit langem Projektpfad nicht mehr verloren &middot; <strong>Haiku&nbsp;5.5</strong> in <code>/model</code> auf Bedrock/Vertex/Foundry; Warnung, dass der eingebaute Safety-Check des Auto-Modus ausl&auml;uft (serverseitig ersetzt); numerische Env-Variablen behalten ihre Einheit (<code>64k</code>=64000); <code>~</code> wird in <code>--settings=~/...</code> expandiert; Subagenten w&auml;hlen seltener ungefragt ein teureres Modell &middot; <strong>zur&uuml;ckgenommen</strong>: der 2.1.337-Fix f&uuml;r abgelehnte Cloud-Anfragen am Usage-Limit (konnte nach &bdquo;Stop&ldquo; neu starten)
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.337</div>
+          <div class="when">04.12.</div>
+          <div class="what">
+            <strong>Oneshot-H&auml;rtung: Exit&nbsp;1 bei ungepr&uuml;fter Aktion &middot; Bedrock-<code>--model default</code>-Fix &middot; riesiger Bugfix-Sweep</strong> &mdash; f&uuml;r unbeaufsichtigte L&auml;ufe zentral: <code>claude -p</code>/SDK enden mit <strong><code>is_error: true</code> + Exit&nbsp;1</strong>, wenn der Auto-Modus eine Aktion nicht pr&uuml;fen konnte (Opt-out <code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code>) &middot; Fixes: <code>--model default</code> scheiterte auf Bedrock/Mantle in Headless-L&auml;ufen ohne aktiviertes neuestes Opus; verlorener <strong>Git-Branch/Status nach Kompaktierung</strong> bei langsamem <code>git status</code>; Background-Sessions f&auml;lschlich mit &bdquo;Session not responding&ldquo; neu gestartet; Cloud-Sessions am Usage-Limit schickten pro Benachrichtigung eine abgelehnte Anfrage; <strong>Regression aus 2.1.333</strong> (<code>--allowedTools</code>/<code>--tools</code> mit altem Namen oder <code>*</code>) behoben; Auto-Modus fragt nach, statt zu verweigern, wenn der Safety-Check nicht laufen kann; geringerer Speicherverbrauch von <code>claude -p</code>
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.336</div>
+          <div class="when">03.12.</div>
+          <div class="what">
+            <strong>Enterprise-Admin-Console-Hooks &amp; Base-URLs &middot; Oneshot-Retry-Stellschraube &middot; riesiger Stabilit&auml;ts-Sweep</strong> &mdash; Claude Code &uuml;bernimmt jetzt <strong>Hooks und eine Statuszeile aus einer in Anthropics Enterprise Admin Console verwalteten Org</strong> und unterst&uuml;tzt dort <strong>Base-URLs</strong> f&uuml;r Amazon Bedrock, Mantle, Google Clouds Agent Platform und Microsoft Foundry &middot; neu f&uuml;r unbeaufsichtigte L&auml;ufe: <code>CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS</code> (beendet die Wartezeit eines Subagenten an manchen Usage-Limits) und <code>BASH_DEFAULT_BACKGROUND_TIMEOUT_MS</code> &middot; Fixes: h&auml;ngendes <code>claude -p</code> beim Beenden bei blockierender Plugin-npm-Registry, bis zu 10&nbsp;min h&auml;ngender Worktree-Exit bei langsamem git, One-shot-<code>-p</code> innerhalb Desktop/Cloud/Remote wartete auf Background-Status, <strong>Regression aus 2.1.335</strong> (Session antwortet nicht mehr); Auto-Modus pr&uuml;ft jetzt mehr Bash-/PowerShell-Befehle, <code>/model</code> blendet stillgelegte Modelle aus
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.335</div>
+          <div class="when">03.12.</div>
+          <div class="what">
+            <strong>Remote-MCP-Server als claude.ai-Connector vom Terminal &middot; Tab-Vervollst&auml;ndigung f&uuml;r Slash-Argumente</strong> &mdash; <code>claude mcp add --web</code> f&uuml;gt einen <strong>Remote-MCP-Server als claude.ai-Connector</strong> direkt aus dem Terminal hinzu (auf bezahlten Pl&auml;nen) &middot; neue <strong>Tab-Vervollst&auml;ndigung</strong> f&uuml;r die Argumente von <code>/model</code>, <code>/effort</code>, <code>/mcp</code>, <code>/advisor</code>, <code>/tui</code> und <code>/color</code>; in diesen sowie den <code>/plugin</code>- und <code>/config</code>-Men&uuml;s f&uuml;hrt <strong>Enter</strong> die markierte Auswahl aus
+            <span class="badge feat">FEATURE</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.334</div>
+          <div class="when">01.12.</div>
+          <div class="what">
+            <strong>Suchbox in <code>/model</code> · folder-level <code>REVIEW.md</code> · Oneshot-Fixes für Thinking-off, mTLS &amp; Worktrees</strong> — <code>/model</code> bekommt ab 25+ Modellen eine <strong>Suchbox</strong> (matcht Namen &amp; Modell-IDs) · <code>/code-review</code> folgt lokal auch <strong>REVIEW.md-Dateien in Ordnern oberhalb</strong> einer committeten Änderung · neue <strong>Auto-Compact-Window-Zeile</strong> in <code>/config</code> · für unbeaufsichtigte Läufe zählen die Fixes: Anfragen mit <strong>abgeschaltetem Thinking</strong> auf Modellen, die das nicht erlauben, werden ohne die Einstellung <strong>neu gesendet</strong> statt zu scheitern · <strong>mTLS</strong>-Sessions springen nach einem temporären 400er-Zertifikatsfehler nicht mehr auf abgelaufene Zertifikate · <strong>Worktree</strong>-Fixes (falscher Startbranch nach Repo-Wechsel, verlorener unpushed-Commit) · <code>claude gateway --check config</code> prüft eine Config ohne Start
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <p style="margin-top: 14px;">
+          <a href="https://github.com/anthropics/claude-code/releases">→ Alle Releases auf GitHub</a><br/>
+          <a href="https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md">→ Vollständiger CHANGELOG.md</a>
+        </p>
+      </article>
+
+      <article class="card src-card">
+        <h3>Watch-List</h3>
+        <p>Worauf in den nächsten Releases zu achten ist:</p>
+        <ul>
+          <li><strong>Managed-Settings über die ganze Session (v2.1.312)</strong>: Org-Policy und Managed Settings werden nicht mehr nur zu Session-Beginn geladen — für lange Oneshot-/Cron-Läufe relevant, wenn sich Policies während des Laufs ändern; Verhalten an echten Timer-Läufen beobachten.</li>
+          <li><strong>Self-hosted-Runner-Hold (v2.1.311)</strong>: <code>--hold-idle-file</code>/<code>--max-hold-min</code> halten eine Idle-Session, solange der Host noch Prozesse meldet — prüfen, ob das die bekannten Idle-Exit-Symptome im Daily-Run entschärft.</li>
+          <li><strong>Monitor-Tool (v2.1.310)</strong>: neues Tool + Plugin-Monitore zur Beobachtung laufender Agenten-Prozesse (auch auf Bedrock/Vertex/Foundry) — für unbeaufsichtigte Läufe prüfen, welche Signale es liefert und wie es sich zu <code>safety_event</code> verhält.</li>
+          <li><strong><code>safety_event</code>-Telemetrie</strong>: das OTel-Event macht gestoppte/abgefragte Tool-Aufrufe sichtbar — ideal für Audit-Trails unbeaufsichtigter Läufe; Integration in bestehende OTel-Pipelines prüfen.</li>
+          <li><strong>API-Version 2026-10-21</strong>: <code>/claude-api api-version</code> automatisiert den Umzug — Breaking Changes der neuen Version gegen Produktions-Code abgleichen.</li>
+          <li><strong>Sandbox-Härtung (v2.1.309)</strong>: Shell-Startup-Dateien laufen nicht mehr außerhalb der Sandbox, <code>denyWrite</code> greift auch über Symlinks — für isolierte Oneshot-Läufe nach dem Upgrade nachprüfen, dass nichts unbeabsichtigt blockiert. <code>allowNestedUserNamespaces</code> nur dort aktivieren, wo Chromium/podman es wirklich brauchen.</li>
+          <li><strong>Retry-Watchdog-Feintuning</strong>: die neuen Usage-Limit-Recheck-Variablen betreffen genau Oneshot/Cron — Verhalten an echten Timer-Läufen beobachten.</li>
+          <li><strong>Haiku 5.5 als Default-Haiku</strong>: <code>claude-haiku-5-5</code> (1M Kontext, 0,10 $/0,50 $) — Kosten und Verhalten in echten Sessions beobachten; Modell-IDs in Produktion explizit pinnen.</li>
+        </ul>
+        <p style="margin-top:12px"><strong>Empfohlene Watch-Quellen:</strong></p>
+        <div class="links">
+          <a href="https://github.com/anthropics/claude-code/releases.atom"><span>📡 RSS · GitHub Releases</span><span class="arrow">→</span></a>
+          <a href="https://github.com/anthropics/claude-code/commits/main.atom"><span>📡 RSS · main-Branch Commits</span><span class="arrow">→</span></a>
+          <a href="https://docs.claude.com/en/docs/claude-code/overview"><span>📘 Offizielle Docs</span><span class="arrow">→</span></a>
+          <a href="https://www.anthropic.com/news"><span>📰 Anthropic News</span><span class="arrow">→</span></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer>
+    <div>Snapshot · <span class="mono" id="generated">29. November 2026</span></div>
+    <div>
+      <a href="/agentic-info-dashboard/sources/">📚 Quellen-Sammlung</a> ·
+      <a href="/agentic-info-dashboard/">📊 Übersicht</a>
+    </div>
+  </footer>
+
+</div>
+
+<script src="/agentic-info-dashboard/_shared/people.js" defer></script>
+<script>
+  // ── Quellen-Index: alle externen Links aus Briefing + Breaking News ──
+  (function buildSourceIndex() {
+    const list = document.getElementById('src-index-list');
+    if (!list) return;
+    const clean = el => (el ? el.textContent : '').replace(/\s+/g, ' ').trim();
+    const seen = new Map();
+    const add = (a, ctx) => {
+      const href = a.href;
+      if (!/^https?:/.test(href)) return;
+      if (seen.has(href)) { seen.get(href).ctx.add(ctx); return; }
+      seen.set(href, { label: clean(a), ctx: new Set([ctx]) });
+    };
+    document.querySelectorAll('.briefing-body section').forEach(sec => {
+      const ctx = clean(sec.querySelector('h3'));
+      sec.querySelectorAll('.sec-sources a').forEach(a => add(a, ctx));
+    });
+    document.querySelectorAll('.news-card').forEach(card => {
+      const ctx = 'News: ' + clean(card.querySelector('h3'));
+      card.querySelectorAll('.news-meta a').forEach(a => add(a, ctx));
+    });
+    if (!seen.size) return;
+    list.innerHTML = '';
+    seen.forEach((v, href) => {
+      const li = document.createElement('li');
+      const ctx = document.createElement('span'); ctx.className = 'ctx';
+      ctx.textContent = [...v.ctx].join(' · ');
+      const a = document.createElement('a');
+      a.href = href; a.target = '_blank'; a.rel = 'noreferrer'; a.textContent = v.label;
+      const host = document.createElement('span'); host.className = 'host';
+      host.textContent = new URL(href).hostname.replace(/^www\./, '');
+      li.append(ctx, a, host); list.append(li);
+    });
+  })();
+
+  // ── Datum im Header lokalisieren ──────────────────────────
+  const SNAPSHOT_DATE = document.body.dataset.snapshotDate; // YYYY-MM-DD
+  const fmtLong = new Intl.DateTimeFormat('de-DE', {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+  });
+  if (SNAPSHOT_DATE) {
+    const d = new Date(SNAPSHOT_DATE);
+    document.getElementById('today').textContent = fmtLong.format(d);
+    document.getElementById('byline-date').textContent = fmtLong.format(d);
+    document.getElementById('generated').textContent = fmtLong.format(d);
+  }
+
+  // ── Timeline aus manifest.json bauen ──────────────────────
+  (async () => {
+    try {
+      const res = await fetch('/agentic-info-dashboard/ai-news/archive/manifest.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error('manifest not found');
+      const data = await res.json();
+      const snapshots = (data.snapshots || []).sort((a, b) => b.date.localeCompare(a.date));
+      if (!snapshots.length) return;
+
+      const bar = document.getElementById('timeline');
+      // Bestehende Pills (Fallback) entfernen, label behalten
+      bar.querySelectorAll('.tl-pill').forEach(p => p.remove());
+
+      const fmtPill = new Intl.DateTimeFormat('de-DE', { weekday: 'short' });
+      for (const s of snapshots) {
+        const d = new Date(s.date);
+        const dow = fmtPill.format(d).replace('.', '');
+        const dd = String(d.getDate()).padStart(2, '0');
+        const mm = String(d.getMonth() + 1).padStart(2, '0');
+        const a = document.createElement('a');
+        a.className = 'tl-pill';
+        a.dataset.date = s.date;
+        a.href = s.url;
+        a.title = s.summary || '';
+        a.innerHTML = `<span class="dow">${dow}</span><span class="date">${dd}.${mm}.</span>`;
+        if (s.date === SNAPSHOT_DATE) a.classList.add('active');
+        bar.appendChild(a);
+      }
+    } catch (e) {
+      // Manifest fehlt oder Fehler — der Fallback im HTML bleibt sichtbar.
+    }
+  })();
+
+  // ── Snapshot-Banner bei Archiv-Versionen ──────────────────
+  if (document.body.dataset.snapshotMode === 'archive') {
+    document.getElementById('snap-banner').classList.add('show');
+  }
+
+  // ── Stale-Banner (nur Live-Version) ───────────────────────
+  // Briefing ≥ 2 Tage alt heißt: der tägliche Update-Loop steht. Rein
+  // clientseitig, damit die Warnung auch dann erscheint, wenn genau der
+  // Loop ausgefallen ist, der sonst neu deployen würde.
+  if (document.body.dataset.snapshotMode === 'live' && SNAPSHOT_DATE) {
+    const ageDays = Math.floor((Date.now() - new Date(SNAPSHOT_DATE + 'T12:00:00')) / 86400000);
+    if (ageDays >= 2) {
+      const b = document.getElementById('snap-banner');
+      b.innerHTML = '<span>⚠️ Dieses Briefing ist vom ' + fmtLong.format(new Date(SNAPSHOT_DATE)) +
+        ' — ' + ageDays + ' Tage alt. Der tägliche Update-Loop läuft gerade nicht.</span>';
+      b.classList.add('show');
+    }
+  }
+</script>
+</body>
+</html>

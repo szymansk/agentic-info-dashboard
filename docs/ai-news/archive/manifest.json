@@ -651,9 +651,15 @@
     },
     {
       "date": "2026-12-09",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-09.html",
       "headline": "Das Kapital verdoppelt auf die Bauer: Cognition springt auf 78 Mrd. — während die Agentenschicht zugleich Verbraucher-Alltag und Enterprise-Pflicht wird",
       "summary": "Cognition (Devin) holt >3 Mrd. $ bei 78 Mrd. $ — Coding-Agenten sind die am schnellsten wachsende Software der Welt (Run-Rate ~900 Mio.→1,4 Mrd. $ in drei Monaten) · Red Hat AI 3.6 bringt autonome Agenten unter Enterprise-Kontrolle (OpenShell, Gateway-Governance) · Meta Muse kommt in die EU (18+, WhatsApp, DMA offen) · Kora Security startet mit 20 Mio. $ · Guidewire Concierge · Claude Code v2.1.340"
+    },
+    {
+      "date": "2026-12-10",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Der Agent wird Kollege, das Silo soll fallen — und Microsoft zieht die Notbremse: „AI Safety Can't Wait“",
+      "summary": "Google macht seinen Gemini-Agenten weltweit für Unternehmen allgemein verfügbar — samt „Minis“, Sub-Agenten mit eigener Firmen-E-Mail und eigenem Account (unterstützt Claude Opus 5.5/Sonnet 5.5) · Nvidia, OpenAI, Microsoft & Notion fordern portablen Agenten-Kontext über Anbietergrenzen (baut auf MCP, AGENTS.md, Agent Skills, Agent Plugins) · Microsofts Brad Smith warnt im 65-Seiten-Papier vor „Neuralese“ und drängt den US-Kongress auf ein KI-Sicherheitsgesetz bis Mitte 2027 · Cognition weiter bei 78 Mrd. $ · Claude Code v2.1.341"
     }
   ]
 }
