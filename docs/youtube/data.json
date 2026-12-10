@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T12:04:11+00:00",
+  "last_updated": "2026-12-10T05:02:11+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "5dsbNngehvs",
-      "title": "Now available: ChatGPT for Real Estate",
+      "video_id": "8Goad9DKtM0",
+      "title": "Build decision workflows with Decisions API",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-08T23:25:27+00:00",
-      "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
-      "thumbnail": "https://img.youtube.com/vi/5dsbNngehvs/mqdefault.jpg",
-      "description": "Just listed 🏡: ChatGPT for Real Estate.\n\nHere’s what our new Real Estate Agent plugin and partner plugins can help you do:\n\n- Build personalized home search sites\n- Draft buyer follow-ups with Cloze and Follow Up Boss\n- Virtually stage room",
+      "published": "2026-12-09T21:33:10+00:00",
+      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "thumbnail": "https://img.youtube.com/vi/8Goad9DKtM0/mqdefault.jpg",
+      "description": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests.\n\nTry the Decisions Playgroun",
       "why": ""
     },
     {
@@ -169,6 +169,90 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "wxKtyHbCT1w",
+      "title": "Delete Your Prompts",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-10T04:09:24+00:00",
+      "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
+      "thumbnail": "https://img.youtube.com/vi/wxKtyHbCT1w/mqdefault.jpg",
+      "description": "Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=integration&utm_campaign=grok-bot&utm_content=matthew-berman\nThis video is sponsored by Grok Bot.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forw"
+    },
+    {
+      "video_id": "UiZvk0CbId4",
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-12-09T22:22:11+00:00",
+      "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "thumbnail": "https://img.youtube.com/vi/UiZvk0CbId4/mqdefault.jpg",
+      "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2\n\nAnthropic mathematician Levent Alpoge says he and Cl"
+    },
+    {
+      "video_id": "8Goad9DKtM0",
+      "title": "Build decision workflows with Decisions API",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-09T21:33:10+00:00",
+      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "thumbnail": "https://img.youtube.com/vi/8Goad9DKtM0/mqdefault.jpg",
+      "description": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests.\n\nTry the Decisions Playgroun"
+    },
+    {
+      "video_id": "Inf8K0wTALQ",
+      "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-09T18:14:05+00:00",
+      "url": "https://www.youtube.com/shorts/Inf8K0wTALQ",
+      "thumbnail": "https://img.youtube.com/vi/Inf8K0wTALQ/mqdefault.jpg",
+      "description": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents like Codex to build an app, then bring it to Netlify to run it and share it with th"
+    },
+    {
+      "video_id": "q3b7xJ_6svY",
+      "title": "How coding agents like Codex are expanding Netlify’s audience",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-09T18:10:59+00:00",
+      "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
+      "thumbnail": "https://img.youtube.com/vi/q3b7xJ_6svY/mqdefault.jpg",
+      "description": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day.\n\nNetlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agent"
+    },
+    {
+      "video_id": "AMTfk4nUYsg",
+      "title": "Work like hell.",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-09T17:00:17+00:00",
+      "url": "https://www.youtube.com/shorts/AMTfk4nUYsg",
+      "thumbnail": "https://img.youtube.com/vi/AMTfk4nUYsg/mqdefault.jpg",
+      "description": "Elon Musk, CEO of SpaceX, on the arithmetic behind 100-hour work weeks.\n\nThe comparison he draws keeps the work itself the same. The only thing that changes is the hours."
+    },
+    {
+      "video_id": "Hctv7c0tqoc",
+      "title": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-09T16:00:48+00:00",
+      "url": "https://www.youtube.com/watch?v=Hctv7c0tqoc",
+      "thumbnail": "https://img.youtube.com/vi/Hctv7c0tqoc/mqdefault.jpg",
+      "description": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale.\n\na16z’s Elena Burger and Connor Love sit down with Amca co-founder a"
+    },
     {
       "video_id": "P63uTynf5kA",
       "title": "Adapting Web Applications for AI Agents",
@@ -266,18 +350,6 @@
       "description": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it.\n\nAllen explains how Codex a"
     },
     {
-      "video_id": "jMTZpXBFiaw",
-      "title": "How Sierra built role-based access control in 2 days with Codex",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T18:37:36+00:00",
-      "url": "https://www.youtube.com/shorts/jMTZpXBFiaw",
-      "thumbnail": "https://img.youtube.com/vi/jMTZpXBFiaw/mqdefault.jpg",
-      "description": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex.\n\nR"
-    },
-    {
       "video_id": "HqgS4PBNJdY",
       "title": "Mark Hyman rarely snacks.",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -314,18 +386,6 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "bZEEQGVNAdA",
-      "title": "How ChatGPT saved my wedding",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T15:42:57+00:00",
-      "url": "https://www.youtube.com/shorts/bZEEQGVNAdA",
-      "thumbnail": "https://img.youtube.com/vi/bZEEQGVNAdA/mqdefault.jpg",
-      "description": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites.\n\nLearn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/"
-    },
-    {
       "video_id": "ly7cXmnB1-Y",
       "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -351,7 +411,7 @@
     },
     {
       "video_id": "phJuX__-a5Q",
-      "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
+      "title": "When Can We Trust a Proof the Computer Has Checked? (Jeremy Avigad)",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "channel_name": "Machine Learning Street Talk",
       "category": "podcast",
@@ -360,18 +420,6 @@
       "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
       "thumbnail": "https://img.youtube.com/vi/phJuX__-a5Q/mqdefault.jpg",
       "description": "Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat down with him to talk about what formal verification actually does for mathemati"
-    },
-    {
-      "video_id": "rS0mS78XcGY",
-      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-07T20:26:37+00:00",
-      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
-      "thumbnail": "https://img.youtube.com/vi/rS0mS78XcGY/mqdefault.jpg",
-      "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use.\n\nCo-founders Aman Go"
     },
     {
       "video_id": "ICptdNWO4S0",
@@ -422,18 +470,6 @@
       "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks"
     },
     {
-      "video_id": "My0x4AyITVk",
-      "title": "AI Is Changing the Future of Encryption",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-07T15:20:06+00:00",
-      "url": "https://www.youtube.com/shorts/My0x4AyITVk",
-      "thumbnail": "https://img.youtube.com/vi/My0x4AyITVk/mqdefault.jpg",
-      "description": "Four days before this conversation, OpenAI signed a joint statement with Amazon, Anthropic, Apple, Google, Meta, Microsoft and others backing the U.S. government's call to move faster to post-quantum encryption.\n\nHere's Sam Altman on why no"
-    },
-    {
       "video_id": "SmqupF28MIk",
       "title": "Thoughts Are Soft, Fuzzy Legos — Paul Lessard",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
@@ -470,18 +506,6 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "oXqDllZfe5g",
-      "title": "OpenAI CEO on Where AI Takes Us Next",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-06T16:13:59+00:00",
-      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
-      "thumbnail": "https://img.youtube.com/vi/oXqDllZfe5g/mqdefault.jpg",
-      "description": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human sp"
-    },
-    {
       "video_id": "7ho6vc1HCuE",
       "title": "The End of \"Set & Forget\" Security - Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
@@ -492,18 +516,6 @@
       "url": "https://www.youtube.com/shorts/7ho6vc1HCuE",
       "thumbnail": "https://img.youtube.com/vi/7ho6vc1HCuE/mqdefault.jpg",
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
-    },
-    {
-      "video_id": "nWHyXioJVzQ",
-      "title": "AI News: One of the Wildest Weeks of the Year",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-05T18:34:43+00:00",
-      "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
-      "thumbnail": "https://img.youtube.com/vi/nWHyXioJVzQ/mqdefault.jpg",
-      "description": "Get 1,000 free credits at https://firecrawl.dev/forward-future\nFirecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through the link.\n\n0:00 This week in AI\n0:19 Qw"
     },
     {
       "video_id": "wD6PIkC2mBg",
@@ -720,18 +732,6 @@
       "url": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
       "thumbnail": "https://img.youtube.com/vi/mjCzwfAA7uo/mqdefault.jpg",
       "description": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles:\n\n- How models explore ideas: https://bespokelabs.ai/blog/how-models"
-    },
-    {
-      "video_id": "sPGzM3ktJVE",
-      "title": "The wild world of tech in 2027...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-11-27T16:08:25+00:00",
-      "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
-      "thumbnail": "https://img.youtube.com/vi/sPGzM3ktJVE/mqdefault.jpg",
-      "description": "Get 67% off VPS hosting with Hostinger's Black Friday sale. Use code FIRESHIP for an extra discount - https://hostinger.com/fireship\n\nThe junior dev job is dead, open source is drowning in slop, and npm install is a gamble. Here are 10 tren"
     },
     {
       "video_id": "oFI3ohzJDTY",
