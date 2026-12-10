@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T06:15:31+00:00",
+  "last_updated": "2026-12-10T12:03:43+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -169,6 +169,18 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "BsfkD3cw1fU",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-10T09:22:15+00:00",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "thumbnail": "https://img.youtube.com/vi/BsfkD3cw1fU/mqdefault.jpg",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/213"
+    },
     {
       "video_id": "wxKtyHbCT1w",
       "title": "Why Claude's Creators Deleted their Agent Instructions",
@@ -759,7 +771,7 @@
     }
   ],
   "stats": {
-    "total_videos": 49,
+    "total_videos": 50,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
