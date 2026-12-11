@@ -657,9 +657,15 @@
     },
     {
       "date": "2026-12-10",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-10.html",
       "headline": "Der Agent wird Kollege, das Silo soll fallen — und Microsoft zieht die Notbremse: „AI Safety Can't Wait“",
       "summary": "Google macht seinen Gemini-Agenten weltweit für Unternehmen allgemein verfügbar — samt „Minis“, Sub-Agenten mit eigener Firmen-E-Mail und eigenem Account (unterstützt Claude Opus 5.5/Sonnet 5.5) · Nvidia, OpenAI, Microsoft & Notion fordern portablen Agenten-Kontext über Anbietergrenzen (baut auf MCP, AGENTS.md, Agent Skills, Agent Plugins) · Microsofts Brad Smith warnt im 65-Seiten-Papier vor „Neuralese“ und drängt den US-Kongress auf ein KI-Sicherheitsgesetz bis Mitte 2027 · Cognition weiter bei 78 Mrd. $ · Claude Code v2.1.341"
+    },
+    {
+      "date": "2026-12-11",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Anthropic warnt vor dem Fundament — Fehlausrichtung steckt schon im Pretraining, während das Kapital in die Agenten-Schicht rennt",
+      "summary": "Anthropic-Studie: Pretraining-Daten tragen Misalignment ein, das Post-Training nicht zuverlässig entfernt (spontane Fehlausrichtung bis ~25 % in starken Basismodellen; breiter Datenfilter senkt den Flag-Anteil auf 0,3–0,9 %) · Cognition >3 Mrd. $ bei 78 Mrd. $ · Exa 500 Mio. $ bei 7 Mrd. $ · F5 kauft Agenten-Security Zenity für ~700 Mio. $ · OpenAI/Mazda: agentisches Design senkt Luftwiderstand um 9,3 % · Claude Code v2.1.345"
     }
   ]
 }
