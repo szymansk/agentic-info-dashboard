@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T06:15:32+00:00",
+  "last_updated": "2026-12-11T12:00:52+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -169,6 +169,30 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "4c0VCSCuVzg",
+      "title": "I Have Disabused Myself (Jay McClelland)",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-11T11:18:38+00:00",
+      "url": "https://www.youtube.com/shorts/4c0VCSCuVzg",
+      "thumbnail": "https://img.youtube.com/vi/4c0VCSCuVzg/mqdefault.jpg",
+      "description": "Kids who can answer 3 + 7 = ? often can't answer 7 + ? = 10. It's about the data.\n\nJay McClelland (Stanford) on why our grasp of arithmetic relationships is learned from experience rather than built in, and why the mind only feels like Lego"
+    },
+    {
+      "video_id": "vkmTtrARKM0",
+      "title": "The Natural Numbers Were Invented (Jay McClelland)",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-11T11:18:05+00:00",
+      "url": "https://www.youtube.com/shorts/vkmTtrARKM0",
+      "thumbnail": "https://img.youtube.com/vi/vkmTtrARKM0/mqdefault.jpg",
+      "description": "The natural numbers aren't innate. Humans invented them for cultural purposes.\n\nJay McClelland (Stanford) on the Pirahã language, which has no word even for \"one\", and on why Kronecker's \"God made the natural numbers\" gets it backwards.\n\nPa"
+    },
     {
       "video_id": "Vl-RJ7MMhx8",
       "title": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
@@ -396,30 +420,6 @@
       "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
       "thumbnail": "https://img.youtube.com/vi/P63uTynf5kA/mqdefault.jpg",
       "description": "Learn More: https://bit.ly/4jsDwqp\n\nAI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate.\n\nIn our new short course, Adapting Web Applications for AI Ag"
-    },
-    {
-      "video_id": "ytemKIdw3jk",
-      "title": "Why Next-Token Prediction Solves Meta-Learning | Phillip Isola (MIT)",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-09T09:46:01+00:00",
-      "url": "https://www.youtube.com/shorts/ytemKIdw3jk",
-      "thumbnail": "https://img.youtube.com/vi/ytemKIdw3jk/mqdefault.jpg",
-      "description": "Next-token prediction doesn't converge to a single solution. It lands in a \"neural thicket\" where thousands of task experts sit one tiny step away.\n\nProf. Phillip Isola (MIT CSAIL) explains his Neural Thickets paper with Yulu Gan — and the "
-    },
-    {
-      "video_id": "bWaBdFvc794",
-      "title": "Why AI Traces Trigger False Trust — Subbarao Kambhampati #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-09T06:43:59+00:00",
-      "url": "https://www.youtube.com/shorts/bWaBdFvc794",
-      "thumbnail": "https://img.youtube.com/vi/bWaBdFvc794/mqdefault.jpg",
-      "description": "Prof. Subbarao Kambhampati (Arizona State University) at NeurIPS 2026 Sydney explains why human-looking LLM chain-of-thought traces trigger dangerous false trust — even when the answer is wrong.\n\nFull Machine Learning Street Talk (MLST) int"
     },
     {
       "video_id": "FKAAgghZliI",
@@ -768,22 +768,10 @@
       "url": "https://www.youtube.com/watch?v=oFI3ohzJDTY",
       "thumbnail": "https://img.youtube.com/vi/oFI3ohzJDTY/mqdefault.jpg",
       "description": "What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugging Science (Hugging Face’s initiative to make open-source scientific AI models, datasets, and tools a"
-    },
-    {
-      "video_id": "u6UYsl-KEoc",
-      "title": "DeepMind’s New AI Just Changed The AI Race",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-11-27T08:42:30+00:00",
-      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-      "thumbnail": "https://img.youtube.com/vi/u6UYsl-KEoc/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The security report is available here:\nhttps://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf\n\nSeparable Subsurface Scatter"
     }
   ],
   "stats": {
-    "total_videos": 51,
+    "total_videos": 50,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
