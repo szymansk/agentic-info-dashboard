@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T12:03:43+00:00",
+  "last_updated": "2026-12-11T05:01:51+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "8Goad9DKtM0",
-      "title": "Build decision workflows with Decisions API",
+      "video_id": "yMjaeaVdmm8",
+      "title": "You & Dot",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-09T21:33:10+00:00",
-      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-      "thumbnail": "https://img.youtube.com/vi/8Goad9DKtM0/mqdefault.jpg",
-      "description": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests.\n\nTry the Decisions Playgroun",
+      "published": "2026-12-10T19:07:27+00:00",
+      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+      "thumbnail": "https://img.youtube.com/vi/yMjaeaVdmm8/mqdefault.jpg",
+      "description": "Meet your dot in ChatGPT— it can help you with just about anything.\n\nAvailable now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
       "why": ""
     },
     {
@@ -170,6 +170,126 @@
   ],
   "recent": [
     {
+      "video_id": "Vl-RJ7MMhx8",
+      "title": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-10T22:16:07+00:00",
+      "url": "https://www.youtube.com/shorts/Vl-RJ7MMhx8",
+      "thumbnail": "https://img.youtube.com/vi/Vl-RJ7MMhx8/mqdefault.jpg",
+      "description": "If deterministic computation adds no information, what is AlphaZero actually learning? Andrew Gordon Wilson (NYU) on why a computationally bounded learner, forced to discover strategies and structure rather than brute-force search, can gene"
+    },
+    {
+      "video_id": "DmudawvX-d8",
+      "title": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-10T22:15:43+00:00",
+      "url": "https://www.youtube.com/shorts/DmudawvX-d8",
+      "thumbnail": "https://img.youtube.com/vi/DmudawvX-d8/mqdefault.jpg",
+      "description": "Stir cream into coffee and entropy only ever goes up, yet the interesting structure rises and then disappears. Andrew Gordon Wilson (NYU) on Scott Aaronson's coffee-and-cream example and what epiplexity measures that entropy can't, from our"
+    },
+    {
+      "video_id": "TGgGQ3T8jiI",
+      "title": "These AI vision models run on your phone",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-10T21:40:19+00:00",
+      "url": "https://www.youtube.com/shorts/TGgGQ3T8jiI",
+      "thumbnail": "https://img.youtube.com/vi/TGgGQ3T8jiI/mqdefault.jpg",
+      "description": "Get both VisionPsy2 models on Hugging Face: https://tinyurl.com/5hyt9pjn\nSponsored by QVAC.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x"
+    },
+    {
+      "video_id": "juQ2sx2wcpA",
+      "title": "Random to You Isn't Random to a Bigger Computer",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-10T20:40:02+00:00",
+      "url": "https://www.youtube.com/shorts/juQ2sx2wcpA",
+      "thumbnail": "https://img.youtube.com/vi/juQ2sx2wcpA/mqdefault.jpg",
+      "description": "What looks random to a computationally bounded observer can have real structure once you have enough compute. Andrew Gordon Wilson (NYU) on epiplexity, from our interview at NeurIPS 2026 in Sydney. Full interview coming soon on Machine Lear"
+    },
+    {
+      "video_id": "Id6T3Bv5BKc",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-10T19:59:25+00:00",
+      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
+      "thumbnail": "https://img.youtube.com/vi/Id6T3Bv5BKc/mqdefault.jpg",
+      "description": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE). While many believe switching to memory-safe languages eliminates these risks, this"
+    },
+    {
+      "video_id": "PjoqI7yKpec",
+      "title": "Unfathomable intricacy arising from simple expressions",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "channel_name": "3Blue1Brown",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-10T19:22:53+00:00",
+      "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
+      "thumbnail": "https://img.youtube.com/vi/PjoqI7yKpec/mqdefault.jpg",
+      "description": "A few musings prompted by staring at my coffee mug while working on a new video."
+    },
+    {
+      "video_id": "yMjaeaVdmm8",
+      "title": "You & Dot",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-10T19:07:27+00:00",
+      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+      "thumbnail": "https://img.youtube.com/vi/yMjaeaVdmm8/mqdefault.jpg",
+      "description": "Meet your dot in ChatGPT— it can help you with just about anything.\n\nAvailable now to Plus, Pro, Business, and Enterprise users in ChatGPT."
+    },
+    {
+      "video_id": "2JThQ9PPw7s",
+      "title": "Getting started with ChatGPT Space",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-10T17:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+      "thumbnail": "https://img.youtube.com/vi/2JThQ9PPw7s/mqdefault.jpg",
+      "description": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and presentations with ChatGPT and invite others to work on them with you.\n\nIn this video, we’ll show you how to create your first"
+    },
+    {
+      "video_id": "qrvfXwGx5n4",
+      "title": "Ship before it feels ready",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-10T17:00:00+00:00",
+      "url": "https://www.youtube.com/shorts/qrvfXwGx5n4",
+      "thumbnail": "https://img.youtube.com/vi/qrvfXwGx5n4/mqdefault.jpg",
+      "description": "Ben Silbermann, co-founder of Pinterest, on when a product is ready to ship.\n\nBy January 2010, he and co-founders Paul Sciarra and Evan Sharp were emailing friends and family to try it. Four months in, it had a few hundred users.\n\nSource: Y"
+    },
+    {
+      "video_id": "MlasZDbo5YQ",
+      "title": "Why AI Labs Could Become Drug Companies",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-10T15:30:22+00:00",
+      "url": "https://www.youtube.com/watch?v=MlasZDbo5YQ",
+      "thumbnail": "https://img.youtube.com/vi/MlasZDbo5YQ/mqdefault.jpg",
+      "description": "What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to a candidate ready for clinical trials?\n\na16z’s Lisha Li sits down with Tacit Labs co-founder and CEO Nicole Fitzgerald to "
+    },
+    {
       "video_id": "BsfkD3cw1fU",
       "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -183,7 +303,7 @@
     },
     {
       "video_id": "wxKtyHbCT1w",
-      "title": "Why Claude's Creators Deleted their Agent Instructions",
+      "title": "Anthropic NUKED their Agent Instructions (You need to too)",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
       "channel_name": "Matthew Berman",
       "category": "news",
@@ -255,7 +375,7 @@
     },
     {
       "video_id": "Hctv7c0tqoc",
-      "title": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
+      "title": "What the SpaceX Playbook Could Unlock for American Manufacturing",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
       "category": "industry",
@@ -302,18 +422,6 @@
       "description": "Prof. Subbarao Kambhampati (Arizona State University) at NeurIPS 2026 Sydney explains why human-looking LLM chain-of-thought traces trigger dangerous false trust — even when the answer is wrong.\n\nFull Machine Learning Street Talk (MLST) int"
     },
     {
-      "video_id": "kHl9EFwa5AY",
-      "title": "AI Thinking Is Magic Incantations — Subbarao Kambhampati #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-09T06:43:46+00:00",
-      "url": "https://www.youtube.com/shorts/kHl9EFwa5AY",
-      "thumbnail": "https://img.youtube.com/vi/kHl9EFwa5AY/mqdefault.jpg",
-      "description": "Prof. Subbarao Kambhampati (Arizona State University) at NeurIPS 2026 Sydney explains why LLM intermediate tokens aren't human reasoning — they're 'magic incantations', and why distilling them into smaller models is like watching someone ma"
-    },
-    {
       "video_id": "FKAAgghZliI",
       "title": "So AI just BROKE Video Editing... Let's talk about it.",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -326,18 +434,6 @@
       "description": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet\n\nJoin My News"
     },
     {
-      "video_id": "5dsbNngehvs",
-      "title": "Now available: ChatGPT for Real Estate",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T23:25:27+00:00",
-      "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
-      "thumbnail": "https://img.youtube.com/vi/5dsbNngehvs/mqdefault.jpg",
-      "description": "Just listed 🏡: ChatGPT for Real Estate.\n\nHere’s what our new Real Estate Agent plugin and partner plugins can help you do:\n\n- Build personalized home search sites\n- Draft buyer follow-ups with Cloze and Follow Up Boss\n- Virtually stage room"
-    },
-    {
       "video_id": "tJM1wvycAXg",
       "title": "The music of 3blue1brown",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -348,18 +444,6 @@
       "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
       "thumbnail": "https://img.youtube.com/vi/tJM1wvycAXg/mqdefault.jpg",
       "description": "Celebrating a 10 year collaboration"
-    },
-    {
-      "video_id": "xs5EmF0Wg_g",
-      "title": "How Sierra used Codex to test 100+ pull requests",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T18:38:59+00:00",
-      "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
-      "thumbnail": "https://img.youtube.com/vi/xs5EmF0Wg_g/mqdefault.jpg",
-      "description": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it.\n\nAllen explains how Codex a"
     },
     {
       "video_id": "HqgS4PBNJdY",
@@ -398,18 +482,6 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "ly7cXmnB1-Y",
-      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-08T15:30:06+00:00",
-      "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
-      "thumbnail": "https://img.youtube.com/vi/ly7cXmnB1-Y/mqdefault.jpg",
-      "description": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr., he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.\n\nKatzenberg looks back at the resistance Pixar faced inside Hollywood, including the "
-    },
-    {
       "video_id": "9cAkSBXcPUk",
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -422,18 +494,6 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witchee"
     },
     {
-      "video_id": "phJuX__-a5Q",
-      "title": "When Can We Trust a Proof the Computer Has Checked? (Jeremy Avigad)",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-07T21:14:08+00:00",
-      "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
-      "thumbnail": "https://img.youtube.com/vi/phJuX__-a5Q/mqdefault.jpg",
-      "description": "Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat down with him to talk about what formal verification actually does for mathemati"
-    },
-    {
       "video_id": "ICptdNWO4S0",
       "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -444,18 +504,6 @@
       "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
       "thumbnail": "https://img.youtube.com/vi/ICptdNWO4S0/mqdefault.jpg",
       "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsle"
-    },
-    {
-      "video_id": "L3HA-SeP1wo",
-      "title": "Sam Altman.",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-07T20:03:14+00:00",
-      "url": "https://www.youtube.com/shorts/L3HA-SeP1wo",
-      "thumbnail": "https://img.youtube.com/vi/L3HA-SeP1wo/mqdefault.jpg",
-      "description": ""
     },
     {
       "video_id": "No8_3LLhmrw",
@@ -482,18 +530,6 @@
       "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks"
     },
     {
-      "video_id": "SmqupF28MIk",
-      "title": "Thoughts Are Soft, Fuzzy Legos — Paul Lessard",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-07T11:35:30+00:00",
-      "url": "https://www.youtube.com/shorts/SmqupF28MIk",
-      "thumbnail": "https://img.youtube.com/vi/SmqupF28MIk/mqdefault.jpg",
-      "description": "Mathematician and category theorist Paul Lessard argues that human thought isn't a rigid formal language, but a soft algebraic structure — thoughts built like fuzzy, bendable Legos with approximate interfaces that still obey real compositio"
-    },
-    {
       "video_id": "yZS9o1nhwBw",
       "title": "Don't Train the Model, Evolve the Harness",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
@@ -504,18 +540,6 @@
       "url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
       "thumbnail": "https://img.youtube.com/vi/yZS9o1nhwBw/mqdefault.jpg",
       "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
-    },
-    {
-      "video_id": "9HhUKEDurlc",
-      "title": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-06T17:44:08+00:00",
-      "url": "https://www.youtube.com/shorts/9HhUKEDurlc",
-      "thumbnail": "https://img.youtube.com/vi/9HhUKEDurlc/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
       "video_id": "7ho6vc1HCuE",
@@ -612,18 +636,6 @@
       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
       "thumbnail": "https://img.youtube.com/vi/XIuZWuY_MB0/mqdefault.jpg",
       "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers"
-    },
-    {
-      "video_id": "yqXJsX9E5tk",
-      "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-03T14:38:22+00:00",
-      "url": "https://www.youtube.com/shorts/yqXJsX9E5tk",
-      "thumbnail": "https://img.youtube.com/vi/yqXJsX9E5tk/mqdefault.jpg",
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
     },
     {
       "video_id": "rQktQuQajV0",
@@ -771,7 +783,7 @@
     }
   ],
   "stats": {
-    "total_videos": 50,
+    "total_videos": 51,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
