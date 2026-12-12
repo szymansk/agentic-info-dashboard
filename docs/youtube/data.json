@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T12:00:52+00:00",
+  "last_updated": "2026-12-12T05:02:50+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,42 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "yMjaeaVdmm8",
-      "title": "You & Dot",
+      "video_id": "jgPRijtENYI",
+      "title": "GPT-6.3 Astra at work",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-10T19:07:27+00:00",
-      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
-      "thumbnail": "https://img.youtube.com/vi/yMjaeaVdmm8/mqdefault.jpg",
-      "description": "Meet your dot in ChatGPT— it can help you with just about anything.\n\nAvailable now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
-      "why": ""
-    },
-    {
-      "video_id": "Np09kWcQXzU",
-      "title": "Nano Banana 3: Built for creative work",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T16:56:53+00:00",
-      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-      "thumbnail": "https://img.youtube.com/vi/Np09kWcQXzU/mqdefault.jpg",
-      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize ele",
-      "why": ""
-    },
-    {
-      "video_id": "S402tNrNeg4",
-      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-07T15:40:40+00:00",
-      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
-      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks",
+      "published": "2026-12-11T22:21:53+00:00",
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+      "thumbnail": "https://img.youtube.com/vi/jgPRijtENYI/mqdefault.jpg",
+      "description": "Meet GPT-6.3 Astra, our most powerful model yet.\n\nFrom turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work.\n\nOn Terminal-Bench 4.1, Astra ou",
       "why": ""
     },
     {
@@ -169,6 +143,186 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "jgPRijtENYI",
+      "title": "GPT-6.3 Astra at work",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-11T22:21:53+00:00",
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+      "thumbnail": "https://img.youtube.com/vi/jgPRijtENYI/mqdefault.jpg",
+      "description": "Meet GPT-6.3 Astra, our most powerful model yet.\n\nFrom turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work.\n\nOn Terminal-Bench 4.1, Astra ou"
+    },
+    {
+      "video_id": "w8gtRpm40QA",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-11T21:26:27+00:00",
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "thumbnail": "https://img.youtube.com/vi/w8gtRpm40QA/mqdefault.jpg",
+      "description": "“I have not seen a model do that before.”\n\nAnton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expect"
+    },
+    {
+      "video_id": "DGDYHz6j2-8",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-11T21:07:55+00:00",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "thumbnail": "https://img.youtube.com/vi/DGDYHz6j2-8/mqdefault.jpg",
+      "description": "What will you build now that your projects can see and hear?\n\nGPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API.\n\nAstra can understand how speech, sound, and motion fit together over time.\n\nh"
+    },
+    {
+      "video_id": "TcFllBLc8F0",
+      "title": "OpenAI Is So Back",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-11T20:58:35+00:00",
+      "url": "https://www.youtube.com/watch?v=TcFllBLc8F0",
+      "thumbnail": "https://img.youtube.com/vi/TcFllBLc8F0/mqdefault.jpg",
+      "description": "Try Greptile AI code reviewer and new PR Inbox here 👉 https://greptile.com/go/berman/deploy Thanks to Greptile for sponsoring this video! \n\n🎮 Try the demos\nRailcraft (model trains) — https://holy-finch-5hep.here.now/\nAfterlight (3D anime sh"
+    },
+    {
+      "video_id": "udNj8ZVGWgo",
+      "title": "ASTRA 6.3!!!!!",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-11T20:23:42+00:00",
+      "url": "https://www.youtube.com/watch?v=udNj8ZVGWgo",
+      "thumbnail": "https://img.youtube.com/vi/udNj8ZVGWgo/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "i-dwTuumiPA",
+      "title": "GPT-6.3 Astra made this entire video",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-11T19:26:15+00:00",
+      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+      "thumbnail": "https://img.youtube.com/vi/i-dwTuumiPA/mqdefault.jpg",
+      "description": "GPT-6.3 Astra is all you need. It made this entire video.\n\nIt’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already "
+    },
+    {
+      "video_id": "0WppbTW8nb4",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-11T19:22:27+00:00",
+      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+      "thumbnail": "https://img.youtube.com/vi/0WppbTW8nb4/mqdefault.jpg",
+      "description": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. \n\nhttps://openai.com/index/introd"
+    },
+    {
+      "video_id": "JQ9DVTD6fGw",
+      "title": "The company that guards your secrets just lost its own...",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-12-11T18:08:20+00:00",
+      "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+      "thumbnail": "https://img.youtube.com/vi/JQ9DVTD6fGw/mqdefault.jpg",
+      "description": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur\n\nA rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, "
+    },
+    {
+      "video_id": "xl86mSx2A5c",
+      "title": "AI just made the worst app of all time",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-11T17:46:37+00:00",
+      "url": "https://www.youtube.com/shorts/xl86mSx2A5c",
+      "thumbnail": "https://img.youtube.com/vi/xl86mSx2A5c/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "RN0RgOeBXNE",
+      "title": "The Two Things That Changed in AI This Year",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-11T15:30:33+00:00",
+      "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+      "thumbnail": "https://img.youtube.com/vi/RN0RgOeBXNE/mqdefault.jpg",
+      "description": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built.\n\nErik Torenberg sits "
+    },
+    {
+      "video_id": "FRxrnyYaNuc",
+      "title": "16 ants on a circle",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "channel_name": "3Blue1Brown",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-11T14:39:45+00:00",
+      "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+      "thumbnail": "https://img.youtube.com/vi/FRxrnyYaNuc/mqdefault.jpg",
+      "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
+    },
+    {
+      "video_id": "DuoomprS4Vk",
+      "title": "The Mental Abacus (Jay McClelland)",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-11T14:08:21+00:00",
+      "url": "https://www.youtube.com/shorts/DuoomprS4Vk",
+      "thumbnail": "https://img.youtube.com/vi/DuoomprS4Vk/mqdefault.jpg",
+      "description": "Abacus experts can add 20-digit numbers in their heads by picturing the beads.\n\nJay McClelland (Stanford) on the mental abacus, the spatial memory experts use to do arithmetic, and how it fits David Krakauer's idea of exbodiment: we think w"
+    },
+    {
+      "video_id": "WJoLgmfoALM",
+      "title": "Proving the Riemann Hypothesis Won't Take Your Job",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-11T13:54:12+00:00",
+      "url": "https://www.youtube.com/shorts/WJoLgmfoALM",
+      "thumbnail": "https://img.youtube.com/vi/WJoLgmfoALM/mqdefault.jpg",
+      "description": "If AI can prove the Riemann hypothesis, is your job next? Andrew Gordon Wilson (NYU) finds that argument incredibly reductive. Deep Blue beat Kasparov through tree search and brute-force computation, and it never threatened most people's jo"
+    },
+    {
+      "video_id": "Bhkb0e4gPRQ",
+      "title": "Remembering David Rumelhart (Jay McClelland)",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-11T13:32:26+00:00",
+      "url": "https://www.youtube.com/shorts/Bhkb0e4gPRQ",
+      "thumbnail": "https://img.youtube.com/vi/Bhkb0e4gPRQ/mqdefault.jpg",
+      "description": "David Rumelhart developed backpropagation, the algorithm that drives modern AI.\n\nJay McClelland (Stanford) remembers Rumelhart as the prime mover of the neural network research he and Geoffrey Hinton did with him in the late '70s and early "
+    },
+    {
+      "video_id": "-mv11Y4VGIU",
+      "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-11T13:00:14+00:00",
+      "url": "https://www.youtube.com/shorts/-mv11Y4VGIU",
+      "thumbnail": "https://img.youtube.com/vi/-mv11Y4VGIU/mqdefault.jpg",
+      "description": "See why memory safety isn't enough in the full video.\n\nThis Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌  \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career"
+    },
     {
       "video_id": "4c0VCSCuVzg",
       "title": "I Have Disabused Myself (Jay McClelland)",
@@ -194,30 +348,6 @@
       "description": "The natural numbers aren't innate. Humans invented them for cultural purposes.\n\nJay McClelland (Stanford) on the Pirahã language, which has no word even for \"one\", and on why Kronecker's \"God made the natural numbers\" gets it backwards.\n\nPa"
     },
     {
-      "video_id": "Vl-RJ7MMhx8",
-      "title": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-10T22:16:07+00:00",
-      "url": "https://www.youtube.com/shorts/Vl-RJ7MMhx8",
-      "thumbnail": "https://img.youtube.com/vi/Vl-RJ7MMhx8/mqdefault.jpg",
-      "description": "If deterministic computation adds no information, what is AlphaZero actually learning? Andrew Gordon Wilson (NYU) on why a computationally bounded learner, forced to discover strategies and structure rather than brute-force search, can gene"
-    },
-    {
-      "video_id": "DmudawvX-d8",
-      "title": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-10T22:15:43+00:00",
-      "url": "https://www.youtube.com/shorts/DmudawvX-d8",
-      "thumbnail": "https://img.youtube.com/vi/DmudawvX-d8/mqdefault.jpg",
-      "description": "Stir cream into coffee and entropy only ever goes up, yet the interesting structure rises and then disappears. Andrew Gordon Wilson (NYU) on Scott Aaronson's coffee-and-cream example and what epiplexity measures that entropy can't, from our"
-    },
-    {
       "video_id": "TGgGQ3T8jiI",
       "title": "These AI vision models run on your phone",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -228,18 +358,6 @@
       "url": "https://www.youtube.com/shorts/TGgGQ3T8jiI",
       "thumbnail": "https://img.youtube.com/vi/TGgGQ3T8jiI/mqdefault.jpg",
       "description": "Get both VisionPsy2 models on Hugging Face: https://tinyurl.com/5hyt9pjn\nSponsored by QVAC.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x"
-    },
-    {
-      "video_id": "juQ2sx2wcpA",
-      "title": "Random to You Isn't Random to a Bigger Computer",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-10T20:40:02+00:00",
-      "url": "https://www.youtube.com/shorts/juQ2sx2wcpA",
-      "thumbnail": "https://img.youtube.com/vi/juQ2sx2wcpA/mqdefault.jpg",
-      "description": "What looks random to a computationally bounded observer can have real structure once you have enough compute. Andrew Gordon Wilson (NYU) on epiplexity, from our interview at NeurIPS 2026 in Sydney. Full interview coming soon on Machine Lear"
     },
     {
       "video_id": "Id6T3Bv5BKc",
@@ -264,30 +382,6 @@
       "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
       "thumbnail": "https://img.youtube.com/vi/PjoqI7yKpec/mqdefault.jpg",
       "description": "A few musings prompted by staring at my coffee mug while working on a new video."
-    },
-    {
-      "video_id": "yMjaeaVdmm8",
-      "title": "You & Dot",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-10T19:07:27+00:00",
-      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
-      "thumbnail": "https://img.youtube.com/vi/yMjaeaVdmm8/mqdefault.jpg",
-      "description": "Meet your dot in ChatGPT— it can help you with just about anything.\n\nAvailable now to Plus, Pro, Business, and Enterprise users in ChatGPT."
-    },
-    {
-      "video_id": "2JThQ9PPw7s",
-      "title": "Getting started with ChatGPT Space",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-10T17:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
-      "thumbnail": "https://img.youtube.com/vi/2JThQ9PPw7s/mqdefault.jpg",
-      "description": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and presentations with ChatGPT and invite others to work on them with you.\n\nIn this video, we’ll show you how to create your first"
     },
     {
       "video_id": "qrvfXwGx5n4",
@@ -350,42 +444,6 @@
       "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2\n\nAnthropic mathematician Levent Alpoge says he and Cl"
     },
     {
-      "video_id": "8Goad9DKtM0",
-      "title": "Build decision workflows with Decisions API",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-09T21:33:10+00:00",
-      "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-      "thumbnail": "https://img.youtube.com/vi/8Goad9DKtM0/mqdefault.jpg",
-      "description": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests.\n\nTry the Decisions Playgroun"
-    },
-    {
-      "video_id": "Inf8K0wTALQ",
-      "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-09T18:14:05+00:00",
-      "url": "https://www.youtube.com/shorts/Inf8K0wTALQ",
-      "thumbnail": "https://img.youtube.com/vi/Inf8K0wTALQ/mqdefault.jpg",
-      "description": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents like Codex to build an app, then bring it to Netlify to run it and share it with th"
-    },
-    {
-      "video_id": "q3b7xJ_6svY",
-      "title": "How coding agents like Codex are expanding Netlify’s audience",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-09T18:10:59+00:00",
-      "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
-      "thumbnail": "https://img.youtube.com/vi/q3b7xJ_6svY/mqdefault.jpg",
-      "description": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day.\n\nNetlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agent"
-    },
-    {
       "video_id": "AMTfk4nUYsg",
       "title": "Work like hell.",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -410,30 +468,6 @@
       "description": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale.\n\na16z’s Elena Burger and Connor Love sit down with Amca co-founder a"
     },
     {
-      "video_id": "P63uTynf5kA",
-      "title": "Adapting Web Applications for AI Agents",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-09T10:00:19+00:00",
-      "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
-      "thumbnail": "https://img.youtube.com/vi/P63uTynf5kA/mqdefault.jpg",
-      "description": "Learn More: https://bit.ly/4jsDwqp\n\nAI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate.\n\nIn our new short course, Adapting Web Applications for AI Ag"
-    },
-    {
-      "video_id": "FKAAgghZliI",
-      "title": "So AI just BROKE Video Editing... Let's talk about it.",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-09T04:33:20+00:00",
-      "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
-      "thumbnail": "https://img.youtube.com/vi/FKAAgghZliI/mqdefault.jpg",
-      "description": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forward-Future/scarlet\n\nJoin My News"
-    },
-    {
       "video_id": "tJM1wvycAXg",
       "title": "The music of 3blue1brown",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -444,42 +478,6 @@
       "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
       "thumbnail": "https://img.youtube.com/vi/tJM1wvycAXg/mqdefault.jpg",
       "description": "Celebrating a 10 year collaboration"
-    },
-    {
-      "video_id": "HqgS4PBNJdY",
-      "title": "Mark Hyman rarely snacks.",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-08T17:00:06+00:00",
-      "url": "https://www.youtube.com/shorts/HqgS4PBNJdY",
-      "thumbnail": "https://img.youtube.com/vi/HqgS4PBNJdY/mqdefault.jpg",
-      "description": "Mark Hyman, co-founder of Function Health, on staying out of what he calls a food emergency.\n\nThe idea is that once blood sugar drops, willpower rarely wins, so the fix is to pack food before it happens.\n\nHe’s joined by a16z partner Daisy W"
-    },
-    {
-      "video_id": "Np09kWcQXzU",
-      "title": "Nano Banana 3: Built for creative work",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T16:56:53+00:00",
-      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-      "thumbnail": "https://img.youtube.com/vi/Np09kWcQXzU/mqdefault.jpg",
-      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize ele"
-    },
-    {
-      "video_id": "gv5jE511B9o",
-      "title": "I SOLVED AI Video Editing",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-08T16:32:04+00:00",
-      "url": "https://www.youtube.com/shorts/gv5jE511B9o",
-      "thumbnail": "https://img.youtube.com/vi/gv5jE511B9o/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
       "video_id": "9cAkSBXcPUk",
@@ -504,42 +502,6 @@
       "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
       "thumbnail": "https://img.youtube.com/vi/ICptdNWO4S0/mqdefault.jpg",
       "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsle"
-    },
-    {
-      "video_id": "No8_3LLhmrw",
-      "title": "XPENG Wants to Build a Humanoid Robot Every 2.5 Minutes",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-07T17:22:24+00:00",
-      "url": "https://www.youtube.com/shorts/No8_3LLhmrw",
-      "thumbnail": "https://img.youtube.com/vi/No8_3LLhmrw/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "S402tNrNeg4",
-      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-07T15:40:40+00:00",
-      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
-      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks"
-    },
-    {
-      "video_id": "yZS9o1nhwBw",
-      "title": "Don't Train the Model, Evolve the Harness",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-07T04:47:21+00:00",
-      "url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
-      "thumbnail": "https://img.youtube.com/vi/yZS9o1nhwBw/mqdefault.jpg",
-      "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
     },
     {
       "video_id": "7ho6vc1HCuE",
@@ -590,54 +552,6 @@
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
     },
     {
-      "video_id": "3fdXzARBH3s",
-      "title": "How 1 photo can teach a robot a brand-new task",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T14:51:39+00:00",
-      "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
-      "thumbnail": "https://img.youtube.com/vi/3fdXzARBH3s/mqdefault.jpg",
-      "description": ""
-    },
-    {
-      "video_id": "2EJh6l_JXss",
-      "title": "The Math that Protects Your Data - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-04T13:00:12+00:00",
-      "url": "https://www.youtube.com/shorts/2EJh6l_JXss",
-      "thumbnail": "https://img.youtube.com/vi/2EJh6l_JXss/mqdefault.jpg",
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
-    },
-    {
-      "video_id": "2Dn7iRX1S5U",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-04T06:43:24+00:00",
-      "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
-      "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
-    },
-    {
-      "video_id": "XIuZWuY_MB0",
-      "title": "AI, jobs and the future of the economy",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-03T18:09:58+00:00",
-      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
-      "thumbnail": "https://img.youtube.com/vi/XIuZWuY_MB0/mqdefault.jpg",
-      "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers"
-    },
-    {
       "video_id": "rQktQuQajV0",
       "title": "Claude’s New Discovery Is Not What You Think",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -650,18 +564,6 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://githu"
     },
     {
-      "video_id": "xIISDN1iFe8",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-03T05:33:11+00:00",
-      "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
-      "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
-    },
-    {
       "video_id": "_uakNjlJ718",
       "title": "Did AI just crack the 49 year old math that secures the internet?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -672,18 +574,6 @@
       "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
       "thumbnail": "https://img.youtube.com/vi/_uakNjlJ718/mqdefault.jpg",
       "description": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description\n\nThe internet spent last weekend convinced Ant"
-    },
-    {
-      "video_id": "TO9VUcgRbj8",
-      "title": "Add voice without rebuilding the whole pipeline | Andrew Ng #deeplearningai #aiagents #vocalbridge",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-02T17:51:58+00:00",
-      "url": "https://www.youtube.com/shorts/TO9VUcgRbj8",
-      "thumbnail": "https://img.youtube.com/vi/TO9VUcgRbj8/mqdefault.jpg",
-      "description": "Adding voice to an AI app used to mean rebuilding the whole pipeline. \nAndrew Ng explains how @VocalBridgeAI  makes it easier to add voice to an application you’ve already built.\n\nIn Voice for AI Agents and Applications, Ashwyn Sharma teach"
     },
     {
       "video_id": "qDpU-JsDfz4",
@@ -710,18 +600,6 @@
       "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Che"
     },
     {
-      "video_id": "OMJP67YRNXc",
-      "title": "CellGemma: Simulating how cells respond to drugs",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-01T17:05:42+00:00",
-      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
-      "thumbnail": "https://img.youtube.com/vi/OMJP67YRNXc/mqdefault.jpg",
-      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months"
-    },
-    {
       "video_id": "jDa0PE8k-5o",
       "title": "The three fruits puzzle",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -732,49 +610,20 @@
       "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "thumbnail": "https://img.youtube.com/vi/jDa0PE8k-5o/mqdefault.jpg",
       "description": "Artwork by Claire Vermillion, animations by Aaron Gostein\nPart of a series of monthly puzzlers: https://momath.org/mindbenders/"
-    },
-    {
-      "video_id": "Me_NU5PI8Vk",
-      "title": "The biggest launch in gaming history has one major flaw...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-11-30T20:34:51+00:00",
-      "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
-      "thumbnail": "https://img.youtube.com/vi/Me_NU5PI8Vk/mqdefault.jpg",
-      "description": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/\n\nGTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive "
-    },
-    {
-      "video_id": "mjCzwfAA7uo",
-      "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-30T15:38:27+00:00",
-      "url": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
-      "thumbnail": "https://img.youtube.com/vi/mjCzwfAA7uo/mqdefault.jpg",
-      "description": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles:\n\n- How models explore ideas: https://bespokelabs.ai/blog/how-models"
-    },
-    {
-      "video_id": "oFI3ohzJDTY",
-      "title": "AI for Science at Hugging Face",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-11-27T14:00:18+00:00",
-      "url": "https://www.youtube.com/watch?v=oFI3ohzJDTY",
-      "thumbnail": "https://img.youtube.com/vi/oFI3ohzJDTY/mqdefault.jpg",
-      "description": "What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugging Science (Hugging Face’s initiative to make open-source scientific AI models, datasets, and tools a"
     }
   ],
   "stats": {
-    "total_videos": 50,
+    "total_videos": 39,
     "total_channels": 16,
-    "successful_channels": 16,
-    "failed_channels": [],
+    "successful_channels": 10,
+    "failed_channels": [
+      "Andrej Karpathy",
+      "AI Explained",
+      "Anthropic",
+      "Google DeepMind",
+      "Hugging Face",
+      "DeepLearningAI"
+    ],
     "window_days": 14
   }
 }
