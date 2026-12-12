@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T05:02:50+00:00",
+  "last_updated": "2026-12-12T12:02:56+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -129,6 +129,45 @@
       "why": ""
     },
     {
+      "video_id": "eog15BLdmh4",
+      "title": "What could AI help us discover?",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:44:44+00:00",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "thumbnail": "https://img.youtube.com/vi/eog15BLdmh4/mqdefault.jpg",
+      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.\n\nWhat do you want to know about AI? Send your questions to podcast@anth",
+      "why": ""
+    },
+    {
+      "video_id": "660frlJUsBM",
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-11T12:24:09+00:00",
+      "url": "https://www.youtube.com/shorts/660frlJUsBM",
+      "thumbnail": "https://img.youtube.com/vi/660frlJUsBM/mqdefault.jpg",
+      "description": "",
+      "why": ""
+    },
+    {
+      "video_id": "S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel_name": "AI Explained",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-07T15:40:40+00:00",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
+      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks",
+      "why": ""
+    },
+    {
       "video_id": "69lmLakvDdE",
       "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -143,6 +182,66 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "32s6sjLmk80",
+      "title": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-12T10:01:51+00:00",
+      "url": "https://www.youtube.com/shorts/32s6sjLmk80",
+      "thumbnail": "https://img.youtube.com/vi/32s6sjLmk80/mqdefault.jpg",
+      "description": "AI is coming for mathematics, and nobody knows what it will do to the subject. Kevin Buzzard (Imperial College London) says mathematicians' reactions range from something like grief to excitement, and he is firmly at the excitement end. The"
+    },
+    {
+      "video_id": "zLxpys9Dw1I",
+      "title": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-12T08:03:28+00:00",
+      "url": "https://www.youtube.com/shorts/zLxpys9Dw1I",
+      "thumbnail": "https://img.youtube.com/vi/zLxpys9Dw1I/mqdefault.jpg",
+      "description": "AI slop is everywhere, but Andrew Gordon Wilson (NYU) sees a silver lining. When his group submitted papers to ICLR, several reviewers said how refreshing it was to read a paper that didn't feel like AI slop, so they got bonus points for do"
+    },
+    {
+      "video_id": "NmhOtqnD6N8",
+      "title": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-12T06:53:25+00:00",
+      "url": "https://www.youtube.com/shorts/NmhOtqnD6N8",
+      "thumbnail": "https://img.youtube.com/vi/NmhOtqnD6N8/mqdefault.jpg",
+      "description": "AI is getting insanely good at mathematics. Is the career threat the only reason mathematicians are upset? Julian Gould (Sakana AI) thinks it's also an ego and status threat, and he's honest that maths drew him partly because it was the soc"
+    },
+    {
+      "video_id": "h4Nv7EFk73U",
+      "title": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-12T06:52:58+00:00",
+      "url": "https://www.youtube.com/shorts/h4Nv7EFk73U",
+      "thumbnail": "https://img.youtube.com/vi/h4Nv7EFk73U/mqdefault.jpg",
+      "description": "Don't discount gzip. Julian Gould (Sakana AI) explains a lovely trick: take a thousand positive reviews and a thousand negative ones, stick a review of unknown sentiment onto the end of each pile, and see which compresses better. He used th"
+    },
+    {
+      "video_id": "lrnIfB9TXn0",
+      "title": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-12T06:52:30+00:00",
+      "url": "https://www.youtube.com/shorts/lrnIfB9TXn0",
+      "thumbnail": "https://img.youtube.com/vi/lrnIfB9TXn0/mqdefault.jpg",
+      "description": "Today's models don't preserve factorised, modular structure. Inside, it's spaghetti: very good at giving you the answer, not very good at the process that led to it. So how confident are we that our own minds aren't spaghetti too? Julian Go"
+    },
     {
       "video_id": "jgPRijtENYI",
       "title": "GPT-6.3 Astra at work",
@@ -264,6 +363,42 @@
       "description": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built.\n\nErik Torenberg sits "
     },
     {
+      "video_id": "eog15BLdmh4",
+      "title": "What could AI help us discover?",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:44:44+00:00",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "thumbnail": "https://img.youtube.com/vi/eog15BLdmh4/mqdefault.jpg",
+      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.\n\nWhat do you want to know about AI? Send your questions to podcast@anth"
+    },
+    {
+      "video_id": "RgXOg5SzkWM",
+      "title": "Welcome to Anthropic",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:43:36+00:00",
+      "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+      "thumbnail": "https://img.youtube.com/vi/RgXOg5SzkWM/mqdefault.jpg",
+      "description": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for orientation and listen for yourself.\n\nWhat do you want to ask us? Send your ques"
+    },
+    {
+      "video_id": "qLA1x2ytak8",
+      "title": "Inside Anthropic: Our new podcast",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:41:51+00:00",
+      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
+      "thumbnail": "https://img.youtube.com/vi/qLA1x2ytak8/mqdefault.jpg",
+      "description": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these.\n\nOn Inside Anthropic, you’ll meet the people researching and building AI here. We’ll "
+    },
+    {
       "video_id": "FRxrnyYaNuc",
       "title": "16 ants on a circle",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -274,42 +409,6 @@
       "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "thumbnail": "https://img.youtube.com/vi/FRxrnyYaNuc/mqdefault.jpg",
       "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
-    },
-    {
-      "video_id": "DuoomprS4Vk",
-      "title": "The Mental Abacus (Jay McClelland)",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-11T14:08:21+00:00",
-      "url": "https://www.youtube.com/shorts/DuoomprS4Vk",
-      "thumbnail": "https://img.youtube.com/vi/DuoomprS4Vk/mqdefault.jpg",
-      "description": "Abacus experts can add 20-digit numbers in their heads by picturing the beads.\n\nJay McClelland (Stanford) on the mental abacus, the spatial memory experts use to do arithmetic, and how it fits David Krakauer's idea of exbodiment: we think w"
-    },
-    {
-      "video_id": "WJoLgmfoALM",
-      "title": "Proving the Riemann Hypothesis Won't Take Your Job",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-11T13:54:12+00:00",
-      "url": "https://www.youtube.com/shorts/WJoLgmfoALM",
-      "thumbnail": "https://img.youtube.com/vi/WJoLgmfoALM/mqdefault.jpg",
-      "description": "If AI can prove the Riemann hypothesis, is your job next? Andrew Gordon Wilson (NYU) finds that argument incredibly reductive. Deep Blue beat Kasparov through tree search and brute-force computation, and it never threatened most people's jo"
-    },
-    {
-      "video_id": "Bhkb0e4gPRQ",
-      "title": "Remembering David Rumelhart (Jay McClelland)",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-11T13:32:26+00:00",
-      "url": "https://www.youtube.com/shorts/Bhkb0e4gPRQ",
-      "thumbnail": "https://img.youtube.com/vi/Bhkb0e4gPRQ/mqdefault.jpg",
-      "description": "David Rumelhart developed backpropagation, the algorithm that drives modern AI.\n\nJay McClelland (Stanford) remembers Rumelhart as the prime mover of the neural network research he and Geoffrey Hinton did with him in the late '70s and early "
     },
     {
       "video_id": "-mv11Y4VGIU",
@@ -324,28 +423,16 @@
       "description": "See why memory safety isn't enough in the full video.\n\nThis Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌  \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career"
     },
     {
-      "video_id": "4c0VCSCuVzg",
-      "title": "I Have Disabused Myself (Jay McClelland)",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-11T11:18:38+00:00",
-      "url": "https://www.youtube.com/shorts/4c0VCSCuVzg",
-      "thumbnail": "https://img.youtube.com/vi/4c0VCSCuVzg/mqdefault.jpg",
-      "description": "Kids who can answer 3 + 7 = ? often can't answer 7 + ? = 10. It's about the data.\n\nJay McClelland (Stanford) on why our grasp of arithmetic relationships is learned from experience rather than built in, and why the mind only feels like Lego"
-    },
-    {
-      "video_id": "vkmTtrARKM0",
-      "title": "The Natural Numbers Were Invented (Jay McClelland)",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-11T11:18:05+00:00",
-      "url": "https://www.youtube.com/shorts/vkmTtrARKM0",
-      "thumbnail": "https://img.youtube.com/vi/vkmTtrARKM0/mqdefault.jpg",
-      "description": "The natural numbers aren't innate. Humans invented them for cultural purposes.\n\nJay McClelland (Stanford) on the Pirahã language, which has no word even for \"one\", and on why Kronecker's \"God made the natural numbers\" gets it backwards.\n\nPa"
+      "video_id": "660frlJUsBM",
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-11T12:24:09+00:00",
+      "url": "https://www.youtube.com/shorts/660frlJUsBM",
+      "thumbnail": "https://img.youtube.com/vi/660frlJUsBM/mqdefault.jpg",
+      "description": ""
     },
     {
       "video_id": "TGgGQ3T8jiI",
@@ -468,6 +555,18 @@
       "description": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale.\n\na16z’s Elena Burger and Connor Love sit down with Amca co-founder a"
     },
     {
+      "video_id": "P63uTynf5kA",
+      "title": "Adapting Web Applications for AI Agents",
+      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+      "channel_name": "DeepLearningAI",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-09T10:00:19+00:00",
+      "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
+      "thumbnail": "https://img.youtube.com/vi/P63uTynf5kA/mqdefault.jpg",
+      "description": "Learn More: https://bit.ly/4jsDwqp\n\nAI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate.\n\nIn our new short course, Adapting Web Applications for AI Ag"
+    },
+    {
       "video_id": "tJM1wvycAXg",
       "title": "The music of 3blue1brown",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -478,6 +577,18 @@
       "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
       "thumbnail": "https://img.youtube.com/vi/tJM1wvycAXg/mqdefault.jpg",
       "description": "Celebrating a 10 year collaboration"
+    },
+    {
+      "video_id": "Np09kWcQXzU",
+      "title": "Nano Banana 3: Built for creative work",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-08T16:56:53+00:00",
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "thumbnail": "https://img.youtube.com/vi/Np09kWcQXzU/mqdefault.jpg",
+      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize ele"
     },
     {
       "video_id": "9cAkSBXcPUk",
@@ -502,6 +613,30 @@
       "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
       "thumbnail": "https://img.youtube.com/vi/ICptdNWO4S0/mqdefault.jpg",
       "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsle"
+    },
+    {
+      "video_id": "S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel_name": "AI Explained",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-07T15:40:40+00:00",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
+      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks"
+    },
+    {
+      "video_id": "yZS9o1nhwBw",
+      "title": "Don't Train the Model, Evolve the Harness",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-07T04:47:21+00:00",
+      "url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+      "thumbnail": "https://img.youtube.com/vi/yZS9o1nhwBw/mqdefault.jpg",
+      "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
     },
     {
       "video_id": "7ho6vc1HCuE",
@@ -552,6 +687,42 @@
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
     },
     {
+      "video_id": "3fdXzARBH3s",
+      "title": "How 1 photo can teach a robot a brand-new task",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-04T14:51:39+00:00",
+      "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
+      "thumbnail": "https://img.youtube.com/vi/3fdXzARBH3s/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "2Dn7iRX1S5U",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-04T06:43:24+00:00",
+      "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
+      "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
+      "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
+    },
+    {
+      "video_id": "XIuZWuY_MB0",
+      "title": "AI, jobs and the future of the economy",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-03T18:09:58+00:00",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "thumbnail": "https://img.youtube.com/vi/XIuZWuY_MB0/mqdefault.jpg",
+      "description": "Will AI change the way we work, earn, and grow the economy? \n\nIn this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one pers"
+    },
+    {
       "video_id": "rQktQuQajV0",
       "title": "Claude’s New Discovery Is Not What You Think",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -564,6 +735,18 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://githu"
     },
     {
+      "video_id": "xIISDN1iFe8",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-03T05:33:11+00:00",
+      "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
+      "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
+      "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
+    },
+    {
       "video_id": "_uakNjlJ718",
       "title": "Did AI just crack the 49 year old math that secures the internet?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -574,6 +757,18 @@
       "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
       "thumbnail": "https://img.youtube.com/vi/_uakNjlJ718/mqdefault.jpg",
       "description": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description\n\nThe internet spent last weekend convinced Ant"
+    },
+    {
+      "video_id": "TO9VUcgRbj8",
+      "title": "Add voice without rebuilding the whole pipeline | Andrew Ng #deeplearningai #aiagents #vocalbridge",
+      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+      "channel_name": "DeepLearningAI",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-02T17:51:58+00:00",
+      "url": "https://www.youtube.com/shorts/TO9VUcgRbj8",
+      "thumbnail": "https://img.youtube.com/vi/TO9VUcgRbj8/mqdefault.jpg",
+      "description": "Adding voice to an AI app used to mean rebuilding the whole pipeline. \nAndrew Ng explains how @VocalBridgeAI  makes it easier to add voice to an application you’ve already built.\n\nIn Voice for AI Agents and Applications, Ashwyn Sharma teach"
     },
     {
       "video_id": "qDpU-JsDfz4",
@@ -600,6 +795,18 @@
       "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Che"
     },
     {
+      "video_id": "OMJP67YRNXc",
+      "title": "CellGemma: Simulating how cells respond to drugs",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-01T17:05:42+00:00",
+      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+      "thumbnail": "https://img.youtube.com/vi/OMJP67YRNXc/mqdefault.jpg",
+      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months"
+    },
+    {
       "video_id": "jDa0PE8k-5o",
       "title": "The three fruits puzzle",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -610,20 +817,25 @@
       "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "thumbnail": "https://img.youtube.com/vi/jDa0PE8k-5o/mqdefault.jpg",
       "description": "Artwork by Claire Vermillion, animations by Aaron Gostein\nPart of a series of monthly puzzlers: https://momath.org/mindbenders/"
+    },
+    {
+      "video_id": "mjCzwfAA7uo",
+      "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-11-30T15:38:27+00:00",
+      "url": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
+      "thumbnail": "https://img.youtube.com/vi/mjCzwfAA7uo/mqdefault.jpg",
+      "description": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles:\n\n- How models explore ideas: https://bespokelabs.ai/blog/how-models"
     }
   ],
   "stats": {
-    "total_videos": 39,
+    "total_videos": 54,
     "total_channels": 16,
-    "successful_channels": 10,
-    "failed_channels": [
-      "Andrej Karpathy",
-      "AI Explained",
-      "Anthropic",
-      "Google DeepMind",
-      "Hugging Face",
-      "DeepLearningAI"
-    ],
+    "successful_channels": 16,
+    "failed_channels": [],
     "window_days": 14
   }
 }
