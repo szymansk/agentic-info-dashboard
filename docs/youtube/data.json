@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T12:02:56+00:00",
+  "last_updated": "2026-12-13T05:05:04+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -182,6 +182,42 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "FojluAGKOqU",
+      "title": "I Made These Games With OpenAI’s New Model",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-12T17:47:17+00:00",
+      "url": "https://www.youtube.com/shorts/FojluAGKOqU",
+      "thumbnail": "https://img.youtube.com/vi/FojluAGKOqU/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "NoVkKb_01b0",
+      "title": "The End of Blender",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-12T14:52:40+00:00",
+      "url": "https://www.youtube.com/shorts/NoVkKb_01b0",
+      "thumbnail": "https://img.youtube.com/vi/NoVkKb_01b0/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "4PvhuZ7l758",
+      "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-12T14:00:20+00:00",
+      "url": "https://www.youtube.com/shorts/4PvhuZ7l758",
+      "thumbnail": "https://img.youtube.com/vi/4PvhuZ7l758/mqdefault.jpg",
+      "description": "See how this RCE works in the full video.\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerp"
+    },
     {
       "video_id": "32s6sjLmk80",
       "title": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
@@ -435,18 +471,6 @@
       "description": ""
     },
     {
-      "video_id": "TGgGQ3T8jiI",
-      "title": "These AI vision models run on your phone",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-10T21:40:19+00:00",
-      "url": "https://www.youtube.com/shorts/TGgGQ3T8jiI",
-      "thumbnail": "https://img.youtube.com/vi/TGgGQ3T8jiI/mqdefault.jpg",
-      "description": "Get both VisionPsy2 models on Hugging Face: https://tinyurl.com/5hyt9pjn\nSponsored by QVAC.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x"
-    },
-    {
       "video_id": "Id6T3Bv5BKc",
       "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
@@ -505,18 +529,6 @@
       "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
       "thumbnail": "https://img.youtube.com/vi/BsfkD3cw1fU/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/213"
-    },
-    {
-      "video_id": "wxKtyHbCT1w",
-      "title": "Anthropic NUKED their Agent Instructions (You need to too)",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-10T04:09:24+00:00",
-      "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
-      "thumbnail": "https://img.youtube.com/vi/wxKtyHbCT1w/mqdefault.jpg",
-      "description": "Try Grok Bot here: https://x.ai/bot?utm_source=youtube&utm_medium=integration&utm_campaign=grok-bot&utm_content=matthew-berman\nThis video is sponsored by Grok Bot.\n\nTry Scarlet, our free, open-source AI video editor: https://github.com/Forw"
     },
     {
       "video_id": "UiZvk0CbId4",
@@ -673,18 +685,6 @@
       "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
       "thumbnail": "https://img.youtube.com/vi/jB7dhzsucMs/mqdefault.jpg",
       "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alte"
-    },
-    {
-      "video_id": "lu3m3ROlnfE",
-      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-04T15:00:05+00:00",
-      "url": "https://www.youtube.com/shorts/lu3m3ROlnfE",
-      "thumbnail": "https://img.youtube.com/vi/lu3m3ROlnfE/mqdefault.jpg",
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
     },
     {
       "video_id": "3fdXzARBH3s",
