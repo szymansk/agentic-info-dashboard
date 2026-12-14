@@ -675,9 +675,15 @@
     },
     {
       "date": "2026-12-13",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-13.html",
       "headline": "OpenAI schickt den 24-Stunden-Agenten ins Feld — während das Kapital nervös wird und die KI die Verschlüsselung knackt",
       "summary": "GPT-6.3 Astra mit Persistent Mode (bis 24 h autonom), nativem Audio/Video, gleichem Preis — Fable 5.2 führt den AA-Index aber weiter knapp an · OpenAI ringt um die $20-Mrd.-Runde bei $1,25 Bio., Anthropic zieht nach IPO davon · OpenAI & Anthropic melden KI-gefundene Krypto-Schwächen, PQC-Migration H1 2027 · Claude Code v2.1.346"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Der Cyber-Schock erreicht den Staat — Trump verordnet KI-Abwehr per Memo, während die Öffentlichkeit mehr Sicherheit verlangt",
+      "summary": "Präsidiales Cyber-Memo (11.12.): US-Behörden sollen Frontier-KI zur Verteidigung nutzen — 30 Tage Inventur, 90 Tage Risiko-Assessment, Altlasten-OT raus; Auslöser ist eine KI-gestützte Angriffswelle über US-Staaten und Asien · Anthropic Institute: 490.074 Stimmen aus 180 Ländern, Top-Wunsch ist sicherere KI (32 %) · Baidu soll auf 6.144 gesperrten Nvidia-B300 trainiert haben · Tracebit: Tetris-Ablenkung bremst Angriffs-Agenten · Claude Code v2.1.346"
     }
   ]
 }
