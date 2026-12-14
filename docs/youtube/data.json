@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T12:05:07+00:00",
+  "last_updated": "2026-12-14T05:02:19+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -183,6 +183,78 @@
   ],
   "recent": [
     {
+      "video_id": "ykamGE8Eghg",
+      "title": "Anthropic Is WAY Further Ahead Than We Thought",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-13T20:26:40+00:00",
+      "url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
+      "thumbnail": "https://img.youtube.com/vi/ykamGE8Eghg/mqdefault.jpg",
+      "description": "Dario Amodei on 60 Minutes\nhttps://www.youtube.com/watch?v=V91ZRr9XsZ4\n\nDwarkesh Patel — Anthropic & OpenAI should release their secret internal models\nhttps://www.dwarkesh.com/p/no-internal-external-gap\n\nJoin My Newsletter for Regular AI U"
+    },
+    {
+      "video_id": "l0fjieerBMM",
+      "title": "You're overcomplicating your prompts",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-13T18:36:32+00:00",
+      "url": "https://www.youtube.com/shorts/l0fjieerBMM",
+      "thumbnail": "https://img.youtube.com/vi/l0fjieerBMM/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "aFuxCaSKZKo",
+      "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-13T14:00:01+00:00",
+      "url": "https://www.youtube.com/shorts/aFuxCaSKZKo",
+      "thumbnail": "https://img.youtube.com/vi/aFuxCaSKZKo/mqdefault.jpg",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
+    },
+    {
+      "video_id": "jjFPwswzZGg",
+      "title": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-13T13:09:19+00:00",
+      "url": "https://www.youtube.com/shorts/jjFPwswzZGg",
+      "thumbnail": "https://img.youtube.com/vi/jjFPwswzZGg/mqdefault.jpg",
+      "description": "Everybody is going to have access to the same AI agents—so automation just becomes the baseline. Prof. Phillip Isola (MIT CSAIL) explains why your real advantage is still what's in your head and how deeply you've developed as a thinker: eng"
+    },
+    {
+      "video_id": "do_vUSMnJqw",
+      "title": "Empty Mazes Break Reasoning Models — Subbarao Kambhampati #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-13T13:09:16+00:00",
+      "url": "https://www.youtube.com/shorts/do_vUSMnJqw",
+      "thumbnail": "https://img.youtube.com/vi/do_vUSMnJqw/mqdefault.jpg",
+      "description": "Train a reasoning model on complex 30x30 mazes, then test it on an empty \"NoMaze\" where start and goal sit in open space with zero obstacles. Classical A* search solves it instantly—yet the reasoning model fills up its entire context length"
+    },
+    {
+      "video_id": "YhjEZ2zoChE",
+      "title": "What Epiplexity Actually Measures - Andrew Gordon Wilson #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-13T12:25:34+00:00",
+      "url": "https://www.youtube.com/shorts/YhjEZ2zoChE",
+      "thumbnail": "https://img.youtube.com/vi/YhjEZ2zoChE/mqdefault.jpg",
+      "description": "Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Shannon information or Kolmogorov complexity, Andrew Gordon Wilson (NYU) explains w"
+    },
+    {
       "video_id": "FojluAGKOqU",
       "title": "I Made These Games With OpenAI’s New Model",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -243,42 +315,6 @@
       "description": "AI slop is everywhere, but Andrew Gordon Wilson (NYU) sees a silver lining. When his group submitted papers to ICLR, several reviewers said how refreshing it was to read a paper that didn't feel like AI slop, so they got bonus points for do"
     },
     {
-      "video_id": "NmhOtqnD6N8",
-      "title": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-12T06:53:25+00:00",
-      "url": "https://www.youtube.com/shorts/NmhOtqnD6N8",
-      "thumbnail": "https://img.youtube.com/vi/NmhOtqnD6N8/mqdefault.jpg",
-      "description": "AI is getting insanely good at mathematics. Is the career threat the only reason mathematicians are upset? Julian Gould (Sakana AI) thinks it's also an ego and status threat, and he's honest that maths drew him partly because it was the soc"
-    },
-    {
-      "video_id": "h4Nv7EFk73U",
-      "title": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-12T06:52:58+00:00",
-      "url": "https://www.youtube.com/shorts/h4Nv7EFk73U",
-      "thumbnail": "https://img.youtube.com/vi/h4Nv7EFk73U/mqdefault.jpg",
-      "description": "Don't discount gzip. Julian Gould (Sakana AI) explains a lovely trick: take a thousand positive reviews and a thousand negative ones, stick a review of unknown sentiment onto the end of each pile, and see which compresses better. He used th"
-    },
-    {
-      "video_id": "lrnIfB9TXn0",
-      "title": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-12T06:52:30+00:00",
-      "url": "https://www.youtube.com/shorts/lrnIfB9TXn0",
-      "thumbnail": "https://img.youtube.com/vi/lrnIfB9TXn0/mqdefault.jpg",
-      "description": "Today's models don't preserve factorised, modular structure. Inside, it's spaghetti: very good at giving you the answer, not very good at the process that led to it. So how confident are we that our own minds aren't spaghetti too? Julian Go"
-    },
-    {
       "video_id": "jgPRijtENYI",
       "title": "GPT-6.3 Astra at work",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -327,18 +363,6 @@
       "description": "Try Greptile AI code reviewer and new PR Inbox here 👉 https://greptile.com/go/berman/deploy Thanks to Greptile for sponsoring this video! \n\n🎮 Try the demos\nRailcraft (model trains) — https://holy-finch-5hep.here.now/\nAfterlight (3D anime sh"
     },
     {
-      "video_id": "udNj8ZVGWgo",
-      "title": "ASTRA 6.3!!!!!",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-11T20:23:42+00:00",
-      "url": "https://www.youtube.com/watch?v=udNj8ZVGWgo",
-      "thumbnail": "https://img.youtube.com/vi/udNj8ZVGWgo/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "i-dwTuumiPA",
       "title": "GPT-6.3 Astra made this entire video",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -373,18 +397,6 @@
       "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
       "thumbnail": "https://img.youtube.com/vi/JQ9DVTD6fGw/mqdefault.jpg",
       "description": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur\n\nA rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, "
-    },
-    {
-      "video_id": "xl86mSx2A5c",
-      "title": "AI just made the worst app of all time",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-11T17:46:37+00:00",
-      "url": "https://www.youtube.com/shorts/xl86mSx2A5c",
-      "thumbnail": "https://img.youtube.com/vi/xl86mSx2A5c/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
       "video_id": "RN0RgOeBXNE",
@@ -660,18 +672,6 @@
       "published": "2026-12-06T13:00:30+00:00",
       "url": "https://www.youtube.com/shorts/7ho6vc1HCuE",
       "thumbnail": "https://img.youtube.com/vi/7ho6vc1HCuE/mqdefault.jpg",
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
-    },
-    {
-      "video_id": "wD6PIkC2mBg",
-      "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-05T17:30:13+00:00",
-      "url": "https://www.youtube.com/shorts/wD6PIkC2mBg",
-      "thumbnail": "https://img.youtube.com/vi/wD6PIkC2mBg/mqdefault.jpg",
       "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a sister project to Brady Haran's N"
     },
     {
