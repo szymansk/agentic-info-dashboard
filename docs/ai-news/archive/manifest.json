@@ -681,9 +681,15 @@
     },
     {
       "date": "2026-12-14",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-14.html",
       "headline": "Der Cyber-Schock erreicht den Staat — Trump verordnet KI-Abwehr per Memo, während die Öffentlichkeit mehr Sicherheit verlangt",
       "summary": "Präsidiales Cyber-Memo (11.12.): US-Behörden sollen Frontier-KI zur Verteidigung nutzen — 30 Tage Inventur, 90 Tage Risiko-Assessment, Altlasten-OT raus; Auslöser ist eine KI-gestützte Angriffswelle über US-Staaten und Asien · Anthropic Institute: 490.074 Stimmen aus 180 Ländern, Top-Wunsch ist sicherere KI (32 %) · Baidu soll auf 6.144 gesperrten Nvidia-B300 trainiert haben · Tracebit: Tetris-Ablenkung bremst Angriffs-Agenten · Claude Code v2.1.346"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Das Kapital kauft die Agenten-Infrastruktur — Cognition auf 78 Mrd., F5 schluckt Zenity, die Plattformen werden agentisch",
+      "summary": "Cognition (Devin) sammelt >3 Mrd. $ bei 78 Mrd. $ Bewertung ein (ARR-Run-Rate >1,4 Mrd. $) · F5 kauft Agent-Security-Spezialist Zenity für ~700 Mio. $ — dritte AI-Security-Übernahme in 15 Monaten · Microsoft macht Office zum „agentic system of work“ (Ignite), Office in Copilot GA, Agent 365 verwaltet 50 Mio. Agenten · Claude Duet verlässt die Research-Preview (150+ Länder) · deutsche Lage: Lünendonk — Unternehmen stecken im Agentic-Testlabor fest · Claude Code v2.1.347"
     }
   ]
 }
