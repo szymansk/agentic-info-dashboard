@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T06:15:35+00:00",
+  "last_updated": "2026-12-15T12:00:53+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -142,6 +142,19 @@
       "why": ""
     },
     {
+      "video_id": "eog15BLdmh4",
+      "title": "What could AI help us discover?",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:44:44+00:00",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "thumbnail": "https://img.youtube.com/vi/eog15BLdmh4/mqdefault.jpg",
+      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.\n\nWhat do you want to know about AI? Send your questions to podcast@anth",
+      "why": ""
+    },
+    {
       "video_id": "S402tNrNeg4",
       "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
       "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -169,6 +182,30 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "I_DQY3v5Hfo",
+      "title": "What xQc Gets Right About AI",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-15T06:37:02+00:00",
+      "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
+      "thumbnail": "https://img.youtube.com/vi/I_DQY3v5Hfo/mqdefault.jpg",
+      "description": "Get 1,000 free credits from today’s sponsor, Firecrawl 👉 https://firecrawl.dev/ff\nThe code FORWARDFUTURE is applied automatically when you sign up through that link.\n\nxQc is building his own games with AI. He tells agents to “swarm,” builds"
+    },
+    {
+      "video_id": "h2Wq-v9WfUs",
+      "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-15T01:23:48+00:00",
+      "url": "https://www.youtube.com/shorts/h2Wq-v9WfUs",
+      "thumbnail": "https://img.youtube.com/vi/h2Wq-v9WfUs/mqdefault.jpg",
+      "description": "Biological brains aren't hand-designed—they're grown from a tiny genome. Sebastian Risi (Sakana AI) explains Neural Developmental Programs: a small shared neural network running inside each neuron, like a neural cellular automaton on a grap"
+    },
     {
       "video_id": "kqCv05HrLrU",
       "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
@@ -374,16 +411,40 @@
       "description": "main video: https://youtu.be/Id6T3Bv5BKc  \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputer"
     },
     {
-      "video_id": "FojluAGKOqU",
-      "title": "I Made These Games With OpenAI’s New Model",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-12T17:47:17+00:00",
-      "url": "https://www.youtube.com/shorts/FojluAGKOqU",
-      "thumbnail": "https://img.youtube.com/vi/FojluAGKOqU/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+      "video_id": "jjFPwswzZGg",
+      "title": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-13T13:09:19+00:00",
+      "url": "https://www.youtube.com/shorts/jjFPwswzZGg",
+      "thumbnail": "https://img.youtube.com/vi/jjFPwswzZGg/mqdefault.jpg",
+      "description": "Everybody is going to have access to the same AI agents—so automation just becomes the baseline. Prof. Phillip Isola (MIT CSAIL) explains why your real advantage is still what's in your head and how deeply you've developed as a thinker: eng"
+    },
+    {
+      "video_id": "do_vUSMnJqw",
+      "title": "Empty Mazes Break Reasoning Models — Subbarao Kambhampati #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-13T13:09:16+00:00",
+      "url": "https://www.youtube.com/shorts/do_vUSMnJqw",
+      "thumbnail": "https://img.youtube.com/vi/do_vUSMnJqw/mqdefault.jpg",
+      "description": "Train a reasoning model on complex 30x30 mazes, then test it on an empty \"NoMaze\" where start and goal sit in open space with zero obstacles. Classical A* search solves it instantly—yet the reasoning model fills up its entire context length"
+    },
+    {
+      "video_id": "YhjEZ2zoChE",
+      "title": "What Epiplexity Actually Measures - Andrew Gordon Wilson #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-13T12:25:34+00:00",
+      "url": "https://www.youtube.com/shorts/YhjEZ2zoChE",
+      "thumbnail": "https://img.youtube.com/vi/YhjEZ2zoChE/mqdefault.jpg",
+      "description": "Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Shannon information or Kolmogorov complexity, Andrew Gordon Wilson (NYU) explains w"
     },
     {
       "video_id": "4PvhuZ7l758",
@@ -396,6 +457,18 @@
       "url": "https://www.youtube.com/shorts/4PvhuZ7l758",
       "thumbnail": "https://img.youtube.com/vi/4PvhuZ7l758/mqdefault.jpg",
       "description": "See how this RCE works in the full video: https://youtu.be/Id6T3Bv5BKc \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and ed"
+    },
+    {
+      "video_id": "32s6sjLmk80",
+      "title": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-12T10:01:51+00:00",
+      "url": "https://www.youtube.com/shorts/32s6sjLmk80",
+      "thumbnail": "https://img.youtube.com/vi/32s6sjLmk80/mqdefault.jpg",
+      "description": "AI is coming for mathematics, and nobody knows what it will do to the subject. Kevin Buzzard (Imperial College London) says mathematicians' reactions range from something like grief to excitement, and he is firmly at the excitement end. The"
     },
     {
       "video_id": "JQ9DVTD6fGw",
@@ -420,6 +493,42 @@
       "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
       "thumbnail": "https://img.youtube.com/vi/RN0RgOeBXNE/mqdefault.jpg",
       "description": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built.\n\nErik Torenberg sits "
+    },
+    {
+      "video_id": "eog15BLdmh4",
+      "title": "What could AI help us discover?",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:44:44+00:00",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "thumbnail": "https://img.youtube.com/vi/eog15BLdmh4/mqdefault.jpg",
+      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.\n\nWhat do you want to know about AI? Send your questions to podcast@anth"
+    },
+    {
+      "video_id": "RgXOg5SzkWM",
+      "title": "Welcome to Anthropic",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:43:36+00:00",
+      "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+      "thumbnail": "https://img.youtube.com/vi/RgXOg5SzkWM/mqdefault.jpg",
+      "description": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for orientation and listen for yourself.\n\nWhat do you want to ask us? Send your ques"
+    },
+    {
+      "video_id": "qLA1x2ytak8",
+      "title": "Inside Anthropic: Our new podcast",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-11T14:41:51+00:00",
+      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
+      "thumbnail": "https://img.youtube.com/vi/qLA1x2ytak8/mqdefault.jpg",
+      "description": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these.\n\nOn Inside Anthropic, you’ll meet the people researching and building AI here. We’ll "
     },
     {
       "video_id": "FRxrnyYaNuc",
@@ -711,14 +820,10 @@
     }
   ],
   "stats": {
-    "total_videos": 45,
+    "total_videos": 53,
     "total_channels": 16,
-    "successful_channels": 13,
-    "failed_channels": [
-      "Andrej Karpathy",
-      "Machine Learning Street Talk",
-      "Anthropic"
-    ],
+    "successful_channels": 16,
+    "failed_channels": [],
     "window_days": 14
   }
 }
