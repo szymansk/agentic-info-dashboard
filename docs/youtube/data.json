@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T05:03:30+00:00",
+  "last_updated": "2026-12-16T06:15:29+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -129,19 +129,6 @@
       "why": ""
     },
     {
-      "video_id": "7xRooahzm-8",
-      "title": "Making a track with Mathame and Lyria 4",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-15T17:57:04+00:00",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "thumbnail": "https://img.youtube.com/vi/7xRooahzm-8/mqdefault.jpg",
-      "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build toget",
-      "why": ""
-    },
-    {
       "video_id": "eog15BLdmh4",
       "title": "What could AI help us discover?",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
@@ -152,19 +139,6 @@
       "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
       "thumbnail": "https://img.youtube.com/vi/eog15BLdmh4/mqdefault.jpg",
       "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.\n\nWhat do you want to know about AI? Send your questions to podcast@anth",
-      "why": ""
-    },
-    {
-      "video_id": "S402tNrNeg4",
-      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-07T15:40:40+00:00",
-      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
-      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks",
       "why": ""
     }
   ],
@@ -266,54 +240,6 @@
       "description": "Prepare for your next meeting with a brief based on your emails, messages, and calendar. Then turn a Slack thread into an action plan and see how ChatGPT can use your computer to handle everyday tasks across apps and browser tabs.\n\nThis vid"
     },
     {
-      "video_id": "7xRooahzm-8",
-      "title": "Making a track with Mathame and Lyria 4",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-15T17:57:04+00:00",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "thumbnail": "https://img.youtube.com/vi/7xRooahzm-8/mqdefault.jpg",
-      "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build toget"
-    },
-    {
-      "video_id": "2ajG3xHUcoU",
-      "title": "How a Bottle of Hot Sauce Started Instacart",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-15T17:00:19+00:00",
-      "url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
-      "thumbnail": "https://img.youtube.com/vi/2ajG3xHUcoU/mqdefault.jpg",
-      "description": "Apoorva Mehta, co-founder of Instacart, on the bet behind Instacart.\n\nSource: Fireside chat with Elad Gil, 2023."
-    },
-    {
-      "video_id": "1VSE7szTivg",
-      "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-15T15:30:30+00:00",
-      "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
-      "thumbnail": "https://img.youtube.com/vi/1VSE7szTivg/mqdefault.jpg",
-      "description": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer "
-    },
-    {
-      "video_id": "OvlxQGTuwow",
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-15T12:39:27+00:00",
-      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "thumbnail": "https://img.youtube.com/vi/OvlxQGTuwow/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\n"
-    },
-    {
       "video_id": "-LI-gh0D6vI",
       "title": "ChatGPT Can Now Control Your Mac by Voice",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -350,42 +276,6 @@
       "description": "Biological brains aren't hand-designed—they're grown from a tiny genome. Sebastian Risi (Sakana AI) explains Neural Developmental Programs: a small shared neural network running inside each neuron, like a neural cellular automaton on a grap"
     },
     {
-      "video_id": "PG61RxSb-Sk",
-      "title": "Behind the scenes of Dear Upstairs Neighbors",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-14T21:03:59+00:00",
-      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
-      "thumbnail": "https://img.youtube.com/vi/PG61RxSb-Sk/mqdefault.jpg",
-      "description": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. \n___\n\nKeep an eye on socials for more information on Dear Upstairs Neighbor. \n\nSubscr"
-    },
-    {
-      "video_id": "UD5QSH03xqE",
-      "title": "Nobody could explain the quote, so Adam Neumann priced it himself",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-14T19:04:01+00:00",
-      "url": "https://www.youtube.com/shorts/UD5QSH03xqE",
-      "thumbnail": "https://img.youtube.com/vi/UD5QSH03xqE/mqdefault.jpg",
-      "description": "Adam Neumann, founder of WeWork and Flow, on what happened when he asked contractors to break down a flooring quote for WeWork’s second building.\n\nNeumann co-founded WeWork with Miguel McKelvey in 2010. He told the story to Steven Bartlett "
-    },
-    {
-      "video_id": "xkNcpnwD8zE",
-      "title": "Not taking no for an answer",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-14T18:00:36+00:00",
-      "url": "https://www.youtube.com/shorts/xkNcpnwD8zE",
-      "thumbnail": "https://img.youtube.com/vi/xkNcpnwD8zE/mqdefault.jpg",
-      "description": "Adam Neumann, founder of WeWork and Flow, on what happened when he asked contractors to break down a flooring quote for WeWork’s second building.\n\nNeumann co-founded WeWork with Miguel McKelvey in 2010. He told the story to Steven Bartlett "
-    },
-    {
       "video_id": "kQf7sUyjQ_o",
       "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -398,28 +288,28 @@
       "description": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp\n\nOpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find "
     },
     {
-      "video_id": "-UcrbIE1Mu0",
-      "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-14T15:30:09+00:00",
-      "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
-      "thumbnail": "https://img.youtube.com/vi/-UcrbIE1Mu0/mqdefault.jpg",
-      "description": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once.\n\nErik Torenberg and Josh Elman sit down with Hoffman to revisit w"
-    },
-    {
-      "video_id": "pcAHBLaR3jY",
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
+      "video_id": "5zKxTSua1Ag",
+      "title": "Memory Safe Languages are NOT a Silver Bullet - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
       "category": "researcher",
       "color": "#7aa2f7",
-      "published": "2026-12-14T08:23:10+00:00",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "thumbnail": "https://img.youtube.com/vi/pcAHBLaR3jY/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeuk"
+      "published": "2026-12-14T11:30:11+00:00",
+      "url": "https://www.youtube.com/shorts/5zKxTSua1Ag",
+      "thumbnail": "https://img.youtube.com/vi/5zKxTSua1Ag/mqdefault.jpg",
+      "description": "main video: https://youtu.be/Id6T3Bv5BKc \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerp"
+    },
+    {
+      "video_id": "aFuxCaSKZKo",
+      "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-13T14:00:01+00:00",
+      "url": "https://www.youtube.com/shorts/aFuxCaSKZKo",
+      "thumbnail": "https://img.youtube.com/vi/aFuxCaSKZKo/mqdefault.jpg",
+      "description": "main video: https://youtu.be/Id6T3Bv5BKc  \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputer"
     },
     {
       "video_id": "jjFPwswzZGg",
@@ -456,6 +346,18 @@
       "url": "https://www.youtube.com/shorts/YhjEZ2zoChE",
       "thumbnail": "https://img.youtube.com/vi/YhjEZ2zoChE/mqdefault.jpg",
       "description": "Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Shannon information or Kolmogorov complexity, Andrew Gordon Wilson (NYU) explains w"
+    },
+    {
+      "video_id": "4PvhuZ7l758",
+      "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-12T14:00:20+00:00",
+      "url": "https://www.youtube.com/shorts/4PvhuZ7l758",
+      "thumbnail": "https://img.youtube.com/vi/4PvhuZ7l758/mqdefault.jpg",
+      "description": "See how this RCE works in the full video: https://youtu.be/Id6T3Bv5BKc \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and ed"
     },
     {
       "video_id": "32s6sjLmk80",
@@ -518,52 +420,28 @@
       "description": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these.\n\nOn Inside Anthropic, you’ll meet the people researching and building AI here. We’ll "
     },
     {
-      "video_id": "FRxrnyYaNuc",
-      "title": "16 ants on a circle",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
+      "video_id": "-mv11Y4VGIU",
+      "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
       "category": "researcher",
       "color": "#7aa2f7",
-      "published": "2026-12-11T14:39:45+00:00",
-      "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
-      "thumbnail": "https://img.youtube.com/vi/FRxrnyYaNuc/mqdefault.jpg",
-      "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
+      "published": "2026-12-11T13:00:14+00:00",
+      "url": "https://www.youtube.com/shorts/-mv11Y4VGIU",
+      "thumbnail": "https://img.youtube.com/vi/-mv11Y4VGIU/mqdefault.jpg",
+      "description": "See why memory safety isn't enough in the full video: https://youtu.be/Id6T3Bv5BKc \n\nThis Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌  \n\nComputerphile is supported by Jane Street. Learn more a"
     },
     {
-      "video_id": "660frlJUsBM",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-11T12:24:09+00:00",
-      "url": "https://www.youtube.com/shorts/660frlJUsBM",
-      "thumbnail": "https://img.youtube.com/vi/660frlJUsBM/mqdefault.jpg",
-      "description": ""
-    },
-    {
-      "video_id": "PjoqI7yKpec",
-      "title": "Unfathomable intricacy arising from simple expressions",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
+      "video_id": "Id6T3Bv5BKc",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
       "category": "researcher",
       "color": "#7aa2f7",
-      "published": "2026-12-10T19:22:53+00:00",
-      "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
-      "thumbnail": "https://img.youtube.com/vi/PjoqI7yKpec/mqdefault.jpg",
-      "description": "A few musings prompted by staring at my coffee mug while working on a new video."
-    },
-    {
-      "video_id": "BsfkD3cw1fU",
-      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-10T09:22:15+00:00",
-      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
-      "thumbnail": "https://img.youtube.com/vi/BsfkD3cw1fU/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/213"
+      "published": "2026-12-10T19:59:25+00:00",
+      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
+      "thumbnail": "https://img.youtube.com/vi/Id6T3Bv5BKc/mqdefault.jpg",
+      "description": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE). While many believe switching to memory-safe languages eliminates these risks, this"
     },
     {
       "video_id": "UiZvk0CbId4",
@@ -590,42 +468,6 @@
       "description": "Learn More: https://bit.ly/4jsDwqp\n\nAI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate.\n\nIn our new short course, Adapting Web Applications for AI Ag"
     },
     {
-      "video_id": "tJM1wvycAXg",
-      "title": "The music of 3blue1brown",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-08T22:26:15+00:00",
-      "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
-      "thumbnail": "https://img.youtube.com/vi/tJM1wvycAXg/mqdefault.jpg",
-      "description": "Celebrating a 10 year collaboration"
-    },
-    {
-      "video_id": "Np09kWcQXzU",
-      "title": "Nano Banana 3: Built for creative work",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T16:56:53+00:00",
-      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-      "thumbnail": "https://img.youtube.com/vi/Np09kWcQXzU/mqdefault.jpg",
-      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize ele"
-    },
-    {
-      "video_id": "9cAkSBXcPUk",
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-08T14:23:44+00:00",
-      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "thumbnail": "https://img.youtube.com/vi/9cAkSBXcPUk/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witchee"
-    },
-    {
       "video_id": "ICptdNWO4S0",
       "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -636,18 +478,6 @@
       "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
       "thumbnail": "https://img.youtube.com/vi/ICptdNWO4S0/mqdefault.jpg",
       "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsle"
-    },
-    {
-      "video_id": "S402tNrNeg4",
-      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-07T15:40:40+00:00",
-      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
-      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks"
     },
     {
       "video_id": "yZS9o1nhwBw",
@@ -674,18 +504,6 @@
       "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alte"
     },
     {
-      "video_id": "3fdXzARBH3s",
-      "title": "How 1 photo can teach a robot a brand-new task",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-04T14:51:39+00:00",
-      "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
-      "thumbnail": "https://img.youtube.com/vi/3fdXzARBH3s/mqdefault.jpg",
-      "description": ""
-    },
-    {
       "video_id": "2Dn7iRX1S5U",
       "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
@@ -696,18 +514,6 @@
       "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
       "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
       "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
-    },
-    {
-      "video_id": "rQktQuQajV0",
-      "title": "Claude’s New Discovery Is Not What You Think",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-03T09:52:34+00:00",
-      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-      "thumbnail": "https://img.youtube.com/vi/rQktQuQajV0/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://githu"
     },
     {
       "video_id": "xIISDN1iFe8",
@@ -735,12 +541,18 @@
     }
   ],
   "stats": {
-    "total_videos": 47,
+    "total_videos": 33,
     "total_channels": 16,
-    "successful_channels": 14,
+    "successful_channels": 8,
     "failed_channels": [
       "Andrej Karpathy",
-      "Computerphile"
+      "3Blue1Brown",
+      "Two Minute Papers",
+      "Yannic Kilcher",
+      "AI Explained",
+      "Lex Fridman",
+      "Google DeepMind",
+      "a16z"
     ],
     "window_days": 14
   }

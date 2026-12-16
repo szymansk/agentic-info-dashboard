@@ -687,9 +687,15 @@
     },
     {
       "date": "2026-12-15",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-15.html",
       "headline": "Das Kapital kauft die Agenten-Infrastruktur — Cognition auf 78 Mrd., F5 schluckt Zenity, die Plattformen werden agentisch",
       "summary": "Cognition (Devin) sammelt >3 Mrd. $ bei 78 Mrd. $ Bewertung ein (ARR-Run-Rate >1,4 Mrd. $) · F5 kauft Agent-Security-Spezialist Zenity für ~700 Mio. $ — dritte AI-Security-Übernahme in 15 Monaten · Microsoft macht Office zum „agentic system of work“ (Ignite), Office in Copilot GA, Agent 365 verwaltet 50 Mio. Agenten · Claude Duet verlässt die Research-Preview (150+ Länder) · deutsche Lage: Lünendonk — Unternehmen stecken im Agentic-Testlabor fest · Claude Code v2.1.347"
+    },
+    {
+      "date": "2026-12-16",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Anthropic zählt 43.000 Agenten auf sich selbst, OpenAI beansprucht einen Mathe-Beweis — die Agenten-Belegschaft wird real",
+      "summary": "Anthropic: ~43.000 interne Agenten gleichzeitig, 8:1 zur Belegschaft · OpenAI meldet Beweis der Beal-Vermutung (MIT-Check bestätigt) · Gemini 4 für die Wissenschaft + Lyria 4 · Anthropic/OpenAI/Meta decken russische Rekrutierungs-Operation auf · OpenAI-„Weird-Machine“-Exploits · Goodfire 200 Mio. $ · Claude Code v2.1.348"
     }
   ]
 }
