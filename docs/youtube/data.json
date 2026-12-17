@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T05:05:01+00:00",
+  "last_updated": "2026-12-17T12:01:32+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "UOM938uBhm0",
-      "title": "How MIXI uses Codex to test games and help employees build software",
+      "video_id": "orzfno7-BBo",
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-17T04:55:00+00:00",
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
-      "thumbnail": "https://img.youtube.com/vi/UOM938uBhm0/mqdefault.jpg",
-      "description": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software.\n\nSee how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in ",
+      "published": "2026-12-17T09:09:39+00:00",
+      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+      "thumbnail": "https://img.youtube.com/vi/orzfno7-BBo/mqdefault.jpg",
+      "description": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the busines",
       "why": ""
     },
     {
@@ -169,6 +169,18 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "orzfno7-BBo",
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T09:09:39+00:00",
+      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+      "thumbnail": "https://img.youtube.com/vi/orzfno7-BBo/mqdefault.jpg",
+      "description": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the busines"
+    },
     {
       "video_id": "UOM938uBhm0",
       "title": "How MIXI uses Codex to test games and help employees build software",
@@ -372,18 +384,6 @@
       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
       "thumbnail": "https://img.youtube.com/vi/WsdgTvE8N4A/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav33"
-    },
-    {
-      "video_id": "dh-zHx-YEYU",
-      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T09:30:28+00:00",
-      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
-      "thumbnail": "https://img.youtube.com/vi/dh-zHx-YEYU/mqdefault.jpg",
-      "description": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product develo"
     },
     {
       "video_id": "vyxYLmHUIj0",
@@ -804,22 +804,10 @@
       "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
       "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
       "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
-    },
-    {
-      "video_id": "xIISDN1iFe8",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-03T05:33:11+00:00",
-      "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
-      "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
     }
   ],
   "stats": {
-    "total_videos": 54,
+    "total_videos": 53,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
