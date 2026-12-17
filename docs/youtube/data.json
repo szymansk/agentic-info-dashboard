@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T12:03:29+00:00",
+  "last_updated": "2026-12-17T05:05:01+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,42 +116,42 @@
   ],
   "featured": [
     {
-      "video_id": "gDcIGyv1BKI",
-      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T10:28:33+00:00",
-      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
-      "thumbnail": "https://img.youtube.com/vi/gDcIGyv1BKI/mqdefault.jpg",
-      "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has bee",
-      "why": ""
-    },
-    {
-      "video_id": "dh-zHx-YEYU",
-      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "video_id": "UOM938uBhm0",
+      "title": "How MIXI uses Codex to test games and help employees build software",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-16T09:30:28+00:00",
-      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
-      "thumbnail": "https://img.youtube.com/vi/dh-zHx-YEYU/mqdefault.jpg",
-      "description": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product develo",
+      "published": "2026-12-17T04:55:00+00:00",
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+      "thumbnail": "https://img.youtube.com/vi/UOM938uBhm0/mqdefault.jpg",
+      "description": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software.\n\nSee how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in ",
       "why": ""
     },
     {
-      "video_id": "eog15BLdmh4",
+      "video_id": "a22ukUDFHgY",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T18:15:50+00:00",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "thumbnail": "https://img.youtube.com/vi/a22ukUDFHgY/mqdefault.jpg",
+      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific ",
+      "why": ""
+    },
+    {
+      "video_id": "1I5ty4lQl2c",
       "title": "What could AI help us discover?",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
       "channel_name": "Anthropic",
       "category": "lab",
       "color": "#c39a4a",
-      "published": "2026-12-11T14:44:44+00:00",
-      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
-      "thumbnail": "https://img.youtube.com/vi/eog15BLdmh4/mqdefault.jpg",
-      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.\n\nWhat do you want to know about AI? Send your questions to podcast@anth",
+      "published": "2026-12-16T15:38:16+00:00",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "thumbnail": "https://img.youtube.com/vi/1I5ty4lQl2c/mqdefault.jpg",
+      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. \n\nhttps://ww",
       "why": ""
     },
     {
@@ -169,6 +169,186 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "UOM938uBhm0",
+      "title": "How MIXI uses Codex to test games and help employees build software",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T04:55:00+00:00",
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+      "thumbnail": "https://img.youtube.com/vi/UOM938uBhm0/mqdefault.jpg",
+      "description": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software.\n\nSee how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in "
+    },
+    {
+      "video_id": "7XmtxeF4mck",
+      "title": "Messi asks ChatGPT to plan a family vacation",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T23:39:22+00:00",
+      "url": "https://www.youtube.com/shorts/7XmtxeF4mck",
+      "thumbnail": "https://img.youtube.com/vi/7XmtxeF4mck/mqdefault.jpg",
+      "description": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned.\n\nTry it yourself: “Help us plan a trip with something fun for everyone.”"
+    },
+    {
+      "video_id": "j2OwxOGwadU",
+      "title": "This solution defies* expectations",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "channel_name": "3Blue1Brown",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-16T22:51:55+00:00",
+      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "thumbnail": "https://img.youtube.com/vi/j2OwxOGwadU/mqdefault.jpg",
+      "description": "Did I say defies? I meant \"makes clever use of\".\nVirtual career fair: https://3b1b.com/talent\nPatreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888\nAn equally valuable form of support is to simp"
+    },
+    {
+      "video_id": "XB9zxKnciwA",
+      "title": "Why the IRS Paid Three Whistleblowers $300 Million",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-16T21:21:35+00:00",
+      "url": "https://www.youtube.com/shorts/XB9zxKnciwA",
+      "thumbnail": "https://img.youtube.com/vi/XB9zxKnciwA/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "gDui2Yjezmo",
+      "title": "Jensen's worst month just got even worse...",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-12-16T21:15:00+00:00",
+      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+      "thumbnail": "https://img.youtube.com/vi/gDui2Yjezmo/mqdefault.jpg",
+      "description": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtoolsacademy.link/Fire\n\nDeepSeek just quietly shipped V4.1 Flash, the first model it"
+    },
+    {
+      "video_id": "a22ukUDFHgY",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T18:15:50+00:00",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "thumbnail": "https://img.youtube.com/vi/a22ukUDFHgY/mqdefault.jpg",
+      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific "
+    },
+    {
+      "video_id": "QLEO98fUQZY",
+      "title": "Go deep on one thing.",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-16T18:00:34+00:00",
+      "url": "https://www.youtube.com/shorts/QLEO98fUQZY",
+      "thumbnail": "https://img.youtube.com/vi/QLEO98fUQZY/mqdefault.jpg",
+      "description": "Mira Murati CEO of Thinking Machines on why going deep on one subject pays off well beyond that subject.\n\nThe argument: the payoff isn't just the expertise. Going all the way into one topic teaches a way of learning, and that carries over t"
+    },
+    {
+      "video_id": "qGPcbMvx6ew",
+      "title": "How Brex is testing OpenAI Daybreak for security reviews",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T16:38:28+00:00",
+      "url": "https://www.youtube.com/shorts/qGPcbMvx6ew",
+      "thumbnail": "https://img.youtube.com/vi/qGPcbMvx6ew/mqdefault.jpg",
+      "description": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations.\n\nhttps://openai.com/business/customer"
+    },
+    {
+      "video_id": "QVjQIHkpx1I",
+      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T16:37:59+00:00",
+      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I",
+      "thumbnail": "https://img.youtube.com/vi/QVjQIHkpx1I/mqdefault.jpg",
+      "description": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak in application security. With fewer false alarms to review, experienced engineers could spend more time on complex investigations. They still decide which fi"
+    },
+    {
+      "video_id": "RsK_2eLVZH8",
+      "title": "Open Source AI Just Got Scary Good",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-16T15:46:13+00:00",
+      "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
+      "thumbnail": "https://img.youtube.com/vi/RsK_2eLVZH8/mqdefault.jpg",
+      "description": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com\n\nDeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchm"
+    },
+    {
+      "video_id": "1I5ty4lQl2c",
+      "title": "What could AI help us discover?",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-16T15:38:16+00:00",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "thumbnail": "https://img.youtube.com/vi/1I5ty4lQl2c/mqdefault.jpg",
+      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. \n\nhttps://ww"
+    },
+    {
+      "video_id": "GYrXuzZLoP4",
+      "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-16T14:55:08+00:00",
+      "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+      "thumbnail": "https://img.youtube.com/vi/GYrXuzZLoP4/mqdefault.jpg",
+      "description": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously learning s"
+    },
+    {
+      "video_id": "ePvpdsQUFqQ",
+      "title": "Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-16T14:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=ePvpdsQUFqQ",
+      "thumbnail": "https://img.youtube.com/vi/ePvpdsQUFqQ/mqdefault.jpg",
+      "description": "Why does a system work perfectly in July but crash completely in November? Dr. Richard G. Clegg explains the hidden complexities of distributed systems, from the \"Heisen-bug\" that disappears when you try to find it, to the mathematical trap"
+    },
+    {
+      "video_id": "VSCq90fHqTw",
+      "title": "Why the Flamingo Disappears When You Pause This Video",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-16T12:06:53+00:00",
+      "url": "https://www.youtube.com/shorts/VSCq90fHqTw",
+      "thumbnail": "https://img.youtube.com/vi/VSCq90fHqTw/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "kqsnjxIbCTg",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T12:05:24+00:00",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "thumbnail": "https://img.youtube.com/vi/kqsnjxIbCTg/mqdefault.jpg",
+      "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process usin"
+    },
     {
       "video_id": "gDcIGyv1BKI",
       "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
@@ -206,54 +386,6 @@
       "description": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product develo"
     },
     {
-      "video_id": "8wvDmeVVdVY",
-      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T09:30:27+00:00",
-      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
-      "thumbnail": "https://img.youtube.com/vi/8wvDmeVVdVY/mqdefault.jpg",
-      "description": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind re"
-    },
-    {
-      "video_id": "AcJdHN6pkE8",
-      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T09:30:25+00:00",
-      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
-      "thumbnail": "https://img.youtube.com/vi/AcJdHN6pkE8/mqdefault.jpg",
-      "description": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood with"
-    },
-    {
-      "video_id": "M3dDhUOHmF4",
-      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T09:30:11+00:00",
-      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
-      "thumbnail": "https://img.youtube.com/vi/M3dDhUOHmF4/mqdefault.jpg",
-      "description": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new poss"
-    },
-    {
-      "video_id": "JGBJpRMZ7iQ",
-      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T09:30:10+00:00",
-      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
-      "thumbnail": "https://img.youtube.com/vi/JGBJpRMZ7iQ/mqdefault.jpg",
-      "description": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rat"
-    },
-    {
       "video_id": "vyxYLmHUIj0",
       "title": "Adapting Teamwork for AI-Assisted Software Development",
       "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
@@ -288,18 +420,6 @@
       "url": "https://www.youtube.com/shorts/vyXBWkpPApE",
       "thumbnail": "https://img.youtube.com/vi/vyXBWkpPApE/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "JdnGMEeDGjQ",
-      "title": "I Let Grok Bot Run My Day",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-15T18:48:07+00:00",
-      "url": "https://www.youtube.com/shorts/JdnGMEeDGjQ",
-      "thumbnail": "https://img.youtube.com/vi/JdnGMEeDGjQ/mqdefault.jpg",
-      "description": "Try Grok Bot 👉 https://x.ai/bot?utm_source=youtube&utm_medium=short-form-video&utm_campaign=grok-bot&utm_content=matthew-berman-short-1\n\nI get to play with pretty much every AI tool that comes out, and Grok Bot is one of the few that’s made"
     },
     {
       "video_id": "7xRooahzm-8",
@@ -350,30 +470,6 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\n"
     },
     {
-      "video_id": "-LI-gh0D6vI",
-      "title": "ChatGPT Can Now Control Your Mac by Voice",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-15T12:00:11+00:00",
-      "url": "https://www.youtube.com/shorts/-LI-gh0D6vI",
-      "thumbnail": "https://img.youtube.com/vi/-LI-gh0D6vI/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "I_DQY3v5Hfo",
-      "title": "What xQc Gets Right About AI",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-15T06:37:02+00:00",
-      "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
-      "thumbnail": "https://img.youtube.com/vi/I_DQY3v5Hfo/mqdefault.jpg",
-      "description": "Get 1,000 free credits from today’s sponsor, Firecrawl 👉 https://firecrawl.dev/ff\nThe code FORWARDFUTURE is applied automatically when you sign up through that link.\n\nxQc is building his own games with AI. He tells agents to “swarm,” builds"
-    },
-    {
       "video_id": "h2Wq-v9WfUs",
       "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
@@ -410,18 +506,6 @@
       "description": "Adam Neumann, founder of WeWork and Flow, on what happened when he asked contractors to break down a flooring quote for WeWork’s second building.\n\nNeumann co-founded WeWork with Miguel McKelvey in 2010. He told the story to Steven Bartlett "
     },
     {
-      "video_id": "xkNcpnwD8zE",
-      "title": "Not taking no for an answer",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-14T18:00:36+00:00",
-      "url": "https://www.youtube.com/shorts/xkNcpnwD8zE",
-      "thumbnail": "https://img.youtube.com/vi/xkNcpnwD8zE/mqdefault.jpg",
-      "description": "Adam Neumann, founder of WeWork and Flow, on what happened when he asked contractors to break down a flooring quote for WeWork’s second building.\n\nNeumann co-founded WeWork with Miguel McKelvey in 2010. He told the story to Steven Bartlett "
-    },
-    {
       "video_id": "kQf7sUyjQ_o",
       "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -432,18 +516,6 @@
       "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
       "thumbnail": "https://img.youtube.com/vi/kQf7sUyjQ_o/mqdefault.jpg",
       "description": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp\n\nOpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find "
-    },
-    {
-      "video_id": "-UcrbIE1Mu0",
-      "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-14T15:30:09+00:00",
-      "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
-      "thumbnail": "https://img.youtube.com/vi/-UcrbIE1Mu0/mqdefault.jpg",
-      "description": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once.\n\nErik Torenberg and Josh Elman sit down with Hoffman to revisit w"
     },
     {
       "video_id": "5zKxTSua1Ag",
@@ -614,30 +686,6 @@
       "description": "See why memory safety isn't enough in the full video: https://youtu.be/Id6T3Bv5BKc \n\nThis Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌  \n\nComputerphile is supported by Jane Street. Learn more a"
     },
     {
-      "video_id": "660frlJUsBM",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-11T12:24:09+00:00",
-      "url": "https://www.youtube.com/shorts/660frlJUsBM",
-      "thumbnail": "https://img.youtube.com/vi/660frlJUsBM/mqdefault.jpg",
-      "description": ""
-    },
-    {
-      "video_id": "Id6T3Bv5BKc",
-      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-10T19:59:25+00:00",
-      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
-      "thumbnail": "https://img.youtube.com/vi/Id6T3Bv5BKc/mqdefault.jpg",
-      "description": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE). While many believe switching to memory-safe languages eliminates these risks, this"
-    },
-    {
       "video_id": "PjoqI7yKpec",
       "title": "Unfathomable intricacy arising from simple expressions",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -698,18 +746,6 @@
       "description": "Celebrating a 10 year collaboration"
     },
     {
-      "video_id": "Np09kWcQXzU",
-      "title": "Nano Banana 3: Built for creative work",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-08T16:56:53+00:00",
-      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-      "thumbnail": "https://img.youtube.com/vi/Np09kWcQXzU/mqdefault.jpg",
-      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize ele"
-    },
-    {
       "video_id": "9cAkSBXcPUk",
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -758,18 +794,6 @@
       "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
     },
     {
-      "video_id": "jB7dhzsucMs",
-      "title": "I tried Amazon's new open-weight model... can it beat China?",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-12-04T16:48:06+00:00",
-      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
-      "thumbnail": "https://img.youtube.com/vi/jB7dhzsucMs/mqdefault.jpg",
-      "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship\n\nAmazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alte"
-    },
-    {
       "video_id": "2Dn7iRX1S5U",
       "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
@@ -792,22 +816,10 @@
       "url": "https://www.youtube.com/watch?v=xIISDN1iFe8",
       "thumbnail": "https://img.youtube.com/vi/xIISDN1iFe8/mqdefault.jpg",
       "description": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours"
-    },
-    {
-      "video_id": "TO9VUcgRbj8",
-      "title": "Add voice without rebuilding the whole pipeline | Andrew Ng #deeplearningai #aiagents #vocalbridge",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-02T17:51:58+00:00",
-      "url": "https://www.youtube.com/shorts/TO9VUcgRbj8",
-      "thumbnail": "https://img.youtube.com/vi/TO9VUcgRbj8/mqdefault.jpg",
-      "description": "Adding voice to an AI app used to mean rebuilding the whole pipeline. \nAndrew Ng explains how @VocalBridgeAI  makes it easier to add voice to an application you’ve already built.\n\nIn Voice for AI Agents and Applications, Ashwyn Sharma teach"
     }
   ],
   "stats": {
-    "total_videos": 53,
+    "total_videos": 54,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
