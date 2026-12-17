@@ -455,7 +455,7 @@
   .tooltip-target { border-bottom: 1px dotted var(--muted); cursor: help; }
 </style>
 </head>
-<body data-snapshot-date="2026-12-16" data-snapshot-mode="live">
+<body data-snapshot-date="2026-12-17" data-snapshot-mode="live">
 
 <div class="wrap">
 
@@ -1156,6 +1156,42 @@
         </div>
       </article>
 
+      <article class="event" data-cat="AI-Tools" data-date="2026-12-17" data-crit="8">
+        <div class="ev-head">
+          <span class="ev-cat">AI-Tools</span>
+          <span class="ev-crit">
+            <span class="crit-bar"><span style="width:80%"></span></span>
+            <span class="crit-num">8</span>
+          </span>
+        </div>
+        <div class="ev-date">11.&ndash;16. Dez 2026 · NVIDIA / GitHub</div>
+        <h3>Routing schl&auml;gt Monokultur &mdash; NVIDIA und GitHub machen Modell-Orchestrierung zur Standardarchitektur</h3>
+        <p>
+          <b>NVIDIA</b> stellt <b>Nemotron&nbsp;3.5&nbsp;Lightning</b> (offenes 30B-MoE, nur 3B aktiv) samt
+          der quelloffenen Routing-Bibliothek <b>NeMo&nbsp;Switchyard</b> vor: pro Arbeitsschritt
+          entscheidet ein Router, welches Modell &uuml;bernimmt, ein LLM-Richter eskaliert erst bei
+          anhaltender Schwierigkeit aufs Frontier-Modell. LangChain meldet (Herstellerzahl)
+          <b>74&nbsp;% niedrigere Kosten</b> bei 7&nbsp;% Frontier-Aufrufen und 6&nbsp;%
+          Genauigkeitsverlust. <b>GitHub Copilot&nbsp;Fusion</b> (seit Okt. GA) verkauft dieselbe
+          These: Fusion&nbsp;Max erreicht <b>60&nbsp;Punkte</b> auf dem Artificial-Analysis-Coding-
+          Agent-Index (~2 hinter Opus&nbsp;5.5&nbsp;Max), bei halben Token und ~40&nbsp;% schneller.
+        </p>
+        <div class="ev-take">
+          <b>F&uuml;r uns:</b>
+          <span>Modell-neutrale, routing-f&auml;hige Architektur wird vom Nice-to-have zum
+          Kostenhebel &mdash; und der verkaufbare Teil ist die hersteller&uuml;bergreifende Integration
+          (Router, Anbieter-Abstraktion, messbare Eskalations-Schwellen, Monitoring), die keine
+          Lizenz abdeckt. 74&nbsp;% Ersparnis bei 6&nbsp;% Genauigkeitsverlust ist f&uuml;r viele
+          Enterprise-Workloads ein exzellenter Tausch; wir liefern Messung, Umsetzung und Betrieb
+          &mdash; und entkoppeln Kunden von Preis und Verf&uuml;gbarkeit eines einzelnen Frontier-
+          Lieferanten, genau unsere Gr&ouml;&szlig;enklasse.</span>
+        </div>
+        <div class="ev-sources">
+          <span class="srcs-label">Quellen</span>
+          <a href="https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/" target="_blank" rel="noreferrer">blogs.nvidia.com</a><a href="https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models" target="_blank" rel="noreferrer">github.blog</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 17.12.</a>
+        </div>
+      </article>
+
       <article class="event" data-cat="Regulatorik" data-date="2026-12-12" data-crit="8">
         <div class="ev-head">
           <span class="ev-cat">Regulatorik</span>
@@ -1225,39 +1261,6 @@
         </div>
       </article>
 
-      <article class="event" data-cat="Markt" data-date="2026-12-03" data-crit="8">
-        <div class="ev-head">
-          <span class="ev-cat">Markt</span>
-          <span class="ev-crit">
-            <span class="crit-bar"><span style="width:80%"></span></span>
-            <span class="crit-num">8</span>
-          </span>
-        </div>
-        <div class="ev-date">03. Dez 2026 · F5 / Zenity</div>
-        <h3>Agenten-Governance bekommt einen Preis — F5 kauft Zenity für ~700 Mio. $</h3>
-        <p>
-          <b>F5</b> übernimmt das Agenten-Sicherheitshaus <b>Zenity</b> für rund <b>700 Mio. $</b>
-          (geplant). Zenity inventarisiert die KI-Agenten, die ein Unternehmen nutzt und baut,
-          erfasst Zugriffe und Zweck jedes Agenten und <b>blockiert abweichende Aktionen</b>. Es
-          ist F5s dritter Zukauf dieser Art (nach CalypsoAI, 180 Mio. $, und SurePath AI) — die
-          Kontroll-Schicht über Agenten wird zur eigenständigen, konsolidierenden Kaufkategorie,
-          für die Incumbents bereit sind, Marge zu opfern.
-        </p>
-        <div class="ev-take">
-          <b>Für uns:</b>
-          <span>Der Deal ist der Markttest für ein Angebot, das wir ohnehin forcieren: Agenten-
-          Inventar, Least-Privilege und Intent-Überwachung als wiederkehrende Leistung, nicht als
-          Beiwerk. Billbar: die neutrale Integration genau dieser Governance-Werkzeuge (Zenity, AI
-          Passport & Co.) in bestehendes IAM, CMDB und GRC — die herstellerübergreifende Arbeit, die
-          keine Lizenz abdeckt. Wer die Schicht früh beim Kunden besetzt, hat den Fuß in der Tür,
-          bevor der nächste 700-Mio.-$-Anbieter sie als Produkt verkauft.</span>
-        </div>
-        <div class="ev-sources">
-          <span class="srcs-label">Quellen</span>
-          <a href="https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/" target="_blank" rel="noreferrer">geekwire.com</a><a href="https://www.govinfosecurity.com/f5-targets-ai-agent-governance-700m-zenity-acquisition-a-33614" target="_blank" rel="noreferrer">govinfosecurity.com</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 06.12.</a>
-        </div>
-      </article>
-
     </div>
 
   </div><!-- /.columns -->
@@ -1286,7 +1289,7 @@
   </section>
 
   <footer class="bottom">
-    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-16</code></div>
+    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-17</code></div>
     <div>📊 <a href="/agentic-info-dashboard/">zur Übersicht</a></div>
   </footer>
 

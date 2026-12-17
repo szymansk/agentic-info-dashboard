@@ -693,9 +693,15 @@
     },
     {
       "date": "2026-12-16",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-16.html",
       "headline": "Anthropic zählt 43.000 Agenten auf sich selbst, OpenAI beansprucht einen Mathe-Beweis — die Agenten-Belegschaft wird real",
       "summary": "Anthropic: ~43.000 interne Agenten gleichzeitig, 8:1 zur Belegschaft · OpenAI meldet Beweis der Beal-Vermutung (MIT-Check bestätigt) · Gemini 4 für die Wissenschaft + Lyria 4 · Anthropic/OpenAI/Meta decken russische Rekrutierungs-Operation auf · OpenAI-„Weird-Machine“-Exploits · Goodfire 200 Mio. $ · Claude Code v2.1.348"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Google macht den Agenten zur Standard-Oberfläche — die Infrastruktur legt sich auf Modell-Routing fest",
+      "summary": "Googles runderneuerter Gemini-Agent kauft, telefoniert und plant proaktiv für Endnutzer; parallel setzen NVIDIA (Nemotron Lightning + NeMo Switchyard) und GitHubs Copilot Fusion auf Routing über viele Modelle statt eines einzigen. Kapital und Sicherheit folgen: Exa sammelt 500 Mio. $, F5 kauft Agent-Security-Spezialist Zenity für 700 Mio. $."
     }
   ]
 }
