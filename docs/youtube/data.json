@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T05:02:06+00:00",
+  "last_updated": "2026-12-18T12:00:29+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -169,6 +169,18 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "b4uvP8CrK6o",
+      "title": "Vibe Coding Is Now the Most Entertaining Thing on Twitch",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-18T08:56:11+00:00",
+      "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
+      "thumbnail": "https://img.youtube.com/vi/b4uvP8CrK6o/mqdefault.jpg",
+      "description": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matt"
+    },
     {
       "video_id": "c0lNaI0BaUM",
       "title": "Access your dot on Apple Watch",
@@ -506,18 +518,6 @@
       "description": "Learn More: https://bit.ly/3YhYZtP\n\nAI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to co"
     },
     {
-      "video_id": "3RYwYFE9U_I",
-      "title": "How Baku Lets AI Agents Use Blender Without a Screen",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-16T03:05:52+00:00",
-      "url": "https://www.youtube.com/shorts/3RYwYFE9U_I",
-      "thumbnail": "https://img.youtube.com/vi/3RYwYFE9U_I/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "2ajG3xHUcoU",
       "title": "How a Bottle of Hot Sauce Started Instacart",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -828,22 +828,10 @@
       "url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
       "thumbnail": "https://img.youtube.com/vi/yZS9o1nhwBw/mqdefault.jpg",
       "description": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, "
-    },
-    {
-      "video_id": "2Dn7iRX1S5U",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-04T06:43:24+00:00",
-      "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
-      "thumbnail": "https://img.youtube.com/vi/2Dn7iRX1S5U/mqdefault.jpg",
-      "description": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours"
     }
   ],
   "stats": {
-    "total_videos": 56,
+    "total_videos": 55,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
