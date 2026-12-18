@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:01:32+00:00",
+  "last_updated": "2026-12-18T05:02:06+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,94 +116,226 @@
   ],
   "featured": [
     {
-      "video_id": "orzfno7-BBo",
-      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "video_id": "c0lNaI0BaUM",
+      "title": "Access your dot on Apple Watch",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-17T09:09:39+00:00",
-      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
-      "thumbnail": "https://img.youtube.com/vi/orzfno7-BBo/mqdefault.jpg",
-      "description": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the busines",
+      "published": "2026-12-18T02:54:31+00:00",
+      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+      "thumbnail": "https://img.youtube.com/vi/c0lNaI0BaUM/mqdefault.jpg",
+      "description": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist.\n\nTo get started, update the ChatGPT app on your iPhone and add a shortcu",
       "why": ""
     },
     {
-      "video_id": "a22ukUDFHgY",
-      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T18:15:50+00:00",
-      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
-      "thumbnail": "https://img.youtube.com/vi/a22ukUDFHgY/mqdefault.jpg",
-      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific ",
-      "why": ""
-    },
-    {
-      "video_id": "1I5ty4lQl2c",
-      "title": "What could AI help us discover?",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-16T15:38:16+00:00",
-      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
-      "thumbnail": "https://img.youtube.com/vi/1I5ty4lQl2c/mqdefault.jpg",
-      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. \n\nhttps://ww",
-      "why": ""
-    },
-    {
-      "video_id": "S402tNrNeg4",
-      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "video_id": "7GZkLqD6qJg",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
       "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
       "channel_name": "AI Explained",
       "category": "news",
       "color": "#e0a857",
-      "published": "2026-12-07T15:40:40+00:00",
-      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-      "thumbnail": "https://img.youtube.com/vi/S402tNrNeg4/mqdefault.jpg",
-      "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks",
+      "published": "2026-12-17T18:39:07+00:00",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "thumbnail": "https://img.youtube.com/vi/7GZkLqD6qJg/mqdefault.jpg",
+      "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di",
+      "why": ""
+    },
+    {
+      "video_id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T18:00:28+00:00",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "thumbnail": "https://img.youtube.com/vi/l3FJZzTTXl0/mqdefault.jpg",
+      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o",
+      "why": ""
+    },
+    {
+      "video_id": "mY9lemOtqmU",
+      "title": "The latest from our biology team",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T17:24:23+00:00",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "thumbnail": "https://img.youtube.com/vi/mY9lemOtqmU/mqdefault.jpg",
+      "description": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. \n\nWhat do you want to know about AI? Send your questions to podcast@anthropic.com.",
       "why": ""
     }
   ],
   "recent": [
     {
-      "video_id": "orzfno7-BBo",
-      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "video_id": "c0lNaI0BaUM",
+      "title": "Access your dot on Apple Watch",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-17T09:09:39+00:00",
-      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
-      "thumbnail": "https://img.youtube.com/vi/orzfno7-BBo/mqdefault.jpg",
-      "description": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the busines"
+      "published": "2026-12-18T02:54:31+00:00",
+      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+      "thumbnail": "https://img.youtube.com/vi/c0lNaI0BaUM/mqdefault.jpg",
+      "description": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist.\n\nTo get started, update the ChatGPT app on your iPhone and add a shortcu"
     },
     {
-      "video_id": "UOM938uBhm0",
-      "title": "How MIXI uses Codex to test games and help employees build software",
+      "video_id": "bu_S9DR5cjs",
+      "title": "What’s new for ChatGPT plugin developers",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-17T04:55:00+00:00",
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
-      "thumbnail": "https://img.youtube.com/vi/UOM938uBhm0/mqdefault.jpg",
-      "description": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software.\n\nSee how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in "
+      "published": "2026-12-18T01:18:17+00:00",
+      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+      "thumbnail": "https://img.youtube.com/vi/bu_S9DR5cjs/mqdefault.jpg",
+      "description": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins.\nSee how plugin extensions can access device capabili"
     },
     {
-      "video_id": "7XmtxeF4mck",
-      "title": "Messi asks ChatGPT to plan a family vacation",
+      "video_id": "G0-g_luTZMc",
+      "title": "Keep the day moving | with ChatGPT",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-16T23:39:22+00:00",
-      "url": "https://www.youtube.com/shorts/7XmtxeF4mck",
-      "thumbnail": "https://img.youtube.com/vi/7XmtxeF4mck/mqdefault.jpg",
-      "description": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned.\n\nTry it yourself: “Help us plan a trip with something fun for everyone.”"
+      "published": "2026-12-17T22:32:30+00:00",
+      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+      "thumbnail": "https://img.youtube.com/vi/G0-g_luTZMc/mqdefault.jpg",
+      "description": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat."
+    },
+    {
+      "video_id": "ag_WUtb08j8",
+      "title": "Make a thought a thing | with ChatGPT",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T22:32:30+00:00",
+      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+      "thumbnail": "https://img.youtube.com/vi/ag_WUtb08j8/mqdefault.jpg",
+      "description": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real."
+    },
+    {
+      "video_id": "vLfgtS5Kr7U",
+      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T22:32:30+00:00",
+      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
+      "thumbnail": "https://img.youtube.com/vi/vLfgtS5Kr7U/mqdefault.jpg",
+      "description": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves?\n\nWith ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, ha"
+    },
+    {
+      "video_id": "pmh7KTQov_4",
+      "title": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-17T19:38:53+00:00",
+      "url": "https://www.youtube.com/shorts/pmh7KTQov_4",
+      "thumbnail": "https://img.youtube.com/vi/pmh7KTQov_4/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "7GZkLqD6qJg",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel_name": "AI Explained",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-17T18:39:07+00:00",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "thumbnail": "https://img.youtube.com/vi/7GZkLqD6qJg/mqdefault.jpg",
+      "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di"
+    },
+    {
+      "video_id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T18:00:28+00:00",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "thumbnail": "https://img.youtube.com/vi/l3FJZzTTXl0/mqdefault.jpg",
+      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o"
+    },
+    {
+      "video_id": "mY9lemOtqmU",
+      "title": "The latest from our biology team",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T17:24:23+00:00",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "thumbnail": "https://img.youtube.com/vi/mY9lemOtqmU/mqdefault.jpg",
+      "description": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. \n\nWhat do you want to know about AI? Send your questions to podcast@anthropic.com."
+    },
+    {
+      "video_id": "1tyywaRhWck",
+      "title": "Introducing Claude Conjectures",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T17:12:59+00:00",
+      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "thumbnail": "https://img.youtube.com/vi/1tyywaRhWck/mqdefault.jpg",
+      "description": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for s"
+    },
+    {
+      "video_id": "3lLpaKWWtYQ",
+      "title": "Why Venture Capital May Still Be Too Small",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-17T16:46:29+00:00",
+      "url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ",
+      "thumbnail": "https://img.youtube.com/vi/3lLpaKWWtYQ/mqdefault.jpg",
+      "description": "Venture capital is getting bigger, but Brian Borton argues the opportunity is expanding even faster.\n\na16z’s Jen Kha and David George sit down with Borton, a partner at StepStone Group focused on venture capital and growth equity, to discus"
+    },
+    {
+      "video_id": "n5QVWukzzMM",
+      "title": "The \"Heisen-bug\" Mystery - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-17T13:00:19+00:00",
+      "url": "https://www.youtube.com/shorts/n5QVWukzzMM",
+      "thumbnail": "https://img.youtube.com/vi/n5QVWukzzMM/mqdefault.jpg",
+      "description": "Heisenbug is where debugging a piece of code affects the running of that code. \n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: ht"
+    },
+    {
+      "video_id": "aCTQE97erXo",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T12:10:42+00:00",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "thumbnail": "https://img.youtube.com/vi/aCTQE97erXo/mqdefault.jpg",
+      "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by"
+    },
+    {
+      "video_id": "eLFdS1IlZws",
+      "title": "Diffusers.js: diffusion models in JavaScript, on WebGPU",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T11:58:42+00:00",
+      "url": "https://www.youtube.com/shorts/eLFdS1IlZws",
+      "thumbnail": "https://img.youtube.com/vi/eLFdS1IlZws/mqdefault.jpg",
+      "description": "We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a browser tab, on my own GPU. No server, no API key.\n\nTry the demo: https://huggingface.co/spaces/webgpu"
     },
     {
       "video_id": "j2OwxOGwadU",
@@ -264,30 +396,6 @@
       "url": "https://www.youtube.com/shorts/QLEO98fUQZY",
       "thumbnail": "https://img.youtube.com/vi/QLEO98fUQZY/mqdefault.jpg",
       "description": "Mira Murati CEO of Thinking Machines on why going deep on one subject pays off well beyond that subject.\n\nThe argument: the payoff isn't just the expertise. Going all the way into one topic teaches a way of learning, and that carries over t"
-    },
-    {
-      "video_id": "qGPcbMvx6ew",
-      "title": "How Brex is testing OpenAI Daybreak for security reviews",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T16:38:28+00:00",
-      "url": "https://www.youtube.com/shorts/qGPcbMvx6ew",
-      "thumbnail": "https://img.youtube.com/vi/qGPcbMvx6ew/mqdefault.jpg",
-      "description": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations.\n\nhttps://openai.com/business/customer"
-    },
-    {
-      "video_id": "QVjQIHkpx1I",
-      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T16:37:59+00:00",
-      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I",
-      "thumbnail": "https://img.youtube.com/vi/QVjQIHkpx1I/mqdefault.jpg",
-      "description": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak in application security. With fewer false alarms to review, experienced engineers could spend more time on complex investigations. They still decide which fi"
     },
     {
       "video_id": "RsK_2eLVZH8",
@@ -410,30 +518,6 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "vyXBWkpPApE",
-      "title": "How xQc Uses Rage Prompting to Build a Game With AI",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-15T20:16:51+00:00",
-      "url": "https://www.youtube.com/shorts/vyXBWkpPApE",
-      "thumbnail": "https://img.youtube.com/vi/vyXBWkpPApE/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "7xRooahzm-8",
-      "title": "Making a track with Mathame and Lyria 4",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-15T17:57:04+00:00",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "thumbnail": "https://img.youtube.com/vi/7xRooahzm-8/mqdefault.jpg",
-      "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build toget"
-    },
-    {
       "video_id": "2ajG3xHUcoU",
       "title": "How a Bottle of Hot Sauce Started Instacart",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -480,30 +564,6 @@
       "url": "https://www.youtube.com/shorts/h2Wq-v9WfUs",
       "thumbnail": "https://img.youtube.com/vi/h2Wq-v9WfUs/mqdefault.jpg",
       "description": "Biological brains aren't hand-designed—they're grown from a tiny genome. Sebastian Risi (Sakana AI) explains Neural Developmental Programs: a small shared neural network running inside each neuron, like a neural cellular automaton on a grap"
-    },
-    {
-      "video_id": "PG61RxSb-Sk",
-      "title": "Behind the scenes of Dear Upstairs Neighbors",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-14T21:03:59+00:00",
-      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
-      "thumbnail": "https://img.youtube.com/vi/PG61RxSb-Sk/mqdefault.jpg",
-      "description": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. \n___\n\nKeep an eye on socials for more information on Dear Upstairs Neighbor. \n\nSubscr"
-    },
-    {
-      "video_id": "UD5QSH03xqE",
-      "title": "Nobody could explain the quote, so Adam Neumann priced it himself",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-14T19:04:01+00:00",
-      "url": "https://www.youtube.com/shorts/UD5QSH03xqE",
-      "thumbnail": "https://img.youtube.com/vi/UD5QSH03xqE/mqdefault.jpg",
-      "description": "Adam Neumann, founder of WeWork and Flow, on what happened when he asked contractors to break down a flooring quote for WeWork’s second building.\n\nNeumann co-founded WeWork with Miguel McKelvey in 2010. He told the story to Steven Bartlett "
     },
     {
       "video_id": "kQf7sUyjQ_o",
@@ -650,18 +710,6 @@
       "description": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for orientation and listen for yourself.\n\nWhat do you want to ask us? Send your ques"
     },
     {
-      "video_id": "qLA1x2ytak8",
-      "title": "Inside Anthropic: Our new podcast",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-11T14:41:51+00:00",
-      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
-      "thumbnail": "https://img.youtube.com/vi/qLA1x2ytak8/mqdefault.jpg",
-      "description": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these.\n\nOn Inside Anthropic, you’ll meet the people researching and building AI here. We’ll "
-    },
-    {
       "video_id": "FRxrnyYaNuc",
       "title": "16 ants on a circle",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -672,18 +720,6 @@
       "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "thumbnail": "https://img.youtube.com/vi/FRxrnyYaNuc/mqdefault.jpg",
       "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
-    },
-    {
-      "video_id": "-mv11Y4VGIU",
-      "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-11T13:00:14+00:00",
-      "url": "https://www.youtube.com/shorts/-mv11Y4VGIU",
-      "thumbnail": "https://img.youtube.com/vi/-mv11Y4VGIU/mqdefault.jpg",
-      "description": "See why memory safety isn't enough in the full video: https://youtu.be/Id6T3Bv5BKc \n\nThis Short was originally, accidentally named: Memory Safe Languages are NOT a Silver Bullet 🛡️❌  \n\nComputerphile is supported by Jane Street. Learn more a"
     },
     {
       "video_id": "PjoqI7yKpec",
@@ -807,7 +843,7 @@
     }
   ],
   "stats": {
-    "total_videos": 53,
+    "total_videos": 56,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
