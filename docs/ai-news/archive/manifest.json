@@ -699,9 +699,15 @@
     },
     {
       "date": "2026-12-17",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-17.html",
       "headline": "Google macht den Agenten zur Standard-Oberfläche — die Infrastruktur legt sich auf Modell-Routing fest",
       "summary": "Googles runderneuerter Gemini-Agent kauft, telefoniert und plant proaktiv für Endnutzer; parallel setzen NVIDIA (Nemotron Lightning + NeMo Switchyard) und GitHubs Copilot Fusion auf Routing über viele Modelle statt eines einzigen. Kapital und Sicherheit folgen: Exa sammelt 500 Mio. $, F5 kauft Agent-Security-Spezialist Zenity für 700 Mio. $."
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Das Kapital wird wählerisch — OpenAIs Mega-Runde stockt, während die Labore ihre Agenten in die Grundlagenforschung schicken",
+      "summary": "OpenAIs Runde (bis 20 Mrd. $ bei 1,25 Bio. $) stockt — Investoren bevorzugen das IPO-reife Anthropic; Perplexity schließt mit NVIDIA-Rückendeckung bei 35 Mrd. $ · Anthropic startet Claude Conjectures: bis 100 Mio. $, damit Forscher KI-generierte Biologie-Hypothesen testen · Google zahlt neun Teams fürs Prüfen von KI-Ideen · Bundeskartellamt-Arbeitspapier zu KI-Agenten & Wettbewerb · Claude Code v2.1.352"
     }
   ]
 }
