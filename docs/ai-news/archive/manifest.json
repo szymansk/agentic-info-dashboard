@@ -705,9 +705,15 @@
     },
     {
       "date": "2026-12-18",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-18.html",
       "headline": "Das Kapital wird wählerisch — OpenAIs Mega-Runde stockt, während die Labore ihre Agenten in die Grundlagenforschung schicken",
       "summary": "OpenAIs Runde (bis 20 Mrd. $ bei 1,25 Bio. $) stockt — Investoren bevorzugen das IPO-reife Anthropic; Perplexity schließt mit NVIDIA-Rückendeckung bei 35 Mrd. $ · Anthropic startet Claude Conjectures: bis 100 Mio. $, damit Forscher KI-generierte Biologie-Hypothesen testen · Google zahlt neun Teams fürs Prüfen von KI-Ideen · Bundeskartellamt-Arbeitspapier zu KI-Agenten & Wettbewerb · Claude Code v2.1.352"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Ein Flaggschiff fast ohne Lärm — das große Geld wandert in die Werkzeuge der Agenten-Ökonomie",
+      "summary": "OpenAI launcht GPT-6.3 Astra (11.12.) fast ohne Applaus — Audio/Video als Input, persistenter Modus in Codex · Das Kapital kauft die Infrastruktur: Cognition 78 Mrd. $ für Devin, Exa 500 Mio. $ für Agenten-Suche, F5 kauft Zenity für ~700 Mio. $ (Agenten-Security) · Anthropics Jack Clark: Singularität hat „im Grunde“ diesen Sommer begonnen · DACH-Unternehmen stecken mit Agentic AI im Pilotlabor · Claude Code v2.1.353"
     }
   ]
 }
