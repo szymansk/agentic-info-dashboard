@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T05:04:08+00:00",
+  "last_updated": "2026-12-19T12:04:38+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -169,6 +169,54 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "6iUXhlpcHuc",
+      "title": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-19T09:02:39+00:00",
+      "url": "https://www.youtube.com/shorts/6iUXhlpcHuc",
+      "thumbnail": "https://img.youtube.com/vi/6iUXhlpcHuc/mqdefault.jpg",
+      "description": "How do you cut a human brain into slices just 50 micrometres thick without distorting them?\n\nAt Forschungszentrum Jülich, Denise Kalbe shows us how she sections a frozen brain and builds a 3D map. Then Markus Cremer turns a polarising filte"
+    },
+    {
+      "video_id": "reY8fqEvozE",
+      "title": "Can a yes or no question trigger a hallucination? Professor Chris Watkins",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-19T05:41:13+00:00",
+      "url": "https://www.youtube.com/shorts/reY8fqEvozE",
+      "thumbnail": "https://img.youtube.com/vi/reY8fqEvozE/mqdefault.jpg",
+      "description": "Ask an LLM a tricky yes-or-no question first and explain later, and it flips a coin—then invents rock history to defend its guess. Chris Watkins shares his favourite teaching example.\n\nChris Watkins (1989), Learning from Delayed Rewards (Ph"
+    },
+    {
+      "video_id": "vMZJuiriKIc",
+      "title": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-19T04:59:52+00:00",
+      "url": "https://www.youtube.com/shorts/vMZJuiriKIc",
+      "thumbnail": "https://img.youtube.com/vi/vMZJuiriKIc/mqdefault.jpg",
+      "description": "Running dozens of coding agents in parallel creates a new problem: brain freeze.\n\nStefania Druga explains why coordinating parallel multi-agent ecosystems fragments human context, makes every notification feel like an on-call emergency, and"
+    },
+    {
+      "video_id": "xXnf5WLL0Ws",
+      "title": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-19T04:59:42+00:00",
+      "url": "https://www.youtube.com/shorts/xXnf5WLL0Ws",
+      "thumbnail": "https://img.youtube.com/vi/xXnf5WLL0Ws/mqdefault.jpg",
+      "description": "What happens when you hand Picbreeder—the classic open-ended human image evolution experiment—over to Vision-Language Models instead of humans? Sebastian Risi (Sakana AI) explains that VLMs did evolve genuinely interesting, recognisable car"
+    },
     {
       "video_id": "2Lx_Bgd7ILo",
       "title": "What’s new with GPT-6.3 Astra?",
@@ -636,54 +684,6 @@
       "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
       "thumbnail": "https://img.youtube.com/vi/pcAHBLaR3jY/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeuk"
-    },
-    {
-      "video_id": "jjFPwswzZGg",
-      "title": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-13T13:09:19+00:00",
-      "url": "https://www.youtube.com/shorts/jjFPwswzZGg",
-      "thumbnail": "https://img.youtube.com/vi/jjFPwswzZGg/mqdefault.jpg",
-      "description": "Everybody is going to have access to the same AI agents—so automation just becomes the baseline. Prof. Phillip Isola (MIT CSAIL) explains why your real advantage is still what's in your head and how deeply you've developed as a thinker: eng"
-    },
-    {
-      "video_id": "do_vUSMnJqw",
-      "title": "Empty Mazes Break Reasoning Models — Subbarao Kambhampati #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-13T13:09:16+00:00",
-      "url": "https://www.youtube.com/shorts/do_vUSMnJqw",
-      "thumbnail": "https://img.youtube.com/vi/do_vUSMnJqw/mqdefault.jpg",
-      "description": "Train a reasoning model on complex 30x30 mazes, then test it on an empty \"NoMaze\" where start and goal sit in open space with zero obstacles. Classical A* search solves it instantly—yet the reasoning model fills up its entire context length"
-    },
-    {
-      "video_id": "YhjEZ2zoChE",
-      "title": "What Epiplexity Actually Measures - Andrew Gordon Wilson #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-13T12:25:34+00:00",
-      "url": "https://www.youtube.com/shorts/YhjEZ2zoChE",
-      "thumbnail": "https://img.youtube.com/vi/YhjEZ2zoChE/mqdefault.jpg",
-      "description": "Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Shannon information or Kolmogorov complexity, Andrew Gordon Wilson (NYU) explains w"
-    },
-    {
-      "video_id": "32s6sjLmk80",
-      "title": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-12T10:01:51+00:00",
-      "url": "https://www.youtube.com/shorts/32s6sjLmk80",
-      "thumbnail": "https://img.youtube.com/vi/32s6sjLmk80/mqdefault.jpg",
-      "description": "AI is coming for mathematics, and nobody knows what it will do to the subject. Kevin Buzzard (Imperial College London) says mathematicians' reactions range from something like grief to excitement, and he is firmly at the excitement end. The"
     },
     {
       "video_id": "JQ9DVTD6fGw",
