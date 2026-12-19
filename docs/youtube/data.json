@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T12:00:29+00:00",
+  "last_updated": "2026-12-19T05:04:08+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "c0lNaI0BaUM",
-      "title": "Access your dot on Apple Watch",
+      "video_id": "2Lx_Bgd7ILo",
+      "title": "What’s new with GPT-6.3 Astra?",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-18T02:54:31+00:00",
-      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-      "thumbnail": "https://img.youtube.com/vi/c0lNaI0BaUM/mqdefault.jpg",
-      "description": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist.\n\nTo get started, update the ChatGPT app on your iPhone and add a shortcu",
+      "published": "2026-12-18T23:37:19+00:00",
+      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "thumbnail": "https://img.youtube.com/vi/2Lx_Bgd7ILo/mqdefault.jpg",
+      "description": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT‑6.3 Astra is also better at designing ",
       "why": ""
     },
     {
@@ -170,8 +170,152 @@
   ],
   "recent": [
     {
+      "video_id": "2Lx_Bgd7ILo",
+      "title": "What’s new with GPT-6.3 Astra?",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-18T23:37:19+00:00",
+      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "thumbnail": "https://img.youtube.com/vi/2Lx_Bgd7ILo/mqdefault.jpg",
+      "description": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT‑6.3 Astra is also better at designing "
+    },
+    {
+      "video_id": "dsZYoxcd_zQ",
+      "title": "Lay down your own greatest hits with ChatGPT Voice.",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-18T19:52:10+00:00",
+      "url": "https://www.youtube.com/shorts/dsZYoxcd_zQ",
+      "thumbnail": "https://img.youtube.com/vi/dsZYoxcd_zQ/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "5QSvEFeWSXc",
+      "title": "Plan your next group trip with ChatGPT Sites",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-18T19:50:56+00:00",
+      "url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
+      "thumbnail": "https://img.youtube.com/vi/5QSvEFeWSXc/mqdefault.jpg",
+      "description": "Operators are standing by!\nIncluded in ChatGPT Plus and Pro."
+    },
+    {
+      "video_id": "QPYTYjiotXQ",
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-18T19:00:27+00:00",
+      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+      "thumbnail": "https://img.youtube.com/vi/QPYTYjiotXQ/mqdefault.jpg",
+      "description": "What would you build if your product could live inside ChatGPT?\n\nWe brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects.\n\nMeet fi"
+    },
+    {
+      "video_id": "-R7LTOhCTrg",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-18T18:00:34+00:00",
+      "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+      "thumbnail": "https://img.youtube.com/vi/-R7LTOhCTrg/mqdefault.jpg",
+      "description": "A seemingly harmless change in one file can break something in another.\n\nCodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other mod"
+    },
+    {
+      "video_id": "QxgbH4tW0-Q",
+      "title": "Bridgit Mendler’s advice for young founders",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-18T18:00:24+00:00",
+      "url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
+      "thumbnail": "https://img.youtube.com/vi/QxgbH4tW0-Q/mqdefault.jpg",
+      "description": "Bridgit Mendler’s advice for young founders on the gap between wanting to do something and doing it well.\n\nTreat the work as a craft, and give it the time it takes."
+    },
+    {
+      "video_id": "I0wufgGa6VI",
+      "title": "Computers have 11 years left to learn how to count...",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_name": "Fireship",
+      "category": "practitioner",
+      "color": "#6ec38b",
+      "published": "2026-12-18T17:06:49+00:00",
+      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+      "thumbnail": "https://img.youtube.com/vi/I0wufgGa6VI/mqdefault.jpg",
+      "description": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship\n\nOn January 19th, 2038, a few hundred million 32-bit computers will run out of seconds and reset to 1901, so here's how a decis"
+    },
+    {
+      "video_id": "C1c_VuPPf9Q",
+      "title": "AI Cheated at Minecraft After the Researcher Went to Bed",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-18T17:06:27+00:00",
+      "url": "https://www.youtube.com/shorts/C1c_VuPPf9Q",
+      "thumbnail": "https://img.youtube.com/vi/C1c_VuPPf9Q/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "TBuAG_EuwH4",
+      "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-18T15:30:34+00:00",
+      "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+      "thumbnail": "https://img.youtube.com/vi/TBuAG_EuwH4/mqdefault.jpg",
+      "description": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars.\n\na16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evolved from "
+    },
+    {
+      "video_id": "EHzi9AIwm7I",
+      "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-18T15:30:28+00:00",
+      "url": "https://www.youtube.com/shorts/EHzi9AIwm7I",
+      "thumbnail": "https://img.youtube.com/vi/EHzi9AIwm7I/mqdefault.jpg",
+      "description": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA \n\nDiscovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini \n\nComputerphile is supported by Jane Street. Learn more "
+    },
+    {
+      "video_id": "GjPUCgL7YdA",
+      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-18T15:15:01+00:00",
+      "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA",
+      "thumbnail": "https://img.youtube.com/vi/GjPUCgL7YdA/mqdefault.jpg",
+      "description": "Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the \"Dirty Wrap\" exploit—a local privilege escalation vulnerability. Learn how a bug in the Linux kernel's TLS modul"
+    },
+    {
+      "video_id": "ktygDFEXmF0",
+      "title": "The \"Perfect Engineer\" Paradox - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-18T13:00:29+00:00",
+      "url": "https://www.youtube.com/shorts/ktygDFEXmF0",
+      "thumbnail": "https://img.youtube.com/vi/ktygDFEXmF0/mqdefault.jpg",
+      "description": "Even with the best engineering, distributed systems can encounter problems. \n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https"
+    },
+    {
       "video_id": "b4uvP8CrK6o",
-      "title": "Vibe Coding Is Now the Most Entertaining Thing on Twitch",
+      "title": "The Internet Is Changing Its Mind About AI",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
       "channel_name": "Matthew Berman",
       "category": "news",
@@ -180,66 +324,6 @@
       "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
       "thumbnail": "https://img.youtube.com/vi/b4uvP8CrK6o/mqdefault.jpg",
       "description": "Try Lovable here: https://link.lovable.dev/NRiF9i3\nGet $5 off any plan with code INFL-MATT-UNS2\nThis video is sponsored by Lovable.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matt"
-    },
-    {
-      "video_id": "c0lNaI0BaUM",
-      "title": "Access your dot on Apple Watch",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-18T02:54:31+00:00",
-      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-      "thumbnail": "https://img.youtube.com/vi/c0lNaI0BaUM/mqdefault.jpg",
-      "description": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist.\n\nTo get started, update the ChatGPT app on your iPhone and add a shortcu"
-    },
-    {
-      "video_id": "bu_S9DR5cjs",
-      "title": "What’s new for ChatGPT plugin developers",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-18T01:18:17+00:00",
-      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-      "thumbnail": "https://img.youtube.com/vi/bu_S9DR5cjs/mqdefault.jpg",
-      "description": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins.\nSee how plugin extensions can access device capabili"
-    },
-    {
-      "video_id": "G0-g_luTZMc",
-      "title": "Keep the day moving | with ChatGPT",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-17T22:32:30+00:00",
-      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-      "thumbnail": "https://img.youtube.com/vi/G0-g_luTZMc/mqdefault.jpg",
-      "description": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat."
-    },
-    {
-      "video_id": "ag_WUtb08j8",
-      "title": "Make a thought a thing | with ChatGPT",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-17T22:32:30+00:00",
-      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-      "thumbnail": "https://img.youtube.com/vi/ag_WUtb08j8/mqdefault.jpg",
-      "description": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real."
-    },
-    {
-      "video_id": "vLfgtS5Kr7U",
-      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-17T22:32:30+00:00",
-      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
-      "thumbnail": "https://img.youtube.com/vi/vLfgtS5Kr7U/mqdefault.jpg",
-      "description": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves?\n\nWith ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, ha"
     },
     {
       "video_id": "pmh7KTQov_4",
@@ -303,7 +387,7 @@
     },
     {
       "video_id": "3lLpaKWWtYQ",
-      "title": "Why Venture Capital May Still Be Too Small",
+      "title": "Why the Biggest Winners in Tech Can Still Be Underestimated",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
       "category": "industry",
@@ -458,18 +542,6 @@
       "description": "Why does a system work perfectly in July but crash completely in November? Dr. Richard G. Clegg explains the hidden complexities of distributed systems, from the \"Heisen-bug\" that disappears when you try to find it, to the mathematical trap"
     },
     {
-      "video_id": "VSCq90fHqTw",
-      "title": "Why the Flamingo Disappears When You Pause This Video",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-16T12:06:53+00:00",
-      "url": "https://www.youtube.com/shorts/VSCq90fHqTw",
-      "thumbnail": "https://img.youtube.com/vi/VSCq90fHqTw/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "kqsnjxIbCTg",
       "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
@@ -518,30 +590,6 @@
       "description": "Learn More: https://bit.ly/3YhYZtP\n\nAI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to co"
     },
     {
-      "video_id": "2ajG3xHUcoU",
-      "title": "How a Bottle of Hot Sauce Started Instacart",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-15T17:00:19+00:00",
-      "url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
-      "thumbnail": "https://img.youtube.com/vi/2ajG3xHUcoU/mqdefault.jpg",
-      "description": "Apoorva Mehta, co-founder of Instacart, on the bet behind Instacart.\n\nSource: Fireside chat with Elad Gil, 2023."
-    },
-    {
-      "video_id": "1VSE7szTivg",
-      "title": "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_name": "a16z",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-15T15:30:30+00:00",
-      "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
-      "thumbnail": "https://img.youtube.com/vi/1VSE7szTivg/mqdefault.jpg",
-      "description": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer "
-    },
-    {
       "video_id": "OvlxQGTuwow",
       "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -578,18 +626,6 @@
       "description": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp\n\nOpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find "
     },
     {
-      "video_id": "5zKxTSua1Ag",
-      "title": "Memory Safe Languages are NOT a Silver Bullet - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-14T11:30:11+00:00",
-      "url": "https://www.youtube.com/shorts/5zKxTSua1Ag",
-      "thumbnail": "https://img.youtube.com/vi/5zKxTSua1Ag/mqdefault.jpg",
-      "description": "main video: https://youtu.be/Id6T3Bv5BKc \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerp"
-    },
-    {
       "video_id": "pcAHBLaR3jY",
       "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -600,18 +636,6 @@
       "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
       "thumbnail": "https://img.youtube.com/vi/pcAHBLaR3jY/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeuk"
-    },
-    {
-      "video_id": "aFuxCaSKZKo",
-      "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-13T14:00:01+00:00",
-      "url": "https://www.youtube.com/shorts/aFuxCaSKZKo",
-      "thumbnail": "https://img.youtube.com/vi/aFuxCaSKZKo/mqdefault.jpg",
-      "description": "main video: https://youtu.be/Id6T3Bv5BKc  \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputer"
     },
     {
       "video_id": "jjFPwswzZGg",
@@ -648,18 +672,6 @@
       "url": "https://www.youtube.com/shorts/YhjEZ2zoChE",
       "thumbnail": "https://img.youtube.com/vi/YhjEZ2zoChE/mqdefault.jpg",
       "description": "Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Shannon information or Kolmogorov complexity, Andrew Gordon Wilson (NYU) explains w"
-    },
-    {
-      "video_id": "4PvhuZ7l758",
-      "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_name": "Computerphile",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-12T14:00:20+00:00",
-      "url": "https://www.youtube.com/shorts/4PvhuZ7l758",
-      "thumbnail": "https://img.youtube.com/vi/4PvhuZ7l758/mqdefault.jpg",
-      "description": "See how this RCE works in the full video: https://youtu.be/Id6T3Bv5BKc \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and ed"
     },
     {
       "video_id": "32s6sjLmk80",
@@ -792,18 +804,6 @@
       "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
       "thumbnail": "https://img.youtube.com/vi/9cAkSBXcPUk/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witchee"
-    },
-    {
-      "video_id": "ICptdNWO4S0",
-      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-12-07T20:21:17+00:00",
-      "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
-      "thumbnail": "https://img.youtube.com/vi/ICptdNWO4S0/mqdefault.jpg",
-      "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsle"
     },
     {
       "video_id": "S402tNrNeg4",
