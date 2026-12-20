@@ -711,9 +711,15 @@
     },
     {
       "date": "2026-12-19",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-19.html",
       "headline": "Ein Flaggschiff fast ohne Lärm — das große Geld wandert in die Werkzeuge der Agenten-Ökonomie",
       "summary": "OpenAI launcht GPT-6.3 Astra (11.12.) fast ohne Applaus — Audio/Video als Input, persistenter Modus in Codex · Das Kapital kauft die Infrastruktur: Cognition 78 Mrd. $ für Devin, Exa 500 Mio. $ für Agenten-Suche, F5 kauft Zenity für ~700 Mio. $ (Agenten-Security) · Anthropics Jack Clark: Singularität hat „im Grunde“ diesen Sommer begonnen · DACH-Unternehmen stecken mit Agentic AI im Pilotlabor · Claude Code v2.1.353"
+    },
+    {
+      "date": "2026-12-20",
+      "headline": "Von der Singularitäts-Parole zur Risiko-Reklassifikation — Anthropic bremst, die Werkzeug-Schicht konsolidiert, Agenten zahlen",
+      "summary": "Anthropic hebt R&D-Risiko low→unsicher (Model 7, RSP-Schwelle), verschiebt Pretraining auf Jan 2027 · Coding-Agenten konsolidieren: Replit kauft Cline, SpaceX bündelt Cursor als Grok Build, GitHub Copilot Fusion GA · AWS AgentCore Payments: Agenten transagieren mit Stripe/PayPal/Amazon Pay · Claude Code v2.1.353",
+      "url": "/agentic-info-dashboard/ai-news/"
     }
   ]
 }
