@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T06:15:30+00:00",
+  "last_updated": "2026-12-20T12:04:09+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -169,6 +169,18 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "WBduInNhsAc",
+      "title": "Why a good simulation leaves things out — Dennis Wilson",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-20T08:06:41+00:00",
+      "url": "https://www.youtube.com/shorts/WBduInNhsAc",
+      "thumbnail": "https://img.youtube.com/vi/WBduInNhsAc/mqdefault.jpg",
+      "description": "Which bits of reality would you leave out? Dennis Wilson (Sakana AI, AutoSim co-author) explains why a scientist might prefer a few lines of readable code to a faithful reproduction of every wobble in the data.\n\nReferences:\n- AutoSim (Sakan"
+    },
     {
       "video_id": "tHN9PTdXl9Y",
       "title": "OpenAI Is SO Back",
@@ -648,18 +660,6 @@
       "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
       "thumbnail": "https://img.youtube.com/vi/OvlxQGTuwow/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\n"
-    },
-    {
-      "video_id": "h2Wq-v9WfUs",
-      "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-15T01:23:48+00:00",
-      "url": "https://www.youtube.com/shorts/h2Wq-v9WfUs",
-      "thumbnail": "https://img.youtube.com/vi/h2Wq-v9WfUs/mqdefault.jpg",
-      "description": "Biological brains aren't hand-designed—they're grown from a tiny genome. Sebastian Risi (Sakana AI) explains Neural Developmental Programs: a small shared neural network running inside each neuron, like a neural cellular automaton on a grap"
     },
     {
       "video_id": "kQf7sUyjQ_o",
