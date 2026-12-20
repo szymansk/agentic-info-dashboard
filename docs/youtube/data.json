@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:04:38+00:00",
+  "last_updated": "2026-12-20T05:05:01+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "2Lx_Bgd7ILo",
-      "title": "What’s new with GPT-6.3 Astra?",
+      "video_id": "rULRmRt6UT0",
+      "title": "GPT-6.3 Astra for Developers",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-18T23:37:19+00:00",
-      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-      "thumbnail": "https://img.youtube.com/vi/2Lx_Bgd7ILo/mqdefault.jpg",
-      "description": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT‑6.3 Astra is also better at designing ",
+      "published": "2026-12-19T17:04:35+00:00",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "thumbnail": "https://img.youtube.com/vi/rULRmRt6UT0/mqdefault.jpg",
+      "description": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra’s frontier coding capabilities in action and learn how the new Persistent mode in C",
       "why": ""
     },
     {
@@ -170,52 +170,40 @@
   ],
   "recent": [
     {
-      "video_id": "6iUXhlpcHuc",
-      "title": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-19T09:02:39+00:00",
-      "url": "https://www.youtube.com/shorts/6iUXhlpcHuc",
-      "thumbnail": "https://img.youtube.com/vi/6iUXhlpcHuc/mqdefault.jpg",
-      "description": "How do you cut a human brain into slices just 50 micrometres thick without distorting them?\n\nAt Forschungszentrum Jülich, Denise Kalbe shows us how she sections a frozen brain and builds a 3D map. Then Markus Cremer turns a polarising filte"
+      "video_id": "tHN9PTdXl9Y",
+      "title": "OpenAI Is SO Back",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-19T20:45:26+00:00",
+      "url": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
+      "thumbnail": "https://img.youtube.com/vi/tHN9PTdXl9Y/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "reY8fqEvozE",
-      "title": "Can a yes or no question trigger a hallucination? Professor Chris Watkins",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-19T05:41:13+00:00",
-      "url": "https://www.youtube.com/shorts/reY8fqEvozE",
-      "thumbnail": "https://img.youtube.com/vi/reY8fqEvozE/mqdefault.jpg",
-      "description": "Ask an LLM a tricky yes-or-no question first and explain later, and it flips a coin—then invents rock history to defend its guess. Chris Watkins shares his favourite teaching example.\n\nChris Watkins (1989), Learning from Delayed Rewards (Ph"
+      "video_id": "rULRmRt6UT0",
+      "title": "GPT-6.3 Astra for Developers",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-19T17:04:35+00:00",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "thumbnail": "https://img.youtube.com/vi/rULRmRt6UT0/mqdefault.jpg",
+      "description": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra’s frontier coding capabilities in action and learn how the new Persistent mode in C"
     },
     {
-      "video_id": "vMZJuiriKIc",
-      "title": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-19T04:59:52+00:00",
-      "url": "https://www.youtube.com/shorts/vMZJuiriKIc",
-      "thumbnail": "https://img.youtube.com/vi/vMZJuiriKIc/mqdefault.jpg",
-      "description": "Running dozens of coding agents in parallel creates a new problem: brain freeze.\n\nStefania Druga explains why coordinating parallel multi-agent ecosystems fragments human context, makes every notification feel like an on-call emergency, and"
-    },
-    {
-      "video_id": "xXnf5WLL0Ws",
-      "title": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-19T04:59:42+00:00",
-      "url": "https://www.youtube.com/shorts/xXnf5WLL0Ws",
-      "thumbnail": "https://img.youtube.com/vi/xXnf5WLL0Ws/mqdefault.jpg",
-      "description": "What happens when you hand Picbreeder—the classic open-ended human image evolution experiment—over to Vision-Language Models instead of humans? Sebastian Risi (Sakana AI) explains that VLMs did evolve genuinely interesting, recognisable car"
+      "video_id": "EwzbLgHGjj8",
+      "title": "What would you build inside ChatGPT in one day?",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-19T15:00:35+00:00",
+      "url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
+      "thumbnail": "https://img.youtube.com/vi/EwzbLgHGjj8/mqdefault.jpg",
+      "description": "82 projects. One day at OpenAI HQ.\n\nDevelopers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain.\n\nMeet the b"
     },
     {
       "video_id": "2Lx_Bgd7ILo",
@@ -252,30 +240,6 @@
       "url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
       "thumbnail": "https://img.youtube.com/vi/5QSvEFeWSXc/mqdefault.jpg",
       "description": "Operators are standing by!\nIncluded in ChatGPT Plus and Pro."
-    },
-    {
-      "video_id": "QPYTYjiotXQ",
-      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-18T19:00:27+00:00",
-      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-      "thumbnail": "https://img.youtube.com/vi/QPYTYjiotXQ/mqdefault.jpg",
-      "description": "What would you build if your product could live inside ChatGPT?\n\nWe brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects.\n\nMeet fi"
-    },
-    {
-      "video_id": "-R7LTOhCTrg",
-      "title": "How GPT-6.3 Astra catches bugs across files",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-18T18:00:34+00:00",
-      "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
-      "thumbnail": "https://img.youtube.com/vi/-R7LTOhCTrg/mqdefault.jpg",
-      "description": "A seemingly harmless change in one file can break something in another.\n\nCodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other mod"
     },
     {
       "video_id": "QxgbH4tW0-Q",
@@ -315,7 +279,7 @@
     },
     {
       "video_id": "TBuAG_EuwH4",
-      "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+      "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_name": "a16z",
       "category": "industry",
@@ -542,18 +506,6 @@
       "description": "Mira Murati CEO of Thinking Machines on why going deep on one subject pays off well beyond that subject.\n\nThe argument: the payoff isn't just the expertise. Going all the way into one topic teaches a way of learning, and that carries over t"
     },
     {
-      "video_id": "RsK_2eLVZH8",
-      "title": "Open Source AI Just Got Scary Good",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-16T15:46:13+00:00",
-      "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-      "thumbnail": "https://img.youtube.com/vi/RsK_2eLVZH8/mqdefault.jpg",
-      "description": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com\n\nDeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchm"
-    },
-    {
       "video_id": "1I5ty4lQl2c",
       "title": "What could AI help us discover?",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
@@ -626,18 +578,6 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav33"
     },
     {
-      "video_id": "vyxYLmHUIj0",
-      "title": "Adapting Teamwork for AI-Assisted Software Development",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-16T09:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
-      "thumbnail": "https://img.youtube.com/vi/vyxYLmHUIj0/mqdefault.jpg",
-      "description": "Learn More: https://bit.ly/3YhYZtP\n\nAI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to co"
-    },
-    {
       "video_id": "OvlxQGTuwow",
       "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -648,18 +588,6 @@
       "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
       "thumbnail": "https://img.youtube.com/vi/OvlxQGTuwow/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\n"
-    },
-    {
-      "video_id": "h2Wq-v9WfUs",
-      "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-15T01:23:48+00:00",
-      "url": "https://www.youtube.com/shorts/h2Wq-v9WfUs",
-      "thumbnail": "https://img.youtube.com/vi/h2Wq-v9WfUs/mqdefault.jpg",
-      "description": "Biological brains aren't hand-designed—they're grown from a tiny genome. Sebastian Risi (Sakana AI) explains Neural Developmental Programs: a small shared neural network running inside each neuron, like a neural cellular automaton on a grap"
     },
     {
       "video_id": "kQf7sUyjQ_o",
@@ -770,18 +698,6 @@
       "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2\n\nAnthropic mathematician Levent Alpoge says he and Cl"
     },
     {
-      "video_id": "P63uTynf5kA",
-      "title": "Adapting Web Applications for AI Agents",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-09T10:00:19+00:00",
-      "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
-      "thumbnail": "https://img.youtube.com/vi/P63uTynf5kA/mqdefault.jpg",
-      "description": "Learn More: https://bit.ly/4jsDwqp\n\nAI agents are increasingly using websites on behalf of users, but a website that works well for people may not be easy for agents to navigate.\n\nIn our new short course, Adapting Web Applications for AI Ag"
-    },
-    {
       "video_id": "tJM1wvycAXg",
       "title": "The music of 3blue1brown",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -831,10 +747,14 @@
     }
   ],
   "stats": {
-    "total_videos": 55,
+    "total_videos": 48,
     "total_channels": 16,
-    "successful_channels": 16,
-    "failed_channels": [],
+    "successful_channels": 13,
+    "failed_channels": [
+      "Andrej Karpathy",
+      "Machine Learning Street Talk",
+      "DeepLearningAI"
+    ],
     "window_days": 14
   }
 }
