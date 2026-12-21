@@ -318,7 +318,7 @@
   footer .mono { color: var(--muted); }
 </style>
 </head>
-<body data-snapshot-date="2026-12-20" data-snapshot-mode="live">
+<body data-snapshot-date="2026-12-21" data-snapshot-mode="live">
 <div class="wrap">
 
   <!-- ─── Top Nav ─── -->
@@ -373,7 +373,7 @@
     </div>
     <div class="meta">
       <div class="date" id="today">Mittwoch, 16. Dezember 2026</div>
-      <div class="tag">Snapshot · KW 51 / 2026</div>
+      <div class="tag">Snapshot · KW 52 / 2026</div>
     </div>
   </header>
 
@@ -383,68 +383,68 @@
   <article class="briefing-wrap">
 
     <header class="briefing-head">
-      <h2 class="kicker">Sonntag &middot; Agentic AI &amp; GenAI</h2>
-      <h1>Von der Singularitäts-Parole zur Risiko-Reklassifikation &mdash; und die Werkzeug-Schicht rückt enger zusammen</h1>
+      <h2 class="kicker">Montag &middot; Agentic AI &amp; GenAI</h2>
+      <h1>Echtzeit wird zum Produkt &mdash; und der Wert wandert von der Benchmark zu Latenz, Durchsatz und Backoffice</h1>
       <div class="byline">
         <span>&#9997;&#65039; Kuratiert &amp; analysiert</span>
         <span class="dot-sep">&middot;</span>
-        <span>~10 Min Lesezeit</span>
+        <span>~9 Min Lesezeit</span>
         <span class="dot-sep">&middot;</span>
-        <span id="byline-date">20. Dezember 2026</span>
+        <span id="byline-date">21. Dezember 2026</span>
       </div>
       <p class="lede">
-        <strong>Anthropic</strong> hat getan, was gestern noch nach Rhetorik klang: Es hat sein eigenes Risiko neu bewertet. Am 10.&nbsp;Dezember stufte das Unternehmen die Gefahr aus <em>automatisierter KI-Forschung</em> von &bdquo;niedrig&ldquo; auf &bdquo;unsicher&ldquo; hoch, verschob einen großen Trainingslauf um Wochen und testet eine Wartefrist, bevor neue Modelle an der eigenen Forschung arbeiten dürfen. Das ist der nüchterne Gegenpol zur Singularitäts-Parole der Vorwoche &mdash; eine messbare Handlung statt einer Schlagzeile. Darunter arbeitet der Markt weiter an der <em>operativen</em> Schicht: Die Coding-Agenten konsolidieren (<strong>Replit</strong> kauft <strong>Cline</strong>, <strong>SpaceX</strong> bündelt Cursor als &bdquo;Grok&nbsp;Build&ldquo;, <strong>GitHub</strong> macht <strong>Copilot Fusion</strong> breit verfügbar), und mit <strong>AWS AgentCore Payments</strong> fangen Agenten an, Geld zu bewegen &mdash; mit signierten Freigabe-Belegen. Der rote Faden heute: Die Agenten-&Ouml;konomie bekommt Leitplanken, Audit-Spuren und Konsolidierung. Nicht das Modell ist die Nachricht, sondern der Apparat drumherum.
+        An einem einzigen Donnerstag hat die Echtzeit-KI aufgehört, eine Demo zu sein. <strong>OpenAI</strong> schaltete <strong>GPT-Live-1.2</strong> frei &mdash; Voll-Duplex-Video in ChatGPT und API, das Modell sieht und spricht gleichzeitig. Keine zw&ouml;lf Stunden zuvor &ouml;ffnete <span data-person="mira-murati"><strong>Mira Murati</strong></span>s <strong>Thinking Machines</strong> die begrenzte Vorschau von <strong>Inkling Interaction</strong>, einem Modell, das Sprache, Video und Bildschirm zugleich verarbeitet. Und <strong>Google</strong> stellte mit <strong>Gemini Helium</strong> nicht das st&auml;rkste, sondern das <em>billigste und schnellste</em> Modell f&uuml;r Hochvolumen-Workloads vor. Drei Releases, ein Muster: Der Wettbewerb entscheidet sich nicht mehr am Spitzen-Score, sondern an <em>Reaktionszeit, Durchsatz und Einsatzort</em>. W&auml;hrend die Modelle live gehen, zieht die Anwendung ins regulierte Backoffice: <strong>Morgan Stanley</strong> bringt Claude-Agenten in die Fondsadministration. Nicht die F&auml;higkeit ist heute die Nachricht, sondern die Millisekunde &mdash; und der Arbeitsplatz, an dem sie landet.
       </p>
     </header>
 
     <div class="briefing-body">
 
       <section>
-        <h3><span class="num">01</span>Anthropic reklassifiziert sein eigenes Risiko &mdash; aus der Parole wird eine messbare Handlung</h3>
-        <p>Eine Woche nachdem ein Anthropic-Mitgr&uuml;nder die Singularit&auml;t ausgerufen hatte, liefert dasselbe Unternehmen die n&uuml;chterne Kehrseite: Am 10.&nbsp;Dezember aktualisierte <span data-person="dario-amodei"><strong>Dario Amodeis</strong></span> <strong>Anthropic</strong> seinen Risikobericht vom August und hob die Einstufung f&uuml;r <strong>automatisierte KI-Forschung</strong> von &bdquo;niedrig&ldquo; auf &bdquo;unsicher&ldquo; an. Man k&ouml;nne nicht mehr mit Zuversicht sagen, das Risiko sei gering &mdash; es als &bdquo;mittel&ldquo; oder &bdquo;hoch&ldquo; zu bezeichnen, w&auml;re aber eine &Uuml;bertreibung. Ausl&ouml;ser ist ein unver&ouml;ffentlichtes internes Modell, das Anthropic &bdquo;Model&nbsp;7&ldquo; nennt: das erste einzelne Modell, das nach eigener Einsch&auml;tzung die Schwelle &bdquo;Automatisierte F&amp;E in Schl&uuml;sseldom&auml;nen&ldquo; der hauseigenen Responsible-Scaling-Policy &uuml;berschreitet. Deployt ist es nicht, und das ist auch nicht geplant.</p>
-        <p>Entscheidend sind die <em>Handlungen</em>, nicht die Worte. Anthropic verschob seinen n&auml;chsten gro&szlig;en Pretraining-Lauf um mindestens sechs Wochen &mdash; von November&nbsp;2026 auf Januar&nbsp;2027 &mdash; und experimentiert mit einer <strong>14-t&auml;gigen Wartefrist</strong>, bevor neue Frontier-Modelle f&uuml;r Capability-Forschung eingesetzt werden (f&uuml;r die jetzt bewerteten Modelle galt sie noch nicht). Ein wesentlicher Treiber ist Sicherheit im Wortsinn: Je besser Modelle in KI-Forschung werden, desto gef&auml;hrlicher w&auml;re ihr Diebstahl, argumentiert Anthropics Responsible-Scaling-Officer. Die separate <em>Misalignment</em>-Einstufung bleibt &bdquo;niedrig&ldquo;. Vollst&auml;ndig automatisiert habe man die Forschung nicht, und Nachfolger ohne menschliche Beteiligung baue man nicht. Das ist bemerkenswert unspektakul&auml;r formuliert &mdash; und genau deshalb glaubw&uuml;rdiger als jede B&uuml;hnen-Prognose.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment" target="_blank" rel="noreferrer">Al Jazeera &mdash; Anthropic: &bdquo;katastrophale&ldquo; KI-Risiken seit letzter Bewertung gewachsen (11.12.2026)</a><a href="https://www.ibtimes.co.uk/anthropic-raises-catastrophic-ai-risk-assessment-1838211" target="_blank" rel="noreferrer">IBTimes &mdash; Anthropic: katastrophales Risiko nicht mehr als &bdquo;niedrig&ldquo; einstufbar</a><a href="https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay" target="_blank" rel="noreferrer">Interesting Engineering &mdash; Anthropic verschiebt Trainingslauf, Model&nbsp;7 &uuml;berschreitet RSP-Schwelle</a></div>
+        <h3><span class="num">01</span>Echtzeit-Multimodalit&auml;t verl&auml;sst die B&uuml;hne &mdash; zwei Labs und ein Startup liefern am selben Tag</h3>
+        <p>Am 18.&nbsp;Dezember schaltete <strong>OpenAI</strong> <strong>GPT-Live-1.2</strong> frei: ein Modell, das Voll-Duplex-Video nach ChatGPT und in die API bringt &mdash; es sieht, h&ouml;rt und spricht gleichzeitig, statt abwechselnd. Praktisch hei&szlig;t das, der Sprachmodus kann jetzt das Kamerabild mitlesen und in Echtzeit darauf reagieren. Nur Stunden zuvor, am 17.&nbsp;Dezember, &ouml;ffnete <span data-person="mira-murati"><strong>Mira Murati</strong></span>s <strong>Thinking Machines</strong> die begrenzte &ouml;ffentliche Vorschau von <strong>Inkling Interaction</strong> &mdash; rund sieben Monate nach der ersten Demo. Das Modell verarbeitet Sprache, Video und Bildschirm-Freigabe zugleich; die kostenlose US-Web-Demo erlaubt Sitzungen bis sechs Minuten, Entwickler-Zugang l&auml;uft &uuml;ber eine Warteliste.</p>
+        <p>Die Zahlen zeigen, wie eng das Rennen ist. Inkling Interaction erreicht auf dem hauseigenen Speech-to-Speech-Index <strong>86,9</strong> und schl&auml;gt damit knapp Googles Gemini&nbsp;4&nbsp;Live mit <strong>86,6</strong> &mdash; beginnt aber sp&auml;ter zu sprechen (<strong>~0,55&nbsp;s</strong> gegen&uuml;ber 0,41&nbsp;s), pr&uuml;ft das Video nur einmal pro Sekunde und wuchs von 276&nbsp;Mrd. Parametern im Mai auf rund 410&nbsp;Mrd. zum Start. Dass die Kennzahl aus dem eigenen Haus stammt, geh&ouml;rt zur Vorsicht dazu. Bemerkenswert ist der Kontext: Thinking Machines wirbt laut Berichten bei einer auf <strong>40&nbsp;Mrd.&nbsp;$</strong> gesenkten Bewertung (Ziel waren 50&nbsp;Mrd.) &mdash; das Kapital bepreist auch die Echtzeit-Wette inzwischen vorsichtiger. Der gemeinsame Nenner der drei Releases ist nicht der Score, sondern die Latenz: Der Engpass ist nicht mehr, <em>ob</em> ein Modell Video versteht, sondern wie schnell es antwortet.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noreferrer">OpenAI &mdash; Introducing GPT-Live-1.2 (18.12.2026)</a><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noreferrer">TechCrunch &mdash; OpenAI bringt Live-Video-Chat in ChatGPT (18.12.2026)</a><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank" rel="noreferrer">TechCrunch &mdash; Thinking Machines startet Inkling Interaction in limitierter Vorschau (17.12.2026)</a><a href="https://www.unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai/" target="_blank" rel="noreferrer">Unite.AI &mdash; Thinking Machines Lab startet Inkling Interaction</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          Dies ist der wichtigere Anthropic-Moment der Woche &mdash; nicht die Singularit&auml;ts-Schlagzeile, sondern die Reklassifikation dahinter. F&uuml;r uns liefert sie eine Vorlage: Ein Anbieter macht sein Risiko <em>operativ</em> &mdash; definierte Schwellen, eine abgestufte Skala (niedrig/unsicher/hoch), dokumentierte Konsequenzen (Trainings-Verschiebung, Wartefrist). Genau diese Mechanik brauchen Unternehmen f&uuml;r ihre eigenen Agenten: nicht &bdquo;ist das sicher?&ldquo;, sondern ein Schwellenwert-Modell mit Freigabe-Gates und protokollierten Reaktionen. Wer heute eine Agenten-Governance baut, sollte sie an diesem Vorbild ausrichten &mdash; messbare Kriterien statt Bauchgef&uuml;hl. Und die Lehre aus der Diskrepanz zur Vorwoche: Lab-B&uuml;hnenrhetorik und Lab-Dokumente erz&auml;hlen zwei verschiedene Geschichten. Verlass dich auf das Dokument.
+          F&uuml;r uns verschiebt sich die Produkt-Frage von &bdquo;kann das Modell X?&ldquo; zu &bdquo;wie f&uuml;hlt es sich an?&ldquo;. Echtzeit-Multimodalit&auml;t &ouml;ffnet konkrete Use-Cases &mdash; gef&uuml;hrte Wartung mit Kamera, Live-Support, Schulung am Bildschirm &mdash;, aber die halbe Sekunde Antwortverz&ouml;gerung entscheidet &uuml;ber Akzeptanz, nicht der Benchmark-Dezimalpunkt. Zwei Konsequenzen: Erstens taugt kein Anbieter-Score als Beschaffungskriterium, solange er aus dem eigenen Index kommt &mdash; eigene Latenz- und Qualit&auml;tsmessung am echten Workflow ist Pflicht. Zweitens ist Echtzeit teuer und datenschutzkritisch (Kamera, Mikrofon, Bildschirm): Wer das f&uuml;r regulierte Kunden integriert, verkauft die Einbettung, die Rechte-Kontrolle und das Latenz-Budget &mdash; nicht das Modell.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">02</span>Die Coding-Agenten konsolidieren &mdash; Replit kauft Cline, Cursor wird &bdquo;Grok&nbsp;Build&ldquo;</h3>
-        <p>W&auml;hrend das gro&szlig;e Kapital die Agenten-Infrastruktur finanziert, beginnt auf der Produktseite die Konsolidierung. <strong>Replit</strong> &uuml;bernahm am 16.&nbsp;Dezember den Coding-Agenten <strong>Cline</strong> &mdash; die vierte und gr&ouml;&szlig;te Akquisition des Unternehmens, das gesamte Team wechselt. Laut <em>The Information</em> war es ein reiner Aktien-Deal nahe Clines j&uuml;ngster Bewertung von rund <strong>110&nbsp;Mio.&nbsp;$</strong> (ca. 6,5&nbsp;Mio.&nbsp;$ pro Mitarbeiter) &mdash; Replit selbst nennt keinen Preis. Wichtig f&uuml;r Unternehmen: Cline bleibt Open Source unter Apache&nbsp;2.0, und seine <strong>On-Premises-Technik</strong> l&auml;sst Firmen Agenten auf eigener Infrastruktur betreiben. Parallel b&uuml;ndelte <strong>SpaceX</strong> seine beiden Coding-Produkte unter der Marke <strong>Grok&nbsp;Build</strong>: Cursor (dessen Mutter Anysphere SpaceX im Juni f&uuml;r 60&nbsp;Mrd.&nbsp;$ gekauft hatte) wird zur Grok-Build-Desktop-App, die bestehende Grok-Build-TUI zum Terminal-Begleiter.</p>
-        <p>Den dritten Vektor liefert <strong>GitHub</strong> mit <strong>Copilot Fusion</strong>, das &uuml;ber alle Copilot-Pl&auml;ne breit verf&uuml;gbar ist (VS&nbsp;Code, Copilot-App, CLI, JetBrains). Fusion ist kein weiteres Modell, sondern ein <em>Router</em>, der mehrere Modelle orchestriert &mdash; GitHubs Pitch ist &bdquo;besserer Code zu geringeren Kosten&ldquo;. Auf dem Artificial-Analysis-Coding-Agent-Index (Version&nbsp;2.1, Snapshot 4.&nbsp;Dezember) rangiert Fusion&nbsp;Max laut Tech-Insider mit 4,13&nbsp;$ pro Aufgabe an der Spitze von 17&nbsp;Agenten; GitHubs eigenem Changelog zufolge liegt Fusion&nbsp;Max beim Index-Score zwei Punkte hinter Claude Code mit Opus&nbsp;5.5&nbsp;Max. Die Kostenangaben nutzen Listenpreise ohne Rabatte &mdash; also mit Vorsicht zu lesen. Das Muster quer durch alle drei Meldungen: Der Wert wandert von einzelnen Agenten zu <em>Orchestrierung, Portabilit&auml;t und Betriebsmodell</em> (On-Prem, Open Source, Multi-Modell).</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee" target="_blank" rel="noreferrer">TechStartups &mdash; Replit kauft Cline f&uuml;r ~110&nbsp;Mio.&nbsp;$ (16.12.2026)</a><a href="https://thenewstack.io/spacex-cursor-grok-build/" target="_blank" rel="noreferrer">The New Stack &mdash; SpaceX b&uuml;ndelt Cursor als Grok&nbsp;Build</a><a href="https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion" target="_blank" rel="noreferrer">GitHub Changelog &mdash; Route and orchestrate models with Copilot Fusion</a><a href="https://www.unite.ai/github-makes-copilot-fusion-generally-available-at-universe-2026/" target="_blank" rel="noreferrer">Unite.AI &mdash; Copilot Fusion allgemein verf&uuml;gbar (Universe 2026)</a></div>
+        <h3><span class="num">02</span>Google w&auml;hlt den Durchsatz, nicht die Spitze &mdash; Gemini Helium zielt auf Hochvolumen</h3>
+        <p>Googles Beitrag zu diesem Donnerstag ist kein Flaggschiff, sondern ein Arbeitstier: <strong>Gemini Helium</strong>, ausgelegt f&uuml;r <strong>Hochvolumen-Workloads</strong> und seit dem 18.&nbsp;Dezember im Rollout &uuml;ber Gemini-API, AI&nbsp;Studio und App. Die Positionierung ist bewusst &ouml;konomisch: schnell, g&uuml;nstig, f&uuml;r Aufgaben gedacht, die massenhaft und wiederholt anfallen &mdash; genau die Schicht, auf der agentische Pipelines ihre Token verbrennen. Laut Berichten wirbt Google damit, die Kosten mancher Coding-Aufgaben um bis zu 30&nbsp;% zu senken; die Zahl stammt aus der Berichterstattung, nicht aus einem von uns gepr&uuml;ften Prim&auml;rdokument, und ist entsprechend vorsichtig zu lesen.</p>
+        <p>Die zweite H&auml;lfte der Ank&uuml;ndigung ist aufschlussreicher als der Preis: Google koppelt Helium an <strong>Antigravity</strong> und dessen Robotik-Unterst&uuml;tzung &mdash; der Pitch ist, agentische Entwicklung &bdquo;&uuml;ber Robotik-Dom&auml;nen hinweg&ldquo; schneller zu machen. Das verr&auml;t, wohin Google das billige, schnelle Modell schiebt: in die Breite der agentischen und eingebetteten Anwendungen, wo nicht ein einzelner brillanter Antwortzug z&auml;hlt, sondern Tausende g&uuml;nstiger. Es ist dieselbe Bewegung, die den Markt das ganze Jahr pr&auml;gt &mdash; F&auml;higkeit ist Ware, der Wettbewerb entscheidet sich an Kosten pro Aufgabe &mdash;, nur diesmal nicht als Kampfpreis an der Frontier, sondern als eigene Produktlinie f&uuml;r das Volumen darunter.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/" target="_blank" rel="noreferrer">Google Developers &mdash; Agentic across robotics domains mit Gemini Helium und Antigravity</a><a href="https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/" target="_blank" rel="noreferrer">Unite.AI &mdash; Google ver&ouml;ffentlicht Gemini Helium f&uuml;r Hochvolumen-Workloads</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          F&uuml;r uns steckt die Pointe in den Betriebsmodellen, nicht in den Logos. Clines Apache-2.0-Lizenz und On-Prem-Pfad sowie Fusions Multi-Modell-Routing sagen dasselbe: Kunden wollen Agenten, die sie <em>besitzen und steuern</em> k&ouml;nnen &mdash; auf eigener Infrastruktur, ohne Lock-in an ein einzelnes Modell, mit Kostenkontrolle. Das ist exakt unsere Gr&ouml;&szlig;enklasse: Wir m&uuml;ssen kein Coding-Agent-Startup kaufen, sondern Open-Source- und Router-Bausteine f&uuml;r regulierte Kunden integrieren, absichern und betreiben. Wer heute eine Praxis um On-Prem-Coding-Agenten und Modell-Routing aufbaut, verkauft genau die Souver&auml;nit&auml;t, die die Konsolidierung gerade zum Verkaufsargument macht. Und: Benchmark-Spitzenpl&auml;tze mit Listenpreisen sind Marketing &mdash; die reale Rechnung h&auml;ngt an Rabatten, Token-Verbrauch und Workload.
+          F&uuml;r uns ist Helium die Erinnerung, dass die Architektur-Entscheidung &bdquo;welches Modell f&uuml;r welchen Schritt&ldquo; bares Geld ist. In einer agentischen Pipeline macht nicht das Spitzenmodell die Rechnung, sondern die vielen kleinen Routine-Aufrufe &mdash; und genau dort zielt ein g&uuml;nstiges Durchsatz-Modell. Das bedeutet: Modell-Routing (billiges Modell f&uuml;r Standardschritte, teures nur f&uuml;r die harten) wird zur Kern-Kompetenz, nicht zum Nice-to-have. Wer Kunden-Pipelines baut, sollte die Kostenkurve pro Schritt messen und bewusst mischen &mdash; aber ohne sich an einen Anbieter zu ketten, denn jeder Hyperscaler schiebt gerade seine eigene Volumen-Klasse nach.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">03</span>Agenten fangen an zu zahlen &mdash; und bringen den Freigabe-Beleg gleich mit</h3>
-        <p>Die vielleicht konkreteste Produkt-Nachricht kommt von <strong>AWS</strong>: <strong>AgentCore Payments</strong> unterst&uuml;tzt jetzt <em>agentic commerce</em> &mdash; Einkaufsagenten k&ouml;nnen einen Kauf direkt im Chat-Fenster abschlie&szlig;en, &uuml;ber <strong>Stripe, PayPal und Amazon&nbsp;Pay</strong> via eine einzige Payment-Intent-API. Entscheidend ist nicht die Bezahlfunktion an sich, sondern die eingebaute Kontrolle: Jede Belastung verlangt die ausdr&uuml;ckliche Freigabe der genauen Artikel und Summe durch den K&auml;ufer, und AgentCore h&auml;lt einen <strong>signierten, vom Agenten nicht ver&auml;nderbaren Nachweis</strong> dieser Freigabe fest. Anbieter-Credentials bleiben in der AgentCore-Identity; verf&uuml;gbar ist das Ganze zun&auml;chst in ausgew&auml;hlten Regionen (u.&nbsp;a. Nord-Virginia, Ohio, Oregon, Irland, Paris).</p>
-        <p>Die Richtung passt zum Rest der Woche. Reihum bauen die Plattformen die <em>Vertrauens- und Nachweis-Schicht</em>, ohne die Agenten im Unternehmen nichts Folgenreiches tun d&uuml;rfen: Zahlungen mit signierter Einwilligung bei AWS, Identit&auml;t und Ged&auml;chtnis f&uuml;r Agenten bei Salesforce, ein offenes UI-Protokoll (A2UI&nbsp;1.0) bei Google. Was gestern Infrastruktur-Kapital war (Agenten-Suche, Agenten-Sicherheit), wird heute zur produktiven Funktion: ein Agent, der eine Aktion mit Geldfolge ausl&ouml;st, und ein manipulationssicheres Protokoll, das belegt, <em>wer was wann genehmigt hat</em>. Genau dieser Beleg ist der Unterschied zwischen einer beeindruckenden Demo und einem Vorgang, der eine Revision &uuml;bersteht.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay" target="_blank" rel="noreferrer">AWS &mdash; AgentCore Payments unterst&uuml;tzt jetzt agentic commerce (Stripe/PayPal/Amazon&nbsp;Pay)</a><a href="https://www.thepaypers.com/payments/news/aws-adds-checkout-to-shopping-agents-with-agentcore-payments" target="_blank" rel="noreferrer">The Paypers &mdash; AWS gibt Shopping-Agenten einen Checkout per AgentCore Payments</a></div>
+        <h3><span class="num">03</span>Die Agenten ziehen ins regulierte Backoffice &mdash; Claude bei Morgan Stanley</h3>
+        <p>W&auml;hrend die Modelle live gehen, landet die Anwendung dort, wo Fehler teuer sind: <strong>Anthropic</strong> meldete am 18.&nbsp;Dezember, dass <strong>Morgan Stanley</strong> Claude-Agenten in <strong>Finanz- und Fondsadministration</strong> einsetzt. Das ist kein Chatbot f&uuml;rs Marketing, sondern der Maschinenraum einer Gro&szlig;bank &mdash; Abgleich, Berichtswesen, Verwaltung &mdash;, in dem Nachvollziehbarkeit, Pr&uuml;fbarkeit und Fehlertoleranz nicht verhandelbar sind. Dass ein Haus dieser Gr&ouml;&szlig;e Agenten in die Fondsadministration l&auml;sst, sagt mehr &uuml;ber die Reife der Governance-Werkzeuge als jede Benchmark-Tabelle.</p>
+        <p>Flankiert wird der Enterprise-Schub von unscheinbareren Alltags-Bausteinen, die aber in dieselbe Richtung zeigen. Anthropic baute Claude in derselben Woche zum Diktier- und Ausf&uuml;hrungs-Werkzeug aus &mdash; mit <strong>&bdquo;Quick&nbsp;Write&ldquo;</strong>, das Sprache direkt in nahezu jede Desktop-App diktiert, und erweiterter Sprach-Unterst&uuml;tzung. Die Botschaft quer durch beides: Der Agent zieht aus dem Browser-Tab in den realen Arbeitsablauf &mdash; in die Tabelle, ins Formular, in die Fondsbuchung. Genau an dieser Grenze entscheidet sich, ob die Echtzeit- und Durchsatz-Fortschritte der ersten beiden Abschnitte Umsatz werden oder Demo bleiben: n&auml;mlich daran, ob ein regulierter Betrieb den Agenten freigibt.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.unite.ai/morgan-stanley-brings-claude-agents-to-finance-and-fund-administration/" target="_blank" rel="noreferrer">Unite.AI &mdash; Morgan Stanley bringt Claude-Agenten in Finanz- und Fondsadministration (18.12.2026)</a><a href="https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/" target="_blank" rel="noreferrer">CNET &mdash; Anthropic erg&auml;nzt Claude um Voice-Writing und Task-Execution</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          Dies ist die Schicht, auf der sich mit Agenten tats&auml;chlich Geld verdienen &mdash; und verlieren &mdash; l&auml;sst, und deshalb unser Kerngesch&auml;ft. Der signierte Freigabe-Beleg ist kein technisches Detail, sondern das Produkt: Er macht aus einer autonomen Aktion einen pr&uuml;fbaren Vorgang: mit Zustimmung, Zeitstempel und unver&auml;nderbarem Nachweis. F&uuml;r regulierte Kunden (Banken, Versicherer, Handel) ist das der Unterschied zwischen &bdquo;geht nicht in Produktion&ldquo; und &bdquo;besteht die Pr&uuml;fung&ldquo;. Konkret: Wir sollten Freigabe-Flows, Einwilligungs-Protokolle und Mandats-Grenzen (was darf ein Agent ohne R&uuml;ckfrage ausl&ouml;sen, ab welcher Summe nicht mehr) als eigenes Beratungs- und Integrationspaket f&uuml;hren &mdash; anbieter&uuml;bergreifend, denn AWS, Salesforce und Google kochen hier jeweils eigene Suppen.
+          F&uuml;r uns ist Morgan Stanley die Referenz, die der deutsche Mittelstand sehen will, bevor er selbst freigibt. Ein Agent in der Fondsadministration ist exakt die Klasse von Vorgang, die in DACH an Governance und Nachweisbarkeit h&auml;ngt &mdash; und genau hier sitzt unser Gesch&auml;ft: die Anbindung an Kern- und Fachsysteme, die Freigabe- und Audit-Schicht, die Mandats-Grenzen. Die Lehre: Verkauft wird nicht das beeindruckende Live-Modell, sondern der pr&uuml;fbare Einsatz an einem konkreten, regulierten Prozess. Wer eine Hand voll solcher Referenz-Prozesse (Abgleich, Reporting, Sachbearbeitung) sauber, auditierbar und anbieterneutral aufsetzt, hat das Verkaufsargument, das eine Benchmark nie liefert.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">04</span>Der gemeinsame Nenner: Guardrails werden zum Produkt</h3>
-        <p>Legt man die drei Str&auml;nge &uuml;bereinander, zeigt sich dasselbe Bild aus drei Blickwinkeln. Anthropic macht <em>Risiko</em> operativ (Schwellen, Gates, dokumentierte Reaktion). Die Coding-Welt macht <em>Kontrolle</em> operativ (On-Prem, Open Source, Modell-Routing statt Lock-in). Und AWS macht <em>Rechenschaft</em> operativ (signierte Freigaben f&uuml;r Aktionen mit Folgen). Das verbindende Thema ist nicht ein neues Modell oder eine Bewertung, sondern die stille Industrialisierung der <strong>Leitplanken</strong>. Die Branche h&ouml;rt auf zu fragen, <em>ob</em> Agenten etwas k&ouml;nnen, und beginnt zu regeln, <em>unter welchen Bedingungen</em> sie es d&uuml;rfen.</p>
-        <p>F&uuml;r den deutschen Mittelstand ist das die bessere Nachricht als jede Fähigkeits-Schlagzeile &mdash; vorausgesetzt, man liest sie richtig. Die Erhebungen aus dem DACH-Raum zeigen seit Wochen dasselbe: Die Ambition ist riesig, der Produktivbetrieb bleibt aus, weil Anbindung, Governance und Nachweisbarkeit fehlen. Genau diese drei L&uuml;cken schlie&szlig;en die heutigen Meldungen auf der Plattform-Seite &mdash; aber sie liefern Bausteine, keine fertigen L&ouml;sungen. Die Integration, die anbieter&uuml;bergreifende Vereinheitlichung und der Betrieb bleiben Handarbeit. 2027 wird nicht das Jahr des n&auml;chsten Spitzenmodells, sondern das Jahr, in dem Unternehmen ihre Agenten <em>freigabef&auml;hig</em> machen m&uuml;ssen. Das ist kein Hype-Markt. Das ist ein Handwerks-Markt.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.cio.de/article/4221162/unternehmen-stecken-mit-agentic-ai-im-testlabor-fest.html" target="_blank" rel="noreferrer">CIO.de &mdash; Unternehmen stecken mit Agentic AI im Testlabor fest</a><a href="https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay" target="_blank" rel="noreferrer">Interesting Engineering &mdash; Anthropics operative Risiko-Gates als Vorbild</a></div>
+        <h3><span class="num">04</span>Der gemeinsame Nenner: Der Wert wandert unter das Modell</h3>
+        <p>Legt man die drei Str&auml;nge &uuml;bereinander, zeigen sie in dieselbe Richtung. Die Echtzeit-Releases machen <em>Latenz</em> zur Produkt-Eigenschaft. Gemini Helium macht <em>Durchsatz und Kosten</em> zur Produkt-Linie. Und Morgan Stanley macht <em>Einsatz im regulierten Prozess</em> zum Beweis. Keiner der drei Punkte ist ein neues Spitzenmodell &mdash; und das ist die Nachricht. Der Wettbewerb hat die Benchmark-Tabelle verlassen und ist in die Betriebs-Eigenschaften gewandert: Wie schnell, wie billig, wie pr&uuml;fbar. Das sind genau die Gr&ouml;&szlig;en, die man integrieren, messen und betreiben muss &mdash; nicht die, die man herunterl&auml;dt.</p>
+        <p>F&uuml;r den deutschen Mittelstand ist das die bessere Nachricht als jede F&auml;higkeits-Schlagzeile, wenn man sie richtig liest. Die Erhebungen aus dem DACH-Raum zeigen seit Wochen dasselbe: Die Ambition ist riesig, der Produktivbetrieb bleibt aus, weil Anbindung, Governance und Nachweisbarkeit fehlen. Die heutigen Meldungen liefern die Bausteine &mdash; billige Durchsatz-Modelle, Echtzeit-Schnittstellen, eine Referenz aus dem Finanz-Backoffice &mdash;, aber keine fertige L&ouml;sung. Die Integration, die Latenz- und Kostensteuerung und der auditierbare Betrieb bleiben Handarbeit. 2027 wird nicht das Jahr des n&auml;chsten Spitzenmodells, sondern das Jahr, in dem Unternehmen ihre Agenten <em>einsatzf&auml;hig</em> machen m&uuml;ssen. Das ist kein Hype-Markt, sondern ein Handwerks-Markt.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.cio.de/article/4221162/unternehmen-stecken-mit-agentic-ai-im-testlabor-fest.html" target="_blank" rel="noreferrer">CIO.de &mdash; Unternehmen stecken mit Agentic AI im Testlabor fest</a><a href="https://www.unite.ai/morgan-stanley-brings-claude-agents-to-finance-and-fund-administration/" target="_blank" rel="noreferrer">Unite.AI &mdash; Morgan Stanley als Referenz f&uuml;r Agenten im regulierten Prozess</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          F&uuml;r uns b&uuml;ndelt sich der Tag zu einer klaren Positionierung: Guardrails sind kein Compliance-&Uuml;berbau, sondern das verkaufbare Kernprodukt der Agenten-&Ouml;konomie. Drei Angebote mit sofortigem Zugriff: (1)&nbsp;Agenten-Governance nach dem Schwellen-Gate-Modell &mdash; messbare Kriterien, Freigabe-Stufen, protokollierte Reaktionen; (2)&nbsp;souver&auml;ner Agenten-Betrieb &mdash; On-Prem, Open Source, Modell-Routing, damit Kunde und Kosten unter Kontrolle bleiben; (3)&nbsp;Rechenschafts-Integration &mdash; Einwilligungs- und Freigabe-Protokolle &uuml;ber AWS, Salesforce und Google hinweg vereinheitlicht. Alle drei sind integrations- und betriebsnah, unsere Gr&ouml;&szlig;enklasse, und keiner verlangt ein eigenes Frontier-Modell. Wer das jetzt als Paket schn&uuml;rt, verkauft den Weg aus dem Pilotlabor.
+          F&uuml;r uns b&uuml;ndelt sich der Tag zu einer klaren Positionierung: Der verkaufbare Wert sitzt unter dem Modell, nicht im Modell. Drei Angebote mit sofortigem Zugriff: (1)&nbsp;Echtzeit-Integration &mdash; Kamera/Mikrofon/Bildschirm sauber eingebettet, mit Rechte-Kontrolle und gemessenem Latenz-Budget; (2)&nbsp;Kosten-Architektur &mdash; Modell-Routing, das billige Durchsatz-Modelle wie Helium f&uuml;r Routineschritte nutzt und teure nur dort, wo sie z&auml;hlen; (3)&nbsp;auditierbarer Einsatz &mdash; Referenz-Prozesse im Stil von Morgan Stanley, anbieterneutral, mit Freigabe- und Nachweis-Schicht. Alle drei sind integrations- und betriebsnah, unsere Gr&ouml;&szlig;enklasse, und keiner verlangt ein eigenes Frontier-Modell.
         </blockquote>
       </section>
 
       <div class="briefing-end">
-        <strong>Was als N&auml;chstes zu beobachten ist:</strong> Bei <strong>Anthropic</strong> z&auml;hlt, ob die 14-t&auml;gige Wartefrist dauerhaft wird und ob der auf Januar&nbsp;2027 verschobene Pretraining-Lauf p&uuml;nktlich startet &mdash; beides w&auml;re ein Realit&auml;ts-Check f&uuml;r die eigene Risiko-Skala. Bei den <strong>Coding-Agenten</strong> ist offen, ob auf Replit/Cline weitere &Uuml;bernahmen folgen und ob Open-Source-/On-Prem-Angebote gegen die Hyperscaler-B&uuml;ndel bestehen. Bei <strong>agentic commerce</strong> entscheidet, ob sich ein gemeinsamer Standard f&uuml;r Freigabe-Belege herausbildet oder jeder Anbieter sein eigenes Format zementiert (AWS, Salesforce, Google). Und im <strong>DACH-Maschinenraum</strong> bleibt der Marker, ob Unternehmen 2027 die Governance- und Nachweis-L&uuml;cke schlie&szlig;en, die sie bislang im Pilotstadium h&auml;lt. Claude Code steht aktuell bei <code>v2.1.353</code>.
+        <strong>Was als N&auml;chstes zu beobachten ist:</strong> Bei der <strong>Echtzeit-Schicht</strong> z&auml;hlt, ob GPT-Live-1.2 und Inkling Interaction ihre Latenz unter Last halten und ob OpenAI den Voll-Duplex-Modus &uuml;ber die Vorschau hinaus breit und bezahlbar in die API bringt. Bei <strong>Gemini Helium</strong> ist offen, ob sich die kolportierten Kostenvorteile in echten agentischen Pipelines best&auml;tigen und wie es sich gegen die Volumen-Klassen von AWS und Anthropic schl&auml;gt. Bei <strong>Thinking Machines</strong> wird die auf 40&nbsp;Mrd.&nbsp;$ gesenkte Finanzierungsrunde zum Stimmungstest f&uuml;r die Echtzeit-Wette. Und im <strong>DACH-Maschinenraum</strong> bleibt der Marker, ob Referenzen wie Morgan Stanley gen&uuml;gen, um 2027 aus dem Pilotlabor in den auditierbaren Produktivbetrieb zu kommen. Claude Code steht aktuell bei <code>v2.1.353</code>.
       </div>
 
     </div>
@@ -464,40 +464,53 @@
 
       <article class="card news-card crit">
         <div class="row">
-          <span class="pill crit">Forschung</span>
-          <span class="score">Score <b>9</b>/10</span>
+          <span class="pill crit">Major Release</span>
+          <span class="score">Score <b>8</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">Anthropic stuft Risiko aus automatisierter KI-Forschung von &bdquo;niedrig&ldquo; auf &bdquo;unsicher&ldquo; hoch</h3>
-        <p>Am 10.&nbsp;Dezember aktualisierte <strong>Anthropic</strong> seinen August-Risikobericht: Die Gefahr aus <strong>automatisierter KI-Forschung</strong> sei nicht mehr verl&auml;sslich &bdquo;niedrig&ldquo;. Ausl&ouml;ser ist das interne, unver&ouml;ffentlichte <strong>&bdquo;Model&nbsp;7&ldquo;</strong>, das erstmals die RSP-Schwelle &bdquo;Automatisierte F&amp;E&ldquo; &uuml;berschreitet. Konsequenz: n&auml;chster Pretraining-Lauf von Nov.&nbsp;2026 auf <strong>Jan.&nbsp;2027</strong> verschoben, dazu eine 14-t&auml;gige Wartefrist in Erprobung.</p>
+        <h3 style="margin-top:10px">OpenAI schaltet GPT-Live-1.2 frei &mdash; Voll-Duplex-Video in ChatGPT und API</h3>
+        <p><strong>OpenAI</strong> brachte am 18.&nbsp;Dezember <strong>GPT-Live-1.2</strong>: das Modell sieht, h&ouml;rt und spricht <strong>gleichzeitig</strong> (Full-Duplex) statt abwechselnd. Der Sprachmodus kann jetzt das Kamerabild mitlesen und in Echtzeit reagieren; verf&uuml;gbar in ChatGPT und &uuml;ber die API. Echtzeit-Multimodalit&auml;t wandert damit vom Demo-Status in ein ausgeliefertes Produkt.</p>
         <div class="news-meta">
-          <span>&#128197; 10.12.2026</span><span>&middot;</span><span>&#127970; Anthropic</span><span>&middot;</span>
-          <a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment" target="_blank" rel="noreferrer">aljazeera.com</a>
-        </div>
-      </article>
-
-      <article class="card news-card warn">
-        <div class="row">
-          <span class="pill warn">M&amp;A</span>
-          <span class="score">Score <b>7</b>/10</span>
-        </div>
-        <h3 style="margin-top:10px">Replit kauft Coding-Agent Cline &mdash; gr&ouml;&szlig;te &Uuml;bernahme, On-Prem f&uuml;rs Enterprise</h3>
-        <p><strong>Replit</strong> &uuml;bernahm am 16.&nbsp;Dezember den Coding-Agenten <strong>Cline</strong> &mdash; vierte und gr&ouml;&szlig;te Akquisition, gesamtes Team wechselt. Laut <em>The Information</em> reiner Aktien-Deal nahe Clines Bewertung von rund <strong>110&nbsp;Mio.&nbsp;$</strong> (~6,5&nbsp;Mio.&nbsp;$ pro Kopf). Cline bleibt Open Source (Apache&nbsp;2.0); die <strong>On-Premises-Technik</strong> l&auml;sst Firmen Agenten auf eigener Infrastruktur betreiben. Bestehende Credits/ClinePass laufen bis 15.01.2027.</p>
-        <div class="news-meta">
-          <span>&#128197; 16.12.2026</span><span>&middot;</span><span>&#127970; Replit / Cline</span><span>&middot;</span>
-          <a href="https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee" target="_blank" rel="noreferrer">techstartups.com</a>
+          <span>&#128197; 18.12.2026</span><span>&middot;</span><span>&#127970; OpenAI</span><span>&middot;</span>
+          <a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noreferrer">openai.com</a>
         </div>
       </article>
 
       <article class="card news-card hot">
         <div class="row">
-          <span class="pill hot">Tooling</span>
+          <span class="pill hot">Major Release</span>
+          <span class="score">Score <b>8</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Google Gemini Helium: schnelles, g&uuml;nstiges Modell f&uuml;r Hochvolumen-Workloads</h3>
+        <p><strong>Google</strong> stellte am 18.&nbsp;Dezember <strong>Gemini Helium</strong> vor &mdash; kein Flaggschiff, sondern ein Arbeitstier f&uuml;r <strong>Hochvolumen-Workloads</strong>, im Rollout &uuml;ber Gemini-API, AI&nbsp;Studio und App. Berichten zufolge sollen Kosten mancher Coding-Aufgaben um bis zu 30&nbsp;% sinken (Zahl aus der Berichterstattung). Google koppelt Helium an <strong>Antigravity</strong> und dessen Robotik-Unterst&uuml;tzung.</p>
+        <div class="news-meta">
+          <span>&#128197; 18.12.2026</span><span>&middot;</span><span>&#127970; Google</span><span>&middot;</span>
+          <a href="https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/" target="_blank" rel="noreferrer">developers.googleblog.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card warn">
+        <div class="row">
+          <span class="pill warn">Major Release</span>
           <span class="score">Score <b>7</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">AWS AgentCore Payments: Agenten kaufen im Chat &mdash; mit signiertem Freigabe-Beleg</h3>
-        <p><strong>AWS</strong> erweiterte <strong>AgentCore Payments</strong> auf <em>agentic commerce</em>: Einkaufsagenten schlie&szlig;en K&auml;ufe direkt im Chat ab, &uuml;ber <strong>Stripe, PayPal und Amazon&nbsp;Pay</strong> via eine Payment-Intent-API. Jede Belastung verlangt die Freigabe der genauen Artikel und Summe; AgentCore speichert einen <strong>signierten, unver&auml;nderbaren Nachweis</strong>. Credentials bleiben in AgentCore Identity; zun&auml;chst in ausgew&auml;hlten Regionen.</p>
+        <h3 style="margin-top:10px">Thinking Machines &ouml;ffnet Inkling Interaction &mdash; Echtzeit f&uuml;r Sprache, Video, Bildschirm</h3>
+        <p><span data-person="mira-murati"><strong>Mira Murati</strong></span>s <strong>Thinking Machines</strong> startete am 17.&nbsp;Dezember die limitierte Vorschau von <strong>Inkling Interaction</strong> &mdash; Sprache, Video und Bildschirm-Freigabe zugleich. Im hauseigenen Speech-to-Speech-Index <strong>86,9</strong> (knapp vor Gemini&nbsp;4&nbsp;Live 86,6), aber langsamer am Sprechbeginn (~0,55&nbsp;s). Gratis-Web-Demo bis 6&nbsp;Min; berichtete Runde bei gesenkten <strong>40&nbsp;Mrd.&nbsp;$</strong>.</p>
         <div class="news-meta">
-          <span>&#128197; 12.2026</span><span>&middot;</span><span>&#127970; AWS</span><span>&middot;</span>
-          <a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay" target="_blank" rel="noreferrer">aws.amazon.com</a>
+          <span>&#128197; 17.12.2026</span><span>&middot;</span><span>&#127970; Thinking Machines</span><span>&middot;</span>
+          <a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank" rel="noreferrer">techcrunch.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Marktdaten</span>
+          <span class="score">Score <b>7</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Morgan Stanley bringt Claude-Agenten in Finanz- und Fondsadministration</h3>
+        <p><strong>Anthropic</strong> meldete am 18.&nbsp;Dezember, dass <strong>Morgan Stanley</strong> Claude-Agenten in <strong>Finanz- und Fondsadministration</strong> einsetzt &mdash; also im regulierten Maschinenraum einer Gro&szlig;bank (Abgleich, Reporting, Verwaltung). Ein Referenz-Einsatz, der mehr &uuml;ber die Reife der Governance-Werkzeuge sagt als jede Benchmark.</p>
+        <div class="news-meta">
+          <span>&#128197; 18.12.2026</span><span>&middot;</span><span>&#127970; Anthropic / Morgan Stanley</span><span>&middot;</span>
+          <a href="https://www.unite.ai/morgan-stanley-brings-claude-agents-to-finance-and-fund-administration/" target="_blank" rel="noreferrer">unite.ai</a>
         </div>
       </article>
 
@@ -506,24 +519,24 @@
           <span class="pill info">Tooling</span>
           <span class="score">Score <b>6</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">SpaceX b&uuml;ndelt Cursor unter der Marke &bdquo;Grok&nbsp;Build&ldquo;</h3>
-        <p><strong>SpaceX</strong> f&uuml;hrt seine beiden Coding-Produkte unter <strong>Grok&nbsp;Build</strong> zusammen: Cursor (dessen Mutter Anysphere SpaceX im Juni f&uuml;r 60&nbsp;Mrd.&nbsp;$ kaufte) wird zur <strong>Grok-Build-Desktop-App</strong>, die bestehende Grok-Build-TUI zum Terminal-Begleiter. Offen bleibt, wie OpenAI-Modelle k&uuml;nftig in Grok&nbsp;Build geliefert werden. Konsolidierung der Coding-Agent-Marken geht weiter.</p>
+        <h3 style="margin-top:10px">Claude bekommt &bdquo;Quick&nbsp;Write&ldquo;-Diktat und erweiterte Sprach-Unterst&uuml;tzung</h3>
+        <p><strong>Anthropic</strong> baute Claude zum Diktier- und Ausf&uuml;hrungs-Werkzeug aus: <strong>&bdquo;Quick&nbsp;Write&ldquo;</strong> diktiert Sprache direkt in nahezu jede Desktop-App, dazu kommt breitere Sprach-Unterst&uuml;tzung. Der Agent zieht damit aus dem Browser-Tab in den realen Arbeitsablauf &mdash; in Formular, Tabelle und Dokument.</p>
         <div class="news-meta">
-          <span>&#128197; 12.2026</span><span>&middot;</span><span>&#127970; SpaceX / Cursor</span><span>&middot;</span>
-          <a href="https://thenewstack.io/spacex-cursor-grok-build/" target="_blank" rel="noreferrer">thenewstack.io</a>
+          <span>&#128197; 18.12.2026</span><span>&middot;</span><span>&#127970; Anthropic</span><span>&middot;</span>
+          <a href="https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/" target="_blank" rel="noreferrer">cnet.com</a>
         </div>
       </article>
 
       <article class="card news-card info">
         <div class="row">
-          <span class="pill info">Tooling</span>
+          <span class="pill info">Security</span>
           <span class="score">Score <b>6</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">GitHub Copilot Fusion: Multi-Modell-Router an der Spitze des Coding-Agent-Index</h3>
-        <p><strong>GitHub</strong>s <strong>Copilot Fusion</strong> orchestriert statt eines einzelnen Modells mehrere &mdash; Pitch: &bdquo;besserer Code zu geringeren Kosten&ldquo;, verf&uuml;gbar &uuml;ber alle Copilot-Pl&auml;ne (VS&nbsp;Code, App, CLI, JetBrains). Auf dem Artificial-Analysis-Coding-Agent-Index (Snapshot 4.12.) rangiert <strong>Fusion&nbsp;Max</strong> laut Berichten vorn bei 17&nbsp;Agenten; Kostenangaben nutzen Listenpreise ohne Rabatte.</p>
+        <h3 style="margin-top:10px">OpenAI sperrt rund 10.000 Konten wegen Wahl-Einmischung</h3>
+        <p><strong>OpenAI</strong> ber&auml;t in einem Report, fast <strong>10.000 Konten</strong> wegen Wahl-Einmischung gesperrt zu haben &mdash; Teil der laufenden Abwehr koordinierter Missbrauchskampagnen auf den eigenen Modellen. Ein Daten-Punkt daf&uuml;r, dass die Betreiber die Plattform-Schicht gegen staatsnahe Operationen h&auml;rten m&uuml;ssen.</p>
         <div class="news-meta">
-          <span>&#128197; 04.12.2026</span><span>&middot;</span><span>&#127970; GitHub</span><span>&middot;</span>
-          <a href="https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion" target="_blank" rel="noreferrer">github.blog</a>
+          <span>&#128197; 18.12.2026</span><span>&middot;</span><span>&#127970; OpenAI</span><span>&middot;</span>
+          <a href="https://thenextweb.com/news/openai-election-report-10000-bans-cartoonified-images" target="_blank" rel="noreferrer">thenextweb.com</a>
         </div>
       </article>
 

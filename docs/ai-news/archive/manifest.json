@@ -719,6 +719,12 @@
       "date": "2026-12-20",
       "headline": "Von der Singularitäts-Parole zur Risiko-Reklassifikation — Anthropic bremst, die Werkzeug-Schicht konsolidiert, Agenten zahlen",
       "summary": "Anthropic hebt R&D-Risiko low→unsicher (Model 7, RSP-Schwelle), verschiebt Pretraining auf Jan 2027 · Coding-Agenten konsolidieren: Replit kauft Cline, SpaceX bündelt Cursor als Grok Build, GitHub Copilot Fusion GA · AWS AgentCore Payments: Agenten transagieren mit Stripe/PayPal/Amazon Pay · Claude Code v2.1.353",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-20.html"
+    },
+    {
+      "date": "2026-12-21",
+      "headline": "Echtzeit wird zum Produkt — OpenAI, Google und Thinking Machines liefern live, der Wert wandert zu Latenz, Durchsatz und Backoffice",
+      "summary": "OpenAI GPT-Live-1.2 (Full-Duplex-Video in ChatGPT/API) · Thinking Machines öffnet Inkling Interaction (Echtzeit Sprache/Video, 86,9 im eigenen Index) · Google Gemini Helium für Hochvolumen-Workloads + Antigravity-Robotik · Morgan Stanley bringt Claude-Agenten in die Fondsadministration · Claude Code v2.1.353",
       "url": "/agentic-info-dashboard/ai-news/"
     }
   ]
