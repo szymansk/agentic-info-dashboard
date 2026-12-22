@@ -725,6 +725,12 @@
       "date": "2026-12-21",
       "headline": "Echtzeit wird zum Produkt — OpenAI, Google und Thinking Machines liefern live, der Wert wandert zu Latenz, Durchsatz und Backoffice",
       "summary": "OpenAI GPT-Live-1.2 (Full-Duplex-Video in ChatGPT/API) · Thinking Machines öffnet Inkling Interaction (Echtzeit Sprache/Video, 86,9 im eigenen Index) · Google Gemini Helium für Hochvolumen-Workloads + Antigravity-Robotik · Morgan Stanley bringt Claude-Agenten in die Fondsadministration · Claude Code v2.1.353",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-21.html"
+    },
+    {
+      "date": "2026-12-22",
+      "headline": "Anthropic zieht die 5.6-Generation ein — der Default wandert, und der Preis ist die Nachricht",
+      "summary": "Claude Opus 5.6 ($4/$20) und Sonnet 5.6 ($2/$10) werden neue Default-Modelle, 1M Kontext, Effort startet auf medium, Enterprise-Opt-in · Mittelklasse-Wettlauf mit OpenAI · Exa: $500M Series D bei $7 Mrd. (Menlo Ventures), 3x in 7 Monaten · EU Digital Omnibus: Hochrisiko-Backstop 2.12.2027 · Claude Code v2.1.355",
       "url": "/agentic-info-dashboard/ai-news/"
     }
   ]

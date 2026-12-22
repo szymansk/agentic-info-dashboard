@@ -455,7 +455,7 @@
   .tooltip-target { border-bottom: 1px dotted var(--muted); cursor: help; }
 </style>
 </head>
-<body data-snapshot-date="2026-12-21" data-snapshot-mode="live">
+<body data-snapshot-date="2026-12-22" data-snapshot-mode="live">
 
 <div class="wrap">
 
@@ -842,38 +842,36 @@
         </div>
       </div>
 
-      <article class="event" data-cat="Regulatorik" data-date="2026-11-18" data-crit="8">
+      <article class="event" data-cat="AI-Tools" data-date="2026-12-21" data-crit="8">
         <div class="ev-head">
-          <span class="ev-cat">Regulatorik</span>
+          <span class="ev-cat">AI-Tools</span>
           <span class="ev-crit">
             <span class="crit-bar"><span style="width:80%"></span></span>
             <span class="crit-num">8</span>
           </span>
         </div>
-        <div class="ev-date">18. Nov 2026 · Citi</div>
-        <h3>Citi wälzt die Haftung für handelnde KI-Agenten auf die Kunden ab</h3>
+        <div class="ev-date">21. Dez 2026 · Anthropic</div>
+        <h3>Default-Modelle wandern automatisch auf Claude 5.6 — billiger, aber mit Data-Retention-Kopplung</h3>
         <p>
-          Citi hat seine Nutzungsbedingungen angepasst und macht <b>Kunden
-          verantwortlich für Aktivitäten, die über Dritt-KI-Tools mit Kontozugriff
-          ausgeführt werden</b> — auch wenn etwas schiefgeht. Berichten zufolge ziehen
-          weitere Banken nach. Damit wandert die bislang abstrakte Frage „wer haftet,
-          wenn der Agent handelt“ in den konkreten Vertrag — und wird zur
-          Voraussetzung jedes Agenten-Rollouts im regulierten Umfeld, nicht zur
-          Fußnote.
+          Anthropic macht <b>Opus 5.6</b> (4/20 $/Mtok) und <b>Sonnet 5.6</b> (2/10 $/Mtok, je 1 Mio.
+          Kontext) auf den meisten Plänen zum <b>neuen Default</b>; gespeicherte 5.5-Auswahl wandert
+          automatisch mit (Enterprise erst nach Admin-Freigabe). Zwei Fallstricke für regulierte Kunden:
+          Der <b>neue Default-Opus verlangt Data-Retention</b>, solange keine Zero-Data-Retention-Freigabe
+          vorliegt, und ein stiller Default-Sprung verschiebt Kosten, Latenz und Antwortverhalten einer
+          Pipeline über Nacht. Beleg: Claude-Code-Release-Notes v2.1.354.
         </p>
         <div class="ev-take">
           <b>Für uns:</b>
-          <span>Haftung ist die Stelle, an der agentische Autonomie auf das reale
-          Geschäft trifft — tief beratungsintensiv und für unsere Schwerpunkte
-          Banking/Versicherung hochrelevant. Konkret billbar: Agenten-Guardrails mit
-          harten Scopes, Transaktions-Limits und Human-in-the-Loop-Gates für
-          risikobehaftete Aktionen, revisionssichere Audit-Trails als Pflicht-Artefakt
-          und die vertrags-/haftungsrechtliche Einordnung gemeinsam mit Recht und
-          Compliance — andockend an DORA/MaRisk.</span>
+          <span>Für Agenten-Projekte in regulierten DACH-Branchen ist der automatische Default-Wechsel ein
+          Governance-Thema, kein Komfort-Feature. Billbar in unserer Größenklasse: Modell-IDs in Produktion
+          explizit pinnen, den ZDR-Status je Mandant klären, bevor der Default-Opus greift, und eine
+          Change-Kontrolle aufsetzen, die erzwungene Versionssprünge erst nach Regressionstest durchlässt.
+          Der billige Reflex „neuer Default, einfach mitnehmen“ ist hier der teure — genau die
+          anbieterneutrale Betriebs-Disziplin, die keine Lizenz abdeckt.</span>
         </div>
         <div class="ev-sources">
           <span class="srcs-label">Quellen</span>
-          <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/" target="_blank" rel="noreferrer">theneuron.ai</a><a href="/ai-news/" target="_blank" rel="noreferrer">ai-news 19.11.</a>
+          <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" target="_blank" rel="noreferrer">github.com</a><a href="/ai-news/" target="_blank" rel="noreferrer">ai-news 22.12.</a>
         </div>
       </article>
 
@@ -1302,7 +1300,7 @@
   </section>
 
   <footer class="bottom">
-    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-21</code></div>
+    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-22</code></div>
     <div>📊 <a href="/">zur Übersicht</a></div>
   </footer>
 
