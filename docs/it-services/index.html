@@ -455,7 +455,7 @@
   .tooltip-target { border-bottom: 1px dotted var(--muted); cursor: help; }
 </style>
 </head>
-<body data-snapshot-date="2026-12-22" data-snapshot-mode="live">
+<body data-snapshot-date="2026-12-23" data-snapshot-mode="live">
 
 <div class="wrap">
 
@@ -545,15 +545,16 @@
         </span>
       </li>
       <li>
-        <span class="wp-when">23. Dez 2026</span>
+        <span class="wp-when">16. Feb 2027</span>
         <span class="wp-text">
-          <b>OpenAI schaltet GPT-5.6 Sol &amp; Terra in Teilen der App ab.</b> Mit dem Rollout von
-          GPT-6.2 Sol in den ChatGPT-Chat-Tab (23.11.) wurde der <b>23.12.</b> als Abschalttermin
-          für zwei Vorgänger-Modelle gesetzt. Konkreter Deprecation-Stichtag für jeden Prozess, der
-          auf diesen Modellen steht — und die Blaupause für den schnellen Modell-Lebenszyklus:
-          Beobachtungspunkt ist, wie sauber erzwungene Modellwechsel laufen und wo Regressionen
-          auftreten.
-          <a href="https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/" target="_blank" rel="noreferrer">9to5mac.com</a>
+          <b>Claude Code beendet die client-seitige Not-Sicherheitspr&uuml;fung.</b> Ab dem
+          <b>16.&nbsp;Feb&nbsp;2027</b> gilt in Claude&nbsp;Code verpflichtend die server-seitige
+          Classifier-Pr&uuml;fung; Clients, SDKs und CI-Actions m&uuml;ssen auf Mindeststand
+          (Claude&nbsp;Code&nbsp;2.1.345+), und LLM-Gateways m&uuml;ssen Pr&uuml;f-Payloads unver&auml;ndert
+          durchreichen. Beobachtungspunkt: Wer unbeaufsichtigte oder CI-gebundene Agenten betreibt,
+          hat hier einen harten Migrations-Stichtag &mdash; verpasst, f&auml;llt der Betrieb in einen
+          ungepr&uuml;ften Zustand. F&uuml;r uns ein terminierter, nachweisgetriebener Billing-Anlass.
+          <a href="https://code.claude.com/docs/en/auto-mode-classifier-billing" target="_blank" rel="noreferrer">code.claude.com</a>
         </span>
       </li>
       <li>
@@ -1167,6 +1168,43 @@
         </div>
       </article>
 
+      <article class="event" data-cat="AI-Tools" data-date="2026-12-23" data-crit="8">
+        <div class="ev-head">
+          <span class="ev-cat">AI-Tools</span>
+          <span class="ev-crit">
+            <span class="crit-bar"><span style="width:80%"></span></span>
+            <span class="crit-num">8</span>
+          </span>
+        </div>
+        <div class="ev-date">17.&ndash;18. Dez 2026 &middot; LiteLLM / JetBrains / Anthropic</div>
+        <h3>Die Agenten-Sicherheit bricht im Werkzeug &mdash; Gateway-Hijack, IDE-RCE und eine harte Claude-Code-Frist</h3>
+        <p>
+          Ein B&uuml;ndel von Funden trifft die Schicht zwischen Entwickler und Modell: Der LLM-Gateway
+          <b>LiteLLM</b> l&auml;sst &uuml;ber einen gemischt geschriebenen <code>Content-Type</code> die
+          Request-Pr&uuml;fung umgehen (<b>CVSS&nbsp;9.9</b>, <code>GHSA-6g5v-v6mm-qqfv</code>) &mdash; ein
+          normaler API-Key reicht, um Master-Key und Cloud-Credentials abzugreifen. <b>JetBrains&nbsp;Rider</b>
+          f&uuml;hrte &uuml;ber die Claude-Code-Hook-Migration Code schon beim &Ouml;ffnen eines Repos aus
+          (<code>CVE-2026-152690</code>). Und eine Studie fand bei <b>16&nbsp;%</b> &ouml;ffentlicher
+          Agenten-Hooks ein &bdquo;Fail-open&ldquo;-Muster. Parallel setzt <b>Anthropic</b> eine Frist:
+          Ab <b>16.&nbsp;Feb&nbsp;2027</b> endet die client-seitige Not-Pr&uuml;fung in Claude&nbsp;Code,
+          Mindeststand und Server-Classifier werden Pflicht.
+        </p>
+        <div class="ev-take">
+          <b>F&uuml;r uns:</b>
+          <span>Das ist ein greifbares Eintrittstor in den Produktiv-Auftrag: ein kompakter
+          &bdquo;Agenten-Sicherheits-Check&ldquo; &mdash; Patch-Stand aller LLM-Gateways (und Key-Rotation
+          danach), Fail-closed-Pr&uuml;fung eigener Hooks, IDE-/Plugin-Hygiene und die termingebundene
+          Claude-Code-Migration bis 16.&nbsp;Feb&nbsp;2027. Billbar in unserer Gr&ouml;&szlig;enklasse, weil
+          hersteller&uuml;bergreifend und nachweisgetrieben &mdash; genau die Betriebs-Schicht, an der der
+          Mittelstand zwischen Pilot und Produktion h&auml;ngt. Verkauft wird Vorbereitung und Nachweis,
+          nicht Alarm.</span>
+        </div>
+        <div class="ev-sources">
+          <span class="srcs-label">Quellen</span>
+          <a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" target="_blank" rel="noreferrer">thehackernews.com</a><a href="https://code.claude.com/docs/en/auto-mode-classifier-billing" target="_blank" rel="noreferrer">code.claude.com</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 23.12.</a>
+        </div>
+      </article>
+
       <article class="event" data-cat="AI-Tools" data-date="2026-12-17" data-crit="8">
         <div class="ev-head">
           <span class="ev-cat">AI-Tools</span>
@@ -1237,41 +1275,6 @@
         </div>
       </article>
 
-      <article class="event" data-cat="Markt" data-date="2026-12-10" data-crit="8">
-        <div class="ev-head">
-          <span class="ev-cat">Markt</span>
-          <span class="ev-crit">
-            <span class="crit-bar"><span style="width:80%"></span></span>
-            <span class="crit-num">8</span>
-          </span>
-        </div>
-        <div class="ev-date">Dez 2026 · AWS · agentic commerce</div>
-        <h3>Agenten fangen an zu zahlen — und der signierte Freigabe-Beleg ist die neue Integrationsarbeit</h3>
-        <p>
-          <b>AWS</b> erweitert <b>AgentCore Payments</b> auf <b>agentic commerce</b>: Einkaufsagenten
-          schließen Käufe direkt im Chat ab, über <b>Stripe, PayPal und Amazon&nbsp;Pay</b> via eine
-          einzige Payment-Intent-API. Entscheidend ist die eingebaute Kontrolle: Jede Belastung
-          verlangt die Freigabe der <b>genauen Artikel und Summe</b>, und AgentCore hält einen
-          <b>signierten, vom Agenten nicht veränderbaren Nachweis</b> dieser Zustimmung fest. Provider-
-          Credentials bleiben in AgentCore Identity; Start zunächst in ausgewählten Regionen (u. a.
-          Irland, Paris). Salesforce und Google ziehen mit eigenen Formaten nach.
-        </p>
-        <div class="ev-take">
-          <b>Für uns:</b>
-          <span>Das ist die erste Schicht, auf der ein Agent echtes Geld bewegt — und damit genau die,
-          die regulierte Kunden ohne Nachweisbarkeit nicht in Produktion lassen. Billbar in unserer
-          Größenklasse: Freigabe-Flows und Einwilligungs-Protokolle entwerfen, Mandats-Grenzen
-          festlegen (was darf ein Agent ohne Rückfrage auslösen, ab welcher Summe nicht mehr), und den
-          signierten Beleg in bestehende Buchhaltung, GRC und Revision einbinden. Da AWS, Salesforce
-          und Google jeweils eigene Formate kochen, ist die anbieterübergreifende Vereinheitlichung die
-          neutrale Dienstleistung — keine Lizenz deckt sie ab.</span>
-        </div>
-        <div class="ev-sources">
-          <span class="srcs-label">Quellen</span>
-          <a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay" target="_blank" rel="noreferrer">aws.amazon.com</a><a href="https://www.thepaypers.com/payments/news/aws-adds-checkout-to-shopping-agents-with-agentcore-payments" target="_blank" rel="noreferrer">thepaypers.com</a><a href="/agentic-info-dashboard/ai-news/" target="_blank" rel="noreferrer">ai-news 20.12.</a>
-        </div>
-      </article>
-
     </div>
 
   </div><!-- /.columns -->
@@ -1300,7 +1303,7 @@
   </section>
 
   <footer class="bottom">
-    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-22</code></div>
+    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-23</code></div>
     <div>📊 <a href="/agentic-info-dashboard/">zur Übersicht</a></div>
   </footer>
 

@@ -731,6 +731,12 @@
       "date": "2026-12-22",
       "headline": "Anthropic zieht die 5.6-Generation ein — der Default wandert, und der Preis ist die Nachricht",
       "summary": "Claude Opus 5.6 ($4/$20) und Sonnet 5.6 ($2/$10) werden neue Default-Modelle, 1M Kontext, Effort startet auf medium, Enterprise-Opt-in · Mittelklasse-Wettlauf mit OpenAI · Exa: $500M Series D bei $7 Mrd. (Menlo Ventures), 3x in 7 Monaten · EU Digital Omnibus: Hochrisiko-Backstop 2.12.2027 · Claude Code v2.1.355",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-22.html"
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "Die Agenten-Sicherheit bricht im eigenen Werkzeug — LiteLLM-Gateway 9.9, Rider-RCE und Claude Codes Client-Check-Frist",
+      "summary": "Vier Funde vom 18.12. verlagern Agenten-Sicherheit vom Modell ins Werkzeug: LiteLLM-Gateway-Hijack (CVSS 9.9, GHSA-6g5v-v6mm-qqfv), JetBrains-Rider-RCE (CVE-2026-152690) via Claude-Code-Hook-Migration, 16 % fail-open Hooks · Claude Code beendet client-seitige Safety-Checks am 16.2.2027 (Server-Classifier-Pflicht) · GitGuardian: 1,2 Mio. durchgesickerte AI-Credentials (+81 %) · DACH bleibt im Pilotlabor · Claude Code v2.1.357",
       "url": "/agentic-info-dashboard/ai-news/"
     }
   ]
