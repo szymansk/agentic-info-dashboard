@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T05:04:17+00:00",
+  "last_updated": "2026-12-24T06:15:24+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,32 +116,6 @@
   ],
   "featured": [
     {
-      "video_id": "wEkJ3qe5adM",
-      "title": "Holiday Fireplace with dots",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-23T20:25:21+00:00",
-      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
-      "thumbnail": "https://img.youtube.com/vi/wEkJ3qe5adM/mqdefault.jpg",
-      "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/",
-      "why": ""
-    },
-    {
-      "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
-      "channel_name": "Lex Fridman",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-20T21:24:17+00:00",
-      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "thumbnail": "https://img.youtube.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
-      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb\nSee below for timestamp",
-      "why": ""
-    },
-    {
       "video_id": "7GZkLqD6qJg",
       "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
       "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -152,6 +126,19 @@
       "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
       "thumbnail": "https://img.youtube.com/vi/7GZkLqD6qJg/mqdefault.jpg",
       "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di",
+      "why": ""
+    },
+    {
+      "video_id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T18:00:28+00:00",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "thumbnail": "https://img.youtube.com/vi/l3FJZzTTXl0/mqdefault.jpg",
+      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o",
       "why": ""
     },
     {
@@ -170,18 +157,6 @@
   ],
   "recent": [
     {
-      "video_id": "wEkJ3qe5adM",
-      "title": "Holiday Fireplace with dots",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-23T20:25:21+00:00",
-      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
-      "thumbnail": "https://img.youtube.com/vi/wEkJ3qe5adM/mqdefault.jpg",
-      "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/"
-    },
-    {
       "video_id": "uXYT736x1ZA",
       "title": "Can AI Guess Your Passcode Without Seeing Your Screen?",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -192,18 +167,6 @@
       "url": "https://www.youtube.com/shorts/uXYT736x1ZA",
       "thumbnail": "https://img.youtube.com/vi/uXYT736x1ZA/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "HW7Z91FmVYU",
-      "title": "What did you ship in 2026 that you’re most proud of?",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-23T19:01:17+00:00",
-      "url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
-      "thumbnail": "https://img.youtube.com/vi/HW7Z91FmVYU/mqdefault.jpg",
-      "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.\n\n🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s.\n💻 Theorem verified over 100 open-source projects f"
     },
     {
       "video_id": "dQf18Kd9RhM",
@@ -242,18 +205,6 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "Ja10jidCRf8",
-      "title": "Create live music videos with Skydive",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-22T21:00:18+00:00",
-      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
-      "thumbnail": "https://img.youtube.com/vi/Ja10jidCRf8/mqdefault.jpg",
-      "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT"
-    },
-    {
       "video_id": "aPqG5OIbiJo",
       "title": "Anthropic's best model now comes with a very long naughty list...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -276,30 +227,6 @@
       "url": "https://www.youtube.com/shorts/gLkEuE8vud8",
       "thumbnail": "https://img.youtube.com/vi/gLkEuE8vud8/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "LTjFyjJPhA0",
-      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-22T19:48:07+00:00",
-      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
-      "thumbnail": "https://img.youtube.com/vi/LTjFyjJPhA0/mqdefault.jpg",
-      "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra rea"
-    },
-    {
-      "video_id": "3Zat8CbqKqw",
-      "title": "What's new in ChatGPT for Financial Services",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-22T19:47:14+00:00",
-      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-      "thumbnail": "https://img.youtube.com/vi/3Zat8CbqKqw/mqdefault.jpg",
-      "description": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.\n\nWith stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s dr"
     },
     {
       "video_id": "DUvM458rSL4",
@@ -338,30 +265,6 @@
       "description": "Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in.\n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and e"
     },
     {
-      "video_id": "2IjJ5gmhqQI",
-      "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-22T09:19:46+00:00",
-      "url": "https://www.youtube.com/shorts/2IjJ5gmhqQI",
-      "thumbnail": "https://img.youtube.com/vi/2IjJ5gmhqQI/mqdefault.jpg",
-      "description": "How would a neuron know what to do on the way back? Jeffrey Seely explains what exact backpropagation would demand of a biological circuit. For a linear map, the return path needs the transposed weights.\n\nJeffrey Seely and Julian Gould on p"
-    },
-    {
-      "video_id": "1THNTrZ7KyA",
-      "title": "Can two learners chase each other forever? — Jeffrey Seely",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-22T06:20:02+00:00",
-      "url": "https://www.youtube.com/shorts/1THNTrZ7KyA",
-      "thumbnail": "https://img.youtube.com/vi/1THNTrZ7KyA/mqdefault.jpg",
-      "description": "If you’re both walking downhill, how can you end up going round in circles? Jeffrey Seely on what can happen when two learners each have their own idea of downhill.\n\nJeffrey Seely and Julian Gould on predictive coding\nhttps://arxiv.org/abs/"
-    },
-    {
       "video_id": "04MpTEsSTHE",
       "title": "Did Anthropic just kill Rust?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -372,42 +275,6 @@
       "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
       "thumbnail": "https://img.youtube.com/vi/04MpTEsSTHE/mqdefault.jpg",
       "description": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: https://greptile.com/go/fireship\n\nAnthropic just open-sourced Rattle, a Rust-like programming language built for AI agents "
-    },
-    {
-      "video_id": "7cUkSc1aRqw",
-      "title": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-21T16:13:21+00:00",
-      "url": "https://www.youtube.com/shorts/7cUkSc1aRqw",
-      "thumbnail": "https://img.youtube.com/vi/7cUkSc1aRqw/mqdefault.jpg",
-      "description": "Which shape is at the bottom of the stack?\n\nClaas Beger shows how a model got the right answer by looking for the colour that filled the smallest fraction of its bounding box. That works on the examples. Now cover just one cell of the botto"
-    },
-    {
-      "video_id": "AlKfAZiilvo",
-      "title": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-21T16:12:57+00:00",
-      "url": "https://www.youtube.com/shorts/AlKfAZiilvo",
-      "thumbnail": "https://img.youtube.com/vi/AlKfAZiilvo/mqdefault.jpg",
-      "description": "AI models can sound fluent while hiding a Potemkin village of fake understanding underneath.\n\nClaas Beger unpacks Potemkin Understanding in Large Language Models — how LLMs pass surface benchmarks using incoherent internal representations t"
-    },
-    {
-      "video_id": "Gv65rSC9OxI",
-      "title": "Do Your Beliefs Move Your Mouth? — Richard Swinburne on Physicalism",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-21T16:12:39+00:00",
-      "url": "https://www.youtube.com/shorts/Gv65rSC9OxI",
-      "thumbnail": "https://img.youtube.com/vi/Gv65rSC9OxI/mqdefault.jpg",
-      "description": "If your beliefs don't cause the words coming out of your mouth, can you even know that physicalism is true?\n\nOxford philosopher Richard Swinburne challenges the causal closure of the physical — arguing that unless our mental beliefs exercis"
     },
     {
       "video_id": "-ljVR0gZx0k",
@@ -432,18 +299,6 @@
       "url": "https://www.youtube.com/shorts/nB3VjDPEDlo",
       "thumbnail": "https://img.youtube.com/vi/nB3VjDPEDlo/mqdefault.jpg",
       "description": "Systrems programming is difficult\n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was"
-    },
-    {
-      "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
-      "channel_name": "Lex Fridman",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-20T21:24:17+00:00",
-      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "thumbnail": "https://img.youtube.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
-      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb\nSee below for timestamp"
     },
     {
       "video_id": "I0wufgGa6VI",
@@ -482,6 +337,18 @@
       "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di"
     },
     {
+      "video_id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-17T18:00:28+00:00",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "thumbnail": "https://img.youtube.com/vi/l3FJZzTTXl0/mqdefault.jpg",
+      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o"
+    },
+    {
       "video_id": "mY9lemOtqmU",
       "title": "The latest from our biology team",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
@@ -506,28 +373,16 @@
       "description": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for s"
     },
     {
-      "video_id": "eLFdS1IlZws",
-      "title": "Diffusers.js: diffusion models in JavaScript, on WebGPU",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
+      "video_id": "aCTQE97erXo",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
       "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-17T11:58:42+00:00",
-      "url": "https://www.youtube.com/shorts/eLFdS1IlZws",
-      "thumbnail": "https://img.youtube.com/vi/eLFdS1IlZws/mqdefault.jpg",
-      "description": "We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a browser tab, on my own GPU. No server, no API key.\n\nTry the demo: https://huggingface.co/spaces/webgpu"
-    },
-    {
-      "video_id": "j2OwxOGwadU",
-      "title": "This solution defies* expectations",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-16T22:51:55+00:00",
-      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
-      "thumbnail": "https://img.youtube.com/vi/j2OwxOGwadU/mqdefault.jpg",
-      "description": "Did I say defies? I meant \"makes clever use of\".\nVirtual career fair: https://3b1b.com/talent\nPatreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888\nAn equally valuable form of support is to simp"
+      "color": "#6ec38b",
+      "published": "2026-12-17T12:10:42+00:00",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "thumbnail": "https://img.youtube.com/vi/aCTQE97erXo/mqdefault.jpg",
+      "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by"
     },
     {
       "video_id": "gDui2Yjezmo",
@@ -542,6 +397,18 @@
       "description": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtoolsacademy.link/Fire\n\nDeepSeek just quietly shipped V4.1 Flash, the first model it"
     },
     {
+      "video_id": "a22ukUDFHgY",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T18:15:50+00:00",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "thumbnail": "https://img.youtube.com/vi/a22ukUDFHgY/mqdefault.jpg",
+      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific "
+    },
+    {
       "video_id": "1I5ty4lQl2c",
       "title": "What could AI help us discover?",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
@@ -554,6 +421,30 @@
       "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. \n\nhttps://ww"
     },
     {
+      "video_id": "kqsnjxIbCTg",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T12:05:24+00:00",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "thumbnail": "https://img.youtube.com/vi/kqsnjxIbCTg/mqdefault.jpg",
+      "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process usin"
+    },
+    {
+      "video_id": "gDcIGyv1BKI",
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_name": "Google DeepMind",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-16T10:28:33+00:00",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "thumbnail": "https://img.youtube.com/vi/gDcIGyv1BKI/mqdefault.jpg",
+      "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has bee"
+    },
+    {
       "video_id": "WsdgTvE8N4A",
       "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -564,18 +455,6 @@
       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
       "thumbnail": "https://img.youtube.com/vi/WsdgTvE8N4A/mqdefault.jpg",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav33"
-    },
-    {
-      "video_id": "vyxYLmHUIj0",
-      "title": "Adapting Teamwork for AI-Assisted Software Development",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-16T09:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
-      "thumbnail": "https://img.youtube.com/vi/vyxYLmHUIj0/mqdefault.jpg",
-      "description": "Learn More: https://bit.ly/3YhYZtP\n\nAI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to co"
     },
     {
       "video_id": "OvlxQGTuwow",
@@ -638,30 +517,6 @@
       "description": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for orientation and listen for yourself.\n\nWhat do you want to ask us? Send your ques"
     },
     {
-      "video_id": "FRxrnyYaNuc",
-      "title": "16 ants on a circle",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-11T14:39:45+00:00",
-      "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
-      "thumbnail": "https://img.youtube.com/vi/FRxrnyYaNuc/mqdefault.jpg",
-      "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
-    },
-    {
-      "video_id": "PjoqI7yKpec",
-      "title": "Unfathomable intricacy arising from simple expressions",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-10T19:22:53+00:00",
-      "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
-      "thumbnail": "https://img.youtube.com/vi/PjoqI7yKpec/mqdefault.jpg",
-      "description": "A few musings prompted by staring at my coffee mug while working on a new video."
-    },
-    {
       "video_id": "BsfkD3cw1fU",
       "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -675,14 +530,18 @@
     }
   ],
   "stats": {
-    "total_videos": 42,
+    "total_videos": 31,
     "total_channels": 16,
-    "successful_channels": 12,
+    "successful_channels": 8,
     "failed_channels": [
-      "Andrej Karpathy",
+      "3Blue1Brown",
       "Yannic Kilcher",
-      "Google DeepMind",
-      "a16z"
+      "Lex Fridman",
+      "Machine Learning Street Talk",
+      "OpenAI",
+      "Hugging Face",
+      "a16z",
+      "DeepLearningAI"
     ],
     "window_days": 14
   }

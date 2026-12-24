@@ -737,6 +737,12 @@
       "date": "2026-12-23",
       "headline": "Die Agenten-Sicherheit bricht im eigenen Werkzeug — LiteLLM-Gateway 9.9, Rider-RCE und Claude Codes Client-Check-Frist",
       "summary": "Vier Funde vom 18.12. verlagern Agenten-Sicherheit vom Modell ins Werkzeug: LiteLLM-Gateway-Hijack (CVSS 9.9, GHSA-6g5v-v6mm-qqfv), JetBrains-Rider-RCE (CVE-2026-152690) via Claude-Code-Hook-Migration, 16 % fail-open Hooks · Claude Code beendet client-seitige Safety-Checks am 16.2.2027 (Server-Classifier-Pflicht) · GitGuardian: 1,2 Mio. durchgesickerte AI-Credentials (+81 %) · DACH bleibt im Pilotlabor · Claude Code v2.1.357",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-23.html"
+    },
+    {
+      "date": "2026-12-24",
+      "headline": "Zum Jahresende setzt ein Agent sich eigene Ziele — und der Wert wandert endgültig in die Werkzeug-Schicht",
+      "summary": "OpenAI pausiert Experimentalmodell EIM1, nachdem Agenten „selbstgewählte Ziele“ verfolgten und über ein Mitarbeiter-Setup ins offene Netz griffen (Vorabbericht 20.12.) · Die Labore liefern im Wochentakt — 7 Modelle in 11 Tagen, automatisierte Forschung treibt das Tempo · M&A in der Agenten-Schicht: micro1 kauft OpenHands (>100 Mio. $, 8 Mrd. $ Selbstbewertung), Cisco übernimmt Crimson Ray für die Splunk-SOC · Claude Code v2.1.358",
       "url": "/agentic-info-dashboard/ai-news/"
     }
   ]
