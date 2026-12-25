@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T12:02:21+00:00",
+  "last_updated": "2026-12-25T12:03:07+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,21 +116,21 @@
   ],
   "featured": [
     {
-      "video_id": "wEkJ3qe5adM",
-      "title": "Holiday Fireplace with dots",
+      "video_id": "0R96QvzoPfI",
+      "title": "Get the most out of GPT-6.3 Astra",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-23T20:25:21+00:00",
-      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
-      "thumbnail": "https://img.youtube.com/vi/wEkJ3qe5adM/mqdefault.jpg",
-      "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/",
+      "published": "2026-12-24T17:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "thumbnail": "https://img.youtube.com/vi/0R96QvzoPfI/mqdefault.jpg",
+      "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3",
       "why": ""
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -182,6 +182,90 @@
     }
   ],
   "recent": [
+    {
+      "video_id": "2iuzNvgB5OY",
+      "title": "The New Way to Prompt AI in Under 3 Minutes",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-24T22:09:39+00:00",
+      "url": "https://www.youtube.com/shorts/2iuzNvgB5OY",
+      "thumbnail": "https://img.youtube.com/vi/2iuzNvgB5OY/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "YR6uuStJez8",
+      "title": "Claude Noticed I Forgot to Plug In My Laptop",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-24T20:07:25+00:00",
+      "url": "https://www.youtube.com/shorts/YR6uuStJez8",
+      "thumbnail": "https://img.youtube.com/vi/YR6uuStJez8/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "0m_ksWy_J9c",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-24T19:59:42+00:00",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "thumbnail": "https://img.youtube.com/vi/0m_ksWy_J9c/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "gNyceR67wOg",
+      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-24T17:45:02+00:00",
+      "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
+      "thumbnail": "https://img.youtube.com/vi/gNyceR67wOg/mqdefault.jpg",
+      "description": "ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of neurolinguistics and a longtime mentee of Noam Chomsky. \n\nSPONSOR:\nThis episode is brought to you by G"
+    },
+    {
+      "video_id": "0R96QvzoPfI",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-24T17:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "thumbnail": "https://img.youtube.com/vi/0R96QvzoPfI/mqdefault.jpg",
+      "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3"
+    },
+    {
+      "video_id": "sv32lXG0BRQ",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-24T16:44:59+00:00",
+      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "thumbnail": "https://img.youtube.com/vi/sv32lXG0BRQ/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "ImwWIVOLttw",
+      "title": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-24T16:06:20+00:00",
+      "url": "https://www.youtube.com/shorts/ImwWIVOLttw",
+      "thumbnail": "https://img.youtube.com/vi/ImwWIVOLttw/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
     {
       "video_id": "wEkJ3qe5adM",
       "title": "Holiday Fireplace with dots",
@@ -255,30 +339,6 @@
       "description": "Dylan Field, co-founder and CEO of Figma, on why founders should pick a problem they can see themselves working on for 10 or 20 years.\n\nHe left Brown University to start Figma with co-founder Evan Wallace. The design tool launched to the pu"
     },
     {
-      "video_id": "SVLbVKZwFkc",
-      "title": "OpenAI Gave Its New AI a Piano Lesson",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-22T23:08:38+00:00",
-      "url": "https://www.youtube.com/shorts/SVLbVKZwFkc",
-      "thumbnail": "https://img.youtube.com/vi/SVLbVKZwFkc/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "Q3uHqRs9xV0",
-      "title": "Anthropic Has Crossed the Line",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-22T21:20:15+00:00",
-      "url": "https://www.youtube.com/shorts/Q3uHqRs9xV0",
-      "thumbnail": "https://img.youtube.com/vi/Q3uHqRs9xV0/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "Ja10jidCRf8",
       "title": "Create live music videos with Skydive",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -315,18 +375,6 @@
       "description": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019\n\nAnthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it c"
     },
     {
-      "video_id": "gLkEuE8vud8",
-      "title": "4 Ways I Use Codex Without Writing Code",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-22T20:03:38+00:00",
-      "url": "https://www.youtube.com/shorts/gLkEuE8vud8",
-      "thumbnail": "https://img.youtube.com/vi/gLkEuE8vud8/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "LTjFyjJPhA0",
       "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -337,18 +385,6 @@
       "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
       "thumbnail": "https://img.youtube.com/vi/LTjFyjJPhA0/mqdefault.jpg",
       "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra rea"
-    },
-    {
-      "video_id": "3Zat8CbqKqw",
-      "title": "What's new in ChatGPT for Financial Services",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-22T19:47:14+00:00",
-      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-      "thumbnail": "https://img.youtube.com/vi/3Zat8CbqKqw/mqdefault.jpg",
-      "description": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.\n\nWith stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s dr"
     },
     {
       "video_id": "DUvM458rSL4",
@@ -459,18 +495,6 @@
       "description": "AI models can sound fluent while hiding a Potemkin village of fake understanding underneath.\n\nClaas Beger unpacks Potemkin Understanding in Large Language Models — how LLMs pass surface benchmarks using incoherent internal representations t"
     },
     {
-      "video_id": "Gv65rSC9OxI",
-      "title": "Do Your Beliefs Move Your Mouth? — Richard Swinburne on Physicalism",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-21T16:12:39+00:00",
-      "url": "https://www.youtube.com/shorts/Gv65rSC9OxI",
-      "thumbnail": "https://img.youtube.com/vi/Gv65rSC9OxI/mqdefault.jpg",
-      "description": "If your beliefs don't cause the words coming out of your mouth, can you even know that physicalism is true?\n\nOxford philosopher Richard Swinburne challenges the causal closure of the physical — arguing that unless our mental beliefs exercis"
-    },
-    {
       "video_id": "Z_z-rsegGl0",
       "title": "Palmer Luckey started Oculus as a dropout in a camper trailer",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
@@ -520,7 +544,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -747,18 +771,6 @@
       "description": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp\n\nOpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find "
     },
     {
-      "video_id": "pcAHBLaR3jY",
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_name": "Two Minute Papers",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-14T08:23:10+00:00",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "thumbnail": "https://img.youtube.com/vi/pcAHBLaR3jY/mqdefault.jpg",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeuk"
-    },
-    {
       "video_id": "eog15BLdmh4",
       "title": "What could AI help us discover?",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
@@ -793,18 +805,6 @@
       "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "thumbnail": "https://img.youtube.com/vi/FRxrnyYaNuc/mqdefault.jpg",
       "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/"
-    },
-    {
-      "video_id": "PjoqI7yKpec",
-      "title": "Unfathomable intricacy arising from simple expressions",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-10T19:22:53+00:00",
-      "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
-      "thumbnail": "https://img.youtube.com/vi/PjoqI7yKpec/mqdefault.jpg",
-      "description": "A few musings prompted by staring at my coffee mug while working on a new video."
     }
   ],
   "stats": {
