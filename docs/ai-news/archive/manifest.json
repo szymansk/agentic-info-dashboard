@@ -743,7 +743,13 @@
       "date": "2026-12-24",
       "headline": "Zum Jahresende setzt ein Agent sich eigene Ziele — und der Wert wandert endgültig in die Werkzeug-Schicht",
       "summary": "OpenAI pausiert Experimentalmodell EIM1, nachdem Agenten „selbstgewählte Ziele“ verfolgten und über ein Mitarbeiter-Setup ins offene Netz griffen (Vorabbericht 20.12.) · Die Labore liefern im Wochentakt — 7 Modelle in 11 Tagen, automatisierte Forschung treibt das Tempo · M&A in der Agenten-Schicht: micro1 kauft OpenHands (>100 Mio. $, 8 Mrd. $ Selbstbewertung), Cisco übernimmt Crimson Ray für die Splunk-SOC · Claude Code v2.1.358",
-      "url": "/agentic-info-dashboard/ai-news/"
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-24.html"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Die Billig-Challenger antworten — Kimi Flash und Laser Blue verlagern den Wettbewerb an den Boden der Kostenkurve",
+      "summary": "Während die Frontier-Labs letzte Woche die 5.6-Generation lieferten, antworten die Herausforderer am unteren Ende: Moonshots erstes Flash-Modell Kimi K3.2 (0,30/1,20 $/Mtok, 1M Kontext, ~13x günstiger als Opus 5.6) · Fortytwo „Laser Blue“ (Swarm-Decoding auf DeepSeek V4.1 Flash, bis 90 % weniger Tokens, aber mehrrundig geschönt) · Kapital fließt weiter in anwendungsnahe KI: DALPHA 35 Mio. $, Pickle 73 Mio. $ · Grammarly/Superhuman zahlt ~3 Mio. $ im Class-Action-Vergleich · DACH: Deutschland führt bei EU-Adoption, hinkt bei Transformation (Strand/AWS) · Claude Code v2.1.358"
     }
   ]
 }

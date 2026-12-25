@@ -455,7 +455,7 @@
   .tooltip-target { border-bottom: 1px dotted var(--muted); cursor: help; }
 </style>
 </head>
-<body data-snapshot-date="2026-12-24" data-snapshot-mode="live">
+<body data-snapshot-date="2026-12-25" data-snapshot-mode="live">
 
 <div class="wrap">
 
@@ -1204,7 +1204,7 @@
         </div>
       </article>
 
-      <article class="event" data-cat="AI-Tools" data-date="2026-12-17" data-crit="8">
+      <article class="event" data-cat="AI-Tools" data-date="2026-12-25" data-crit="8">
         <div class="ev-head">
           <span class="ev-cat">AI-Tools</span>
           <span class="ev-crit">
@@ -1212,31 +1212,34 @@
             <span class="crit-num">8</span>
           </span>
         </div>
-        <div class="ev-date">11.&ndash;16. Dez 2026 · NVIDIA / GitHub</div>
-        <h3>Routing schl&auml;gt Monokultur &mdash; NVIDIA und GitHub machen Modell-Orchestrierung zur Standardarchitektur</h3>
+        <div class="ev-date">11.&ndash;25. Dez 2026 · NVIDIA / GitHub / Moonshot / Fortytwo</div>
+        <h3>Routing schl&auml;gt Monokultur &mdash; und die Billig-Modelle liefern den n&auml;chsten Kostenhebel</h3>
         <p>
           <b>NVIDIA</b> stellt <b>Nemotron&nbsp;3.5&nbsp;Lightning</b> (offenes 30B-MoE, nur 3B aktiv) samt
           der quelloffenen Routing-Bibliothek <b>NeMo&nbsp;Switchyard</b> vor: pro Arbeitsschritt
           entscheidet ein Router, welches Modell &uuml;bernimmt, ein LLM-Richter eskaliert erst bei
           anhaltender Schwierigkeit aufs Frontier-Modell. LangChain meldet (Herstellerzahl)
           <b>74&nbsp;% niedrigere Kosten</b> bei 7&nbsp;% Frontier-Aufrufen und 6&nbsp;%
-          Genauigkeitsverlust. <b>GitHub Copilot&nbsp;Fusion</b> (seit Okt. GA) verkauft dieselbe
-          These: Fusion&nbsp;Max erreicht <b>60&nbsp;Punkte</b> auf dem Artificial-Analysis-Coding-
-          Agent-Index (~2 hinter Opus&nbsp;5.5&nbsp;Max), bei halben Token und ~40&nbsp;% schneller.
+          Genauigkeitsverlust. <b>GitHub Copilot&nbsp;Fusion</b> verkauft dieselbe These bei halben
+          Token. Und die Kostenbasis br&ouml;ckelt weiter von unten: <b>Moonshots Kimi&nbsp;K3.2&nbsp;Flash</b>
+          (22.12.: 0,30&nbsp;$/1,20&nbsp;$ pro Mtok, 1M Kontext) und <b>Fortytwos Laser&nbsp;Blue</b>
+          (23.12.: Swarm-Decoding auf DeepSeek, bis 90&nbsp;% weniger Token) dr&uuml;cken den Grenzpreis
+          eines Tokens zum Jahresende noch einmal um rund eine Gr&ouml;&szlig;enordnung &mdash; Benchmark-Claims
+          mit Vorsicht, das Preis-Signal ist eindeutig.
         </p>
         <div class="ev-take">
           <b>F&uuml;r uns:</b>
           <span>Modell-neutrale, routing-f&auml;hige Architektur wird vom Nice-to-have zum
           Kostenhebel &mdash; und der verkaufbare Teil ist die hersteller&uuml;bergreifende Integration
           (Router, Anbieter-Abstraktion, messbare Eskalations-Schwellen, Monitoring), die keine
-          Lizenz abdeckt. 74&nbsp;% Ersparnis bei 6&nbsp;% Genauigkeitsverlust ist f&uuml;r viele
-          Enterprise-Workloads ein exzellenter Tausch; wir liefern Messung, Umsetzung und Betrieb
-          &mdash; und entkoppeln Kunden von Preis und Verf&uuml;gbarkeit eines einzelnen Frontier-
-          Lieferanten, genau unsere Gr&ouml;&szlig;enklasse.</span>
+          Lizenz abdeckt. Je billiger die unteren Modellstufen werden, desto gr&ouml;&szlig;er unser Anteil:
+          Der Kostenschwerpunkt eines KI-Projekts wandert von der Inferenz zur Integration. Wir liefern
+          Messung, Umsetzung und Betrieb &mdash; und entkoppeln Kunden von Preis und Verf&uuml;gbarkeit eines
+          einzelnen Frontier-Lieferanten, genau unsere Gr&ouml;&szlig;enklasse.</span>
         </div>
         <div class="ev-sources">
           <span class="srcs-label">Quellen</span>
-          <a href="https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/" target="_blank" rel="noreferrer">blogs.nvidia.com</a><a href="https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models" target="_blank" rel="noreferrer">github.blog</a><a href="/ai-news/" target="_blank" rel="noreferrer">ai-news 17.12.</a>
+          <a href="https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/" target="_blank" rel="noreferrer">blogs.nvidia.com</a><a href="https://yourstory.com/ai-story/kimi-k3-2-flash-cheaper-long-context-ai" target="_blank" rel="noreferrer">yourstory.com</a><a href="/ai-news/" target="_blank" rel="noreferrer">ai-news 25.12.</a>
         </div>
       </article>
 
@@ -1302,7 +1305,7 @@
   </section>
 
   <footer class="bottom">
-    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-24</code></div>
+    <div>Letzte Aktualisierung: <code id="last-updated">2026-12-25</code></div>
     <div>📊 <a href="/">zur Übersicht</a></div>
   </footer>
 
