@@ -747,9 +747,15 @@
     },
     {
       "date": "2026-12-25",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-25.html",
       "headline": "Die Billig-Challenger antworten — Kimi Flash und Laser Blue verlagern den Wettbewerb an den Boden der Kostenkurve",
       "summary": "Während die Frontier-Labs letzte Woche die 5.6-Generation lieferten, antworten die Herausforderer am unteren Ende: Moonshots erstes Flash-Modell Kimi K3.2 (0,30/1,20 $/Mtok, 1M Kontext, ~13x günstiger als Opus 5.6) · Fortytwo „Laser Blue“ (Swarm-Decoding auf DeepSeek V4.1 Flash, bis 90 % weniger Tokens, aber mehrrundig geschönt) · Kapital fließt weiter in anwendungsnahe KI: DALPHA 35 Mio. $, Pickle 73 Mio. $ · Grammarly/Superhuman zahlt ~3 Mio. $ im Class-Action-Vergleich · DACH: Deutschland führt bei EU-Adoption, hinkt bei Transformation (Strand/AWS) · Claude Code v2.1.358"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Zwischen den Jahren verstummt die Modell-Front — das Kapital kauft die Schicht darum herum",
+      "summary": "Über die Feiertage liefern die Frontier-Labs nichts Neues; der Wert wandert in die Werkzeug- und Kapitalschicht: micro1 kauft die Open-Source-Agentenplattform OpenHands (>100 Mio. $, Neubig/Brennan wechseln) · Physical Intelligence sammelt ~1,5 Mrd. $ bei 20,6 Mrd. $ Bewertung und zeigt das Roboter-Modell π1 · Goodfire 200 Mio. $ Series C (~2,1 Mrd. $) für Interpretierbarkeit — Sicherheit wird kapitalisiert · depthfirst dfs-flash1 (763B/16B aktiv, 1M Kontext) hält den Druck auf die Kostenkurve · DACH-Befund: nur ~37 % sehen EBIT-Effekt (McKinsey State of AI 2026) · Claude Code v2.1.358"
     }
   ]
 }
