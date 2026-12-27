@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T05:01:30+00:00",
+  "last_updated": "2026-12-27T06:15:27+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -130,7 +130,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -170,42 +170,6 @@
   ],
   "recent": [
     {
-      "video_id": "dcWOc0OVKZs",
-      "title": "How I Keep AI Working for Hours With One Prompt",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-26T22:03:25+00:00",
-      "url": "https://www.youtube.com/shorts/dcWOc0OVKZs",
-      "thumbnail": "https://img.youtube.com/vi/dcWOc0OVKZs/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "vEPrVAuMlJY",
-      "title": "Why a Researcher Called Claude a $200 Paperweight",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-26T20:04:30+00:00",
-      "url": "https://www.youtube.com/shorts/vEPrVAuMlJY",
-      "thumbnail": "https://img.youtube.com/vi/vEPrVAuMlJY/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "7bwB0kyoPFU",
-      "title": "Claude Can Say No",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-26T16:06:48+00:00",
-      "url": "https://www.youtube.com/shorts/7bwB0kyoPFU",
-      "thumbnail": "https://img.youtube.com/vi/7bwB0kyoPFU/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "i7cGwjQCk64",
       "title": "This is what AI should be doing",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -228,30 +192,6 @@
       "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
       "thumbnail": "https://img.youtube.com/vi/gizPI5W0L4g/mqdefault.jpg",
       "description": ""
-    },
-    {
-      "video_id": "0rGFaMgK-5w",
-      "title": "Can AI Replace My Video Editors?",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-25T22:03:13+00:00",
-      "url": "https://www.youtube.com/shorts/0rGFaMgK-5w",
-      "thumbnail": "https://img.youtube.com/vi/0rGFaMgK-5w/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "sjfjJHDqlNU",
-      "title": "You’re Probably Overpaying for AI",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-25T20:05:42+00:00",
-      "url": "https://www.youtube.com/shorts/sjfjJHDqlNU",
-      "thumbnail": "https://img.youtube.com/vi/sjfjJHDqlNU/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
       "video_id": "0m_ksWy_J9c",
@@ -374,6 +314,30 @@
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-D"
     },
     {
+      "video_id": "EDdq_dva6Mo",
+      "title": "Compare and Swap Operation - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-22T14:00:38+00:00",
+      "url": "https://www.youtube.com/watch?v=EDdq_dva6Mo",
+      "thumbnail": "https://img.youtube.com/vi/EDdq_dva6Mo/mqdefault.jpg",
+      "description": "Parking two cars in the same parking space? Not a good idea - neither is trying to write two pieces of info to the same memory address. Matt shows us the Compare and Swap operation, giving you a lock-free way for multiple processes to work "
+    },
+    {
+      "video_id": "KnqFNr87ceo",
+      "title": "The Microsoft \"Whoopsie\" - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-22T13:00:23+00:00",
+      "url": "https://www.youtube.com/shorts/KnqFNr87ceo",
+      "thumbnail": "https://img.youtube.com/vi/KnqFNr87ceo/mqdefault.jpg",
+      "description": "Distributed systems are hard to engineer. Richard demonstrates with a simple system with deliberate flaws built-in.\n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and e"
+    },
+    {
       "video_id": "04MpTEsSTHE",
       "title": "Did Anthropic just kill Rust?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -386,8 +350,32 @@
       "description": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: https://greptile.com/go/fireship\n\nAnthropic just open-sourced Rattle, a Rust-like programming language built for AI agents "
     },
     {
+      "video_id": "-ljVR0gZx0k",
+      "title": "Privilege Escalation - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-21T13:00:05+00:00",
+      "url": "https://www.youtube.com/shorts/-ljVR0gZx0k",
+      "thumbnail": "https://img.youtube.com/vi/-ljVR0gZx0k/mqdefault.jpg",
+      "description": "Check out the main video: \n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was filmed and edited by Sean Riley.\n\nComputerphile is a siste"
+    },
+    {
+      "video_id": "nB3VjDPEDlo",
+      "title": "The Hardest Programming Job - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-21T13:00:05+00:00",
+      "url": "https://www.youtube.com/shorts/nB3VjDPEDlo",
+      "thumbnail": "https://img.youtube.com/vi/nB3VjDPEDlo/mqdefault.jpg",
+      "description": "Systrems programming is difficult\n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was"
+    },
+    {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -408,6 +396,18 @@
       "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
       "thumbnail": "https://img.youtube.com/vi/I0wufgGa6VI/mqdefault.jpg",
       "description": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship\n\nOn January 19th, 2038, a few hundred million 32-bit computers will run out of seconds and reset to 1901, so here's how a decis"
+    },
+    {
+      "video_id": "EHzi9AIwm7I",
+      "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_name": "Computerphile",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-18T15:30:28+00:00",
+      "url": "https://www.youtube.com/shorts/EHzi9AIwm7I",
+      "thumbnail": "https://img.youtube.com/vi/EHzi9AIwm7I/mqdefault.jpg",
+      "description": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA \n\nDiscovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini \n\nComputerphile is supported by Jane Street. Learn more "
     },
     {
       "video_id": "7GZkLqD6qJg",
@@ -506,18 +506,6 @@
       "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has bee"
     },
     {
-      "video_id": "vyxYLmHUIj0",
-      "title": "Adapting Teamwork for AI-Assisted Software Development",
-      "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "channel_name": "DeepLearningAI",
-      "category": "industry",
-      "color": "#e15a5a",
-      "published": "2026-12-16T09:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
-      "thumbnail": "https://img.youtube.com/vi/vyxYLmHUIj0/mqdefault.jpg",
-      "description": "Learn More: https://bit.ly/3YhYZtP\n\nAI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to co"
-    },
-    {
       "video_id": "kQf7sUyjQ_o",
       "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -531,16 +519,17 @@
     }
   ],
   "stats": {
-    "total_videos": 30,
+    "total_videos": 29,
     "total_channels": 16,
-    "successful_channels": 10,
+    "successful_channels": 9,
     "failed_channels": [
       "Andrej Karpathy",
-      "Computerphile",
+      "Matthew Berman",
       "Machine Learning Street Talk",
       "Anthropic",
       "Hugging Face",
-      "a16z"
+      "a16z",
+      "DeepLearningAI"
     ],
     "window_days": 14
   }

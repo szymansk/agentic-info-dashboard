@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tagesbriefing · Agentic AI</title>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --bg-2: #11141c;
+    --panel: #161a24;
+    --panel-2: #1b2030;
+    --line: #232a3a;
+    --text: #e7ecf3;
+    --body: #d8dce6;
+    --muted: #8b94a8;
+    --dim: #5d6577;
+    --accent: #c39a4a;       /* warm gold */
+    --accent-2: #7aa2f7;
+    --good: #6ec38b;
+    --warn: #e0a857;
+    --hot:  #e15a5a;
+    --crit: #b04bd1;
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(0,0,0,.35), 0 1px 0 rgba(255,255,255,.03) inset;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--bg); color: var(--text); }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, 'Helvetica Neue', sans-serif;
+    margin: 0; line-height: 1.55;
+    background:
+      radial-gradient(1100px 700px at 90% -10%, rgba(195,154,74,.08), transparent 60%),
+      radial-gradient(900px 600px at -10% 10%, rgba(122,162,247,.07), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  a { color: var(--accent-2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+  /* ── Layout ──────────────────────────────────────────────── */
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 28px 28px 80px; }
+
+  /* ── Top Nav ─────────────────────────────────────────────── */
+  .topnav {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin-bottom: 22px;
+    font-size: 13px;
+  }
+  .topnav a {
+    color: var(--muted); padding: 6px 12px; border-radius: 999px;
+    border: 1px solid var(--line);
+    transition: color .12s ease, border-color .12s ease, background .12s ease;
+  }
+  .topnav a:hover { color: var(--text); border-color: var(--accent); text-decoration: none; }
+  .topnav a.active {
+    color: var(--accent); border-color: var(--accent);
+    background: rgba(195,154,74,.08);
+  }
+
+  /* ── Timeline strip ──────────────────────────────────────── */
+  .timeline-bar {
+    display: flex; align-items: center; gap: 8px;
+    padding: 12px 14px; margin-bottom: 24px;
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    overflow-x: auto;
+    scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  }
+  .timeline-bar::-webkit-scrollbar { height: 6px; }
+  .timeline-bar::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
+  .timeline-bar .label {
+    color: var(--dim); font-size: 11px; letter-spacing: .08em;
+    text-transform: uppercase; padding-right: 8px; flex-shrink: 0;
+    border-right: 1px solid var(--line); margin-right: 4px;
+  }
+  .tl-pill {
+    display: inline-flex; flex-direction: column; align-items: center;
+    flex-shrink: 0;
+    padding: 6px 12px; border-radius: 10px;
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,.02);
+    color: var(--muted);
+    font-size: 11px; text-decoration: none;
+    transition: all .12s ease;
+    min-width: 64px;
+  }
+  .tl-pill:hover {
+    color: var(--text); border-color: var(--accent);
+    background: rgba(195,154,74,.06); text-decoration: none;
+  }
+  .tl-pill.active {
+    color: var(--bg); background: var(--accent); border-color: var(--accent);
+    font-weight: 700;
+  }
+  .tl-pill .dow { font-size: 10px; opacity: .8; letter-spacing: .04em; text-transform: uppercase; }
+  .tl-pill .date { font-family: ui-monospace, monospace; font-size: 13px; margin-top: 2px; font-weight: 600; }
+  .tl-pill.future { opacity: .4; pointer-events: none; }
+
+  /* ── Header ──────────────────────────────────────────────── */
+  header.main {
+    display: flex; align-items: end; justify-content: space-between;
+    gap: 24px; padding-bottom: 22px; margin-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+  }
+  header.main .title { display: flex; align-items: baseline; gap: 14px; }
+  header.main .title h1 {
+    margin: 0; font-size: 30px; letter-spacing: -.02em; font-weight: 800;
+  }
+  header.main .title .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--hot); box-shadow: 0 0 0 4px rgba(225,90,90,.18);
+    animation: pulse 2.4s infinite;
+  }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 0 0 4px rgba(225,90,90,.18); }
+    50%     { box-shadow: 0 0 0 9px rgba(225,90,90,.05); }
+  }
+  header.main .subtitle { color: var(--muted); font-size: 14px; }
+  header.main .meta { text-align: right; font-size: 13px; color: var(--muted); }
+  header.main .meta .date { color: var(--text); font-weight: 600; font-size: 15px; }
+  header.main .meta .tag {
+    display: inline-block; margin-top: 6px; padding: 3px 8px;
+    border: 1px solid var(--line); border-radius: 999px;
+    color: var(--muted); font-size: 11px; letter-spacing: .04em; text-transform: uppercase;
+  }
+
+  /* ── Section heading ─────────────────────────────────────── */
+  section { margin-top: 40px; }
+  .section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .section-head h2 {
+    margin: 0; font-size: 18px; font-weight: 700;
+    letter-spacing: .02em; text-transform: uppercase;
+  }
+  .section-head .rule { flex: 1; height: 1px; background: var(--line); }
+  .section-head .hint { color: var(--dim); font-size: 12px; }
+
+  /* ── BRIEFING (editorial) ────────────────────────────────── */
+  .briefing-wrap {
+    max-width: 740px; margin: 0 auto;
+  }
+  .briefing-head {
+    text-align: left; margin-bottom: 28px;
+    padding-bottom: 22px; border-bottom: 1px solid var(--line);
+  }
+  .briefing-head h2.kicker {
+    margin: 0; font-size: 12px; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--accent); font-weight: 700;
+  }
+  .briefing-head h1 {
+    margin: 8px 0 10px; font-size: 32px; line-height: 1.2;
+    letter-spacing: -.02em; font-weight: 800; color: var(--text);
+  }
+  .briefing-head .byline {
+    color: var(--muted); font-size: 13px;
+    display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+  }
+  .briefing-head .byline .dot-sep { color: var(--dim); }
+  .briefing-head .lede {
+    margin-top: 22px; font-size: 18px; line-height: 1.55;
+    color: var(--text); font-weight: 400;
+  }
+  .briefing-head .lede::first-letter {
+    font-size: 56px; line-height: 1; font-weight: 800;
+    float: left; padding: 4px 10px 0 0; color: var(--accent);
+  }
+
+  .briefing-body { font-size: 16px; line-height: 1.7; color: var(--body); }
+  .briefing-body section { margin-top: 36px; }
+  .briefing-body h3 {
+    margin: 0 0 12px; font-size: 22px; line-height: 1.25;
+    letter-spacing: -.01em; font-weight: 700; color: var(--text);
+  }
+  .briefing-body h3 .num {
+    color: var(--accent); margin-right: 10px; font-family: ui-monospace, monospace;
+    font-size: 18px; font-weight: 600;
+  }
+  .briefing-body p { margin: 0 0 14px; }
+  .briefing-body p strong { color: var(--text); font-weight: 600; }
+  .briefing-body em { color: var(--text); font-style: italic; }
+  .briefing-body ol, .briefing-body ul { margin: 12px 0 16px; padding-left: 20px; }
+  .briefing-body li { margin-bottom: 8px; }
+  .briefing-body blockquote.takeaway {
+    margin: 22px 0; padding: 14px 18px;
+    border-left: 3px solid var(--accent);
+    background: rgba(195,154,74,.06);
+    border-radius: 0 8px 8px 0;
+    color: var(--text); font-size: 15px; line-height: 1.6;
+  }
+  .briefing-body blockquote.takeaway strong { color: var(--accent); letter-spacing: .04em; text-transform: uppercase; font-size: 11px; display: block; margin-bottom: 6px; }
+  .sec-sources {
+    display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center;
+    margin: 4px 0 0; font-size: 12px; line-height: 1.4;
+  }
+  .sec-sources .lbl {
+    color: var(--dim); font-size: 10.5px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; margin-right: 2px;
+  }
+  .sec-sources a {
+    color: var(--muted); text-decoration: none;
+    padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px;
+  }
+  .sec-sources a:hover { color: var(--text); border-color: var(--accent); }
+  .src-index { margin-top: 0; }
+  .src-index ol { margin: 0; padding-left: 0; list-style: none; columns: 2 380px; column-gap: 28px; }
+  .src-index li { break-inside: avoid; margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+  .src-index li .ctx { display: block; color: var(--dim); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 3px; }
+  .src-index li a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line); word-break: break-word; }
+  .src-index li a:hover { border-color: var(--accent); }
+  .src-index li .host { color: var(--dim); font-size: 12px; margin-left: 6px; }
+  .briefing-end {
+    margin-top: 36px; padding-top: 22px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; text-align: center;
+  }
+
+  /* ── Grid for cards (Breaking News + Claude Code) ────────── */
+  .grid { display: grid; gap: 14px; }
+  .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 980px) { .grid.cols-3, .grid.cols-2 { grid-template-columns: 1fr; } }
+
+  .card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 18px 16px; box-shadow: var(--shadow);
+    position: relative; overflow: hidden;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; letter-spacing: -.005em; }
+  .card p  { margin: 0 0 10px; color: var(--muted); font-size: 13.5px; }
+  .card .row { display: flex; align-items: center; gap: 8px; }
+  .card ul { margin: 8px 0 0; padding-left: 18px; }
+  .card li { font-size: 13.5px; color: var(--muted); margin-bottom: 4px; }
+
+  /* ── Breaking News ───────────────────────────────────────── */
+  .news-card { padding-left: 18px; }
+  .news-card::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 4px; background: var(--accent-2);
+  }
+  .news-card.crit::before { background: var(--crit); }
+  .news-card.hot::before  { background: var(--hot); }
+  .news-card.warn::before { background: var(--warn); }
+  .news-card.info::before { background: var(--accent-2); }
+  .news-meta {
+    display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+    font-size: 12px; color: var(--dim); margin-top: 10px;
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 9px; border-radius: 999px;
+    border: 1px solid var(--line); color: var(--muted);
+    font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  }
+  .pill.crit { color: #f1bdfb; border-color: rgba(176,75,209,.45); background: rgba(176,75,209,.10); }
+  .pill.hot  { color: #ffc4c4; border-color: rgba(225,90,90,.4);  background: rgba(225,90,90,.08); }
+  .pill.warn { color: #ffd99a; border-color: rgba(224,168,87,.4); background: rgba(224,168,87,.08); }
+  .pill.info { color: #cfe0ff; border-color: rgba(122,162,247,.4); background: rgba(122,162,247,.08); }
+  .score {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 9px; border-radius: 999px;
+    background: rgba(255,255,255,.04); border: 1px solid var(--line);
+    font-family: ui-monospace, monospace; font-size: 11px; color: var(--text);
+  }
+  .score b { color: var(--accent); }
+
+  /* ── Claude Code ─────────────────────────────────────────── */
+  .cc-grid { grid-template-columns: 1.2fr .8fr; }
+  @media (max-width: 980px) { .cc-grid { grid-template-columns: 1fr; } }
+  .release {
+    display: flex; align-items: flex-start; gap: 12px; padding: 10px 0;
+    border-bottom: 1px dashed var(--line);
+  }
+  .release:last-child { border-bottom: none; }
+  .release .ver {
+    flex: 0 0 auto; min-width: 76px;
+    font-family: ui-monospace, monospace; font-size: 12.5px;
+    color: var(--accent); font-weight: 600;
+  }
+  .release .when { flex: 0 0 78px; color: var(--dim); font-size: 12px; font-family: ui-monospace, monospace; }
+  .release .what { color: var(--text); font-size: 13.5px; }
+  .release .what em { color: var(--muted); font-style: normal; }
+  .release .what strong { color: var(--text); }
+  .badge { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; }
+  .badge.feat { color: #b9efcb; background: rgba(110,195,139,.12); border: 1px solid rgba(110,195,139,.3); }
+  .badge.sec  { color: #ffc4c4; background: rgba(225,90,90,.12);  border: 1px solid rgba(225,90,90,.35); }
+  .badge.fix  { color: #ffd99a; background: rgba(224,168,87,.12); border: 1px solid rgba(224,168,87,.3); }
+  .src-card .links { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .src-card .links a {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 10px; border-radius: 8px;
+    border: 1px solid var(--line); background: rgba(255,255,255,.02);
+    color: var(--text); font-size: 13.5px;
+    transition: background .12s ease, border-color .12s ease;
+  }
+  .src-card .links a:hover { background: rgba(122,162,247,.06); border-color: rgba(122,162,247,.4); text-decoration: none; }
+  .src-card .links a .arrow { color: var(--dim); font-size: 12px; }
+
+  /* ── Snapshot banner (archive only) ──────────────────────── */
+  .snap-banner {
+    display: none;
+    background: rgba(195,154,74,.10);
+    border: 1px solid rgba(195,154,74,.3);
+    border-radius: 10px; padding: 10px 14px; margin-bottom: 18px;
+    color: var(--accent); font-size: 13px;
+    align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .snap-banner.show { display: flex; }
+
+  /* ── Footer ──────────────────────────────────────────────── */
+  footer {
+    margin-top: 60px; padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--dim); font-size: 12px;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  footer .mono { color: var(--muted); }
+</style>
+</head>
+<body data-snapshot-date="2026-12-26" data-snapshot-mode="archive">
+<div class="wrap">
+
+  <!-- ─── Top Nav ─── -->
+  <nav class="topnav">
+    <a href="/agentic-info-dashboard/">📊 Übersicht</a>
+    <a href="/agentic-info-dashboard/ai-news/" class="active">📰 AI News (Tagesbriefing)</a>
+    <a href="/agentic-info-dashboard/youtube/">▶ YouTube Hot</a>
+    <a href="/agentic-info-dashboard/whoiswho/">👥 Who is Who</a>
+    <a href="/agentic-info-dashboard/sources/">📚 Quellen</a>
+    <a href="/agentic-info-dashboard/it-services/">🏢 IT-Services-Radar</a>
+    <a href="/agentic-info-dashboard/regulation/">⚖ Regulatorik</a>
+    <a href="/agentic-info-dashboard/coding-tools/">⌘ Coding-Tools</a>
+    <a href="/agentic-info-dashboard/calendar/">📅 Kalender</a>
+    <a href="/agentic-info-dashboard/extensions/">🧩 Extensions</a>
+  </nav>
+
+  <!-- ─── Timeline strip ─── -->
+  <div class="timeline-bar" id="timeline">
+    <span class="label">Zeitstrahl</span>
+    <!-- JS füllt aus archive/manifest.json. Fallback statisch: -->
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-20.html" data-date="2026-11-20">
+      <span class="dow">Fr</span><span class="date">20.11.</span>
+    </a>
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-21.html" data-date="2026-11-21">
+      <span class="dow">Sa</span><span class="date">21.11.</span>
+    </a>
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-22.html" data-date="2026-11-22">
+      <span class="dow">So</span><span class="date">22.11.</span>
+    </a>
+    <a class="tl-pill" href="/agentic-info-dashboard/ai-news/archive/2026-11-23.html" data-date="2026-11-23">
+      <span class="dow">Mo</span><span class="date">23.11.</span>
+    </a>
+    <a class="tl-pill active" href="/agentic-info-dashboard/ai-news/" data-date="2026-11-24">
+      <span class="dow">Di</span><span class="date">24.11.</span>
+    </a>
+  </div>
+
+  <!-- ─── Snapshot Banner (nur in Archiv-Versionen) ─── -->
+  <div class="snap-banner" id="snap-banner">
+    <span>📌 Du siehst einen archivierten Snapshot.</span>
+    <a href="/agentic-info-dashboard/ai-news/">← Zurück zum heutigen Briefing</a>
+  </div>
+
+  <!-- ─── Header ─── -->
+  <header class="main">
+    <div class="title">
+      <span class="dot" title="Live"></span>
+      <div>
+        <h1>Agentic AI · Tagesbriefing</h1>
+        <div class="subtitle">Was heute zählt — in 10 Minuten Lesezeit auf den Punkt.</div>
+      </div>
+    </div>
+    <div class="meta">
+      <div class="date" id="today">Mittwoch, 16. Dezember 2026</div>
+      <div class="tag">Snapshot · KW 52 / 2026</div>
+    </div>
+  </header>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ════════════════ TAGESBRIEFING (Editorial) ═══════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <article class="briefing-wrap">
+
+    <header class="briefing-head">
+      <h2 class="kicker">Samstag &middot; Zwischen den Jahren</h2>
+      <h1>Die Modell-Front verstummt &mdash; und das Kapital kauft die Schicht darum herum</h1>
+      <div class="byline">
+        <span>&#9997;&#65039; Kuratiert &amp; analysiert</span>
+        <span class="dot-sep">&middot;</span>
+        <span>~8 Min Lesezeit</span>
+        <span class="dot-sep">&middot;</span>
+        <span id="byline-date">26. Dezember 2026</span>
+      </div>
+      <p class="lede">
+        &Uuml;ber die Feiertage ist es an der Spitze still geworden: Nach dem Dauerfeuer der vorigen Woche &mdash; <strong>Anthropic</strong>s 5.6-Default, <strong>OpenAI</strong>s GPT-Ada, die Echtzeit-Updates &mdash; liefern die Frontier-Labore nichts Neues nach. Was sich bewegt, ist die Schicht <em>um</em> die Modelle herum, und dort fliesst das Geld bemerkenswert konsequent. <strong>micro1</strong> schluckt mit der Open-Source-Agentenplattform <strong>OpenHands</strong> ein St&uuml;ck gemeinsame Infrastruktur; <strong>Physical Intelligence</strong> sammelt rund 1,5&nbsp;Mrd.&nbsp;$ f&uuml;r Roboter-Gehirne ein; <strong>Goodfire</strong> bekommt 200&nbsp;Mio.&nbsp;$ daf&uuml;r, dass man versteht, was die Modelle intern tun. Keine neue Fähigkeit, sondern die Kapitalisierung und Konsolidierung dessen, was die F&auml;higkeiten nutzbar, betreibbar und pr&uuml;fbar macht. Und im DACH-Raum h&auml;lt der n&uuml;chterne Jahres-Befund: Einf&uuml;hrung ist nicht Transformation.
+      </p>
+    </header>
+
+    <div class="briefing-body">
+
+      <section>
+        <h3><span class="num">01</span>micro1 kauft OpenHands &mdash; die offene Agentenschicht wird konsolidiert</h3>
+        <p>Am <strong>21.&nbsp;Dezember</strong> gab das Eval-Startup <strong>micro1</strong> bekannt, die Open-Source-Plattform <strong>OpenHands</strong> (vormals OpenDevin, Tr/All&nbsp;Hands&nbsp;AI) in einem Deal &uuml;ber <strong>mehr als 100&nbsp;Mio.&nbsp;$</strong> inklusive Retention-Paketen zu &uuml;bernehmen. OpenHands ist eine der meistgenutzten freien Grundlagen f&uuml;r das Bauen und Betreiben von Coding-Agenten; die Gr&uuml;nder <strong>Robert Brennan</strong> (CEO) und <strong>Graham Neubig</strong> (Chief Scientist) wechseln mit rund 25 Personen zu micro1, Neubig als VP of Research. micro1 war nach eigenen Angaben bereits einer der gr&ouml;&szlig;ten OpenHands-Kunden und will die Plattform mit seinem Evaluierungsprodukt <strong>Cortex</strong> zu einem Kreislauf verschmelzen: Agent ausrollen, bewerten, Ergebnisse zur&uuml;ckspeisen. F&uuml;r die bestehenden Open-Source-Nutzer soll sich laut micro1 nichts &auml;ndern; ein Abschlussdatum nennt das Unternehmen nicht &mdash; es ist eine angek&uuml;ndigte Vereinbarung, kein vollzogener Kauf.</p>
+        <p>Das Bemerkenswerte ist nicht der Preis, sondern was gekauft wird: nicht ein Modell, sondern das <em>Ger&uuml;st</em>, in dem Modelle als Agenten laufen. Nach einer Woche, in der die Werkzeugschicht bereits konsolidierte (Replit/Cline, SpaceX/Anysphere), ist micro1/OpenHands der n&auml;chste Beleg, dass die gemeinsame, offene Infrastruktur rund um Coding-Agenten nach und nach in kommerzielle H&auml;nde wandert. Die Kopplung an ein Eval-Produkt ist dabei die eigentliche These: Wer Agenten verkauft, verkauft zunehmend den geschlossenen Regelkreis aus Ausf&uuml;hrung <em>und</em> Messung &mdash; denn ohne belastbare Evaluierung l&auml;sst sich ein unbeaufsichtigter Agent weder verantworten noch verbessern. Dass dabei ein Open-Source-Projekt mit gro&szlig;er Reichweite den Eigent&uuml;mer wechselt, ist die wiederkehrende Spannung dieses Jahres: Offenheit als Verbreitungsmotor, Konsolidierung als Endspiel.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands" target="_blank" rel="noreferrer">Business Wire &mdash; micro1 Acquires OpenHands (Pressemitteilung, 21.12.2026)</a><a href="https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/" target="_blank" rel="noreferrer">SiliconANGLE &mdash; micro1 kauft Agenten-Startup OpenHands f&uuml;r &uuml;ber 100&nbsp;Mio.&nbsp;$ (21.12.2026)</a><a href="https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765" target="_blank" rel="noreferrer">Inc. &mdash; micro1 &uuml;bernimmt OpenHands, Team wechselt mit (Dez.&nbsp;2026)</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          F&uuml;r uns steckt die Lehre im Regelkreis, nicht im Deal: Ausf&uuml;hrung und Evaluierung geh&ouml;ren zusammen. Wer Kunden-Agenten baut, sollte die Mess- und Testschicht von Anfang an als eigenst&auml;ndige Wertsch&ouml;pfung behandeln, nicht als Add-on &mdash; genau das ist es, was micro1 hier teuer bezahlt. Und zur Lieferkette: Wenn beliebte Open-Source-Agentenframeworks reihenweise den Eigent&uuml;mer wechseln, lohnt es, die eigene Abh&auml;ngigkeit von solchen Projekten bewusst zu halten und Exit-/Fork-Optionen zu kennen, bevor Lizenz oder Roadmap sich &auml;ndern.
+        </blockquote>
+      </section>
+
+      <section>
+        <h3><span class="num">02</span>Physical Intelligence: ~1,5&nbsp;Mrd.&nbsp;$ f&uuml;r Roboter-Gehirne &mdash; und das Modell &pi;1</h3>
+        <p>Berichten vom <strong>16.&nbsp;Dezember</strong> zufolge sammelte <strong>Physical Intelligence</strong> rund <strong>1,5&nbsp;Mrd.&nbsp;$</strong> bei einer Bewertung von etwa <strong>20,6&nbsp;Mrd.&nbsp;$</strong> ein &mdash; angef&uuml;hrt von den Bestandsinvestoren Avenir und Lux Capital. Flankiert wird die Runde vom neuen Steuerungsmodell <strong>&pi;1</strong>, dessen Kern-Verst&auml;ndniskomponente laut Berichten nur rund <strong>8&nbsp;Mrd. Parameter</strong> umfasst und dennoch mit gr&ouml;&szlig;eren Modellen bei r&auml;umlicher Wahrnehmung und Aufgabenplanung konkurrieren soll. Die Bewertung ist der eigentliche Paukenschlag: von 5,6&nbsp;Mrd.&nbsp;$ (Nov.&nbsp;2025) &uuml;ber 11,5&nbsp;Mrd.&nbsp;$ Anfang 2026 auf nun gut 20&nbsp;Mrd.&nbsp;$ &mdash; eine Vervierfachung in etwas mehr als einem Jahr. Vorsicht bei der Lesart: Mehrere Quellen berufen sich auf mit dem Deal vertraute Personen; eine offizielle Best&auml;tigung der Firma stand zum Zeitpunkt der Berichte aus.</p>
+        <p>W&auml;hrend die Sprachmodell-Front &uuml;ber die Feiertage ruht, wandert das gro&szlig;e Kapital sichtbar in die <em>physische</em> KI. Das ist mehr als ein Nebenschauplatz: Es ist die Wette, dass die n&auml;chste gro&szlig;e Wertsch&ouml;pfung nicht in noch gr&ouml;&szlig;eren Text-Modellen liegt, sondern in Modellen, die in der realen Welt handeln. Dass &pi;1 mit einer vergleichsweise kleinen Kernkomponente auskommt, passt in das &uuml;bergeordnete Muster der letzten Tage &mdash; F&auml;higkeit pro Parameter, nicht Parameter um jeden Preis. F&uuml;r den deutschsprachigen Mittelstand mit seinem Fertigungs- und Automatisierungs-Schwerpunkt ist diese Linie l&auml;ngerfristig relevanter als jedes Chatbot-Update: Robotik-Grundmodelle, die sich auf konkrete Anlagen anpassen lassen, treffen genau die industrielle DNA der Region.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/" target="_blank" rel="noreferrer">SiliconANGLE &mdash; Physical Intelligence sammelt 1,5&nbsp;Mrd.&nbsp;$ f&uuml;r Roboter-Gehirne (16.12.2026)</a><a href="https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1" target="_blank" rel="noreferrer">The Next Web &mdash; Physical Intelligence bei 20,6&nbsp;Mrd.&nbsp;$, stellt &pi;1 vor (Dez.&nbsp;2026)</a><a href="https://dealroom.co/news/182611-physical-intelligence-raises-1-5b-at-20-6b-to-build-robot-brains/" target="_blank" rel="noreferrer">Dealroom &mdash; Runde und Bewertung im &Uuml;berblick (Dez.&nbsp;2026)</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          F&uuml;r uns ist das ein Weckruf, Robotik-Grundmodelle nicht als Science-Fiction abzutun. Die kurzfristige Gesch&auml;ftsrelevanz ist gering &mdash; &pi;1 l&ouml;st heute kein Kundenproblem bei einem IT-Dienstleister. Mittelfristig aber verschiebt sich die Frage von &bdquo;welcher Chatbot&ldquo; zu &bdquo;wie integriere ich ein handlungsf&auml;higes Modell in reale Prozesse und Anlagen&ldquo; &mdash; und das ist wieder ein Integrations- und kein Modellproblem. Wer fr&uuml;h versteht, wie solche Modelle angebunden, abgesichert und auditiert werden, baut einen Vorsprung in genau dem Industrieumfeld auf, das die Region pr&auml;gt.
+        </blockquote>
+      </section>
+
+      <section>
+        <h3><span class="num">03</span>Goodfire: 200&nbsp;Mio.&nbsp;$ &mdash; die Sicherheitsschicht wird kapitalisiert</h3>
+        <p>Am <strong>15.&nbsp;Dezember</strong> schloss <strong>Goodfire</strong>, ein auf <strong>Interpretierbarkeit</strong> spezialisiertes Forschungsunternehmen, eine <strong>Series&nbsp;C &uuml;ber 200&nbsp;Mio.&nbsp;$</strong> unter F&uuml;hrung von NEA ab; laut (von Semafor berichteter, nicht von der Firma best&auml;tigter) Bewertung bei rund <strong>2,1&nbsp;Mrd.&nbsp;$</strong>. Goodfire baut Werkzeuge, die lesbar machen, was in einem Modell w&auml;hrend der Inferenz intern passiert &mdash; etwa &bdquo;Aktivierungs-Sonden&ldquo;, kleine Detektoren, die interne Aktivierungen eines Modells auslesen (zuletzt f&uuml;r Sicherheits-Monitore auf Kimi&nbsp;K3.1&nbsp;Pro). Es ist die dritte gro&szlig;e Runde binnen anderthalb Jahren: 50&nbsp;Mio.&nbsp;$ Series&nbsp;A (Apr.&nbsp;2025), 150&nbsp;Mio.&nbsp;$ Series&nbsp;B bei 1,25&nbsp;Mrd.&nbsp;$ (Feb.&nbsp;2026), nun 200&nbsp;Mio.&nbsp;$. Das Geld soll in Team und Forschung flie&szlig;en, &uuml;ber Frontier-Labs <em>und</em> das offene &Ouml;kosystem hinweg.</p>
+        <p>Dass ausgerechnet die <em>Interpretierbarkeit</em> jetzt bei Milliarden-Bewertung landet, ist das vielleicht aussagekr&auml;ftigste Signal dieser ruhigen Woche. Es markiert einen Reifungsschritt: Nachdem 2026 die Risiko-Reklassifikationen und die Werkzeug-Sicherheitsl&uuml;cken Schlagzeilen machten, wird nun das <em>Verstehen</em> der Modelle zu einer eigenst&auml;ndigen, finanzierbaren Produktkategorie &mdash; nicht zu einer akademischen Nische. Die Logik ist zwingend: Je mehr unbeaufsichtigte Agenten reale Entscheidungen treffen, desto wertvoller wird jede Technik, die ihr Innenleben pr&uuml;fbar macht. Sicherheit wandert damit von der Compliance-Pflicht zum investierbaren Gut &mdash; und das ist eine gesunde Entwicklung in einem Markt, der lange vor allem F&auml;higkeit bepreiste.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://fortune.com/press-releases/goodfire-raises-200m-series-c-ai-interpretability-2026-12-15/" target="_blank" rel="noreferrer">Fortune (PR) &mdash; Goodfire sammelt 200&nbsp;Mio.&nbsp;$ Series&nbsp;C f&uuml;r KI-Interpretierbarkeit (15.12.2026)</a><a href="https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/" target="_blank" rel="noreferrer">SiliconANGLE &mdash; Goodfire erh&auml;lt 200&nbsp;Mio.&nbsp;$, um Modell-Verhalten verst&auml;ndlich zu machen (15.12.2026)</a><a href="https://citybiz.co/article/948991/nea-leads-200m-series-c-for-ai-interpretability-research-firm-goodfire" target="_blank" rel="noreferrer">citybiz &mdash; NEA f&uuml;hrt 200-Mio.-Series-C f&uuml;r Goodfire an (Dez.&nbsp;2026)</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          F&uuml;r uns wird Interpretierbarkeit vom Forschungsthema zum Einkaufsargument. Je mehr unbeaufsichtigte Agenten wir f&uuml;r Kunden betreiben, desto wichtiger werden Techniken, die zeigen, <em>warum</em> ein Modell so entschieden hat &mdash; f&uuml;r Fehlersuche, f&uuml;r Audits, f&uuml;r regulatorische Nachweise. Wer solche Monitore fr&uuml;h in seine Betriebsschicht einzieht, verkauft nicht nur einen Agenten, sondern einen <em>pr&uuml;fbaren</em> Agenten. Das ist in regulierten Branchen (Finanz, Gesundheit, &ouml;ffentlicher Sektor) der Unterschied zwischen Pilot und Produktivbetrieb.
+        </blockquote>
+      </section>
+
+      <section>
+        <h3><span class="num">04</span>Kostenkurve und DACH-Befund: billigere Modelle, aber der Engpass bleibt die Integration</h3>
+        <p>Der &uuml;bergeordnete Trend der Vorwochen l&auml;uft leise weiter: Am <strong>22.&nbsp;Dezember</strong> tauchte das Modell <strong>dfs-flash1</strong> des Anbieters <strong>depthfirst</strong> in den Tracking-Diensten auf &mdash; ein Reasoning-Modell mit <strong>763&nbsp;Mrd. Parametern, aber nur ~16&nbsp;Mrd. aktiv</strong> pro Inferenz, 1-Mio.-Token-Kontext, Text- und Bild-Input. Die Mixture-of-Experts-Bauart dr&uuml;ckt die Betriebskosten, ohne die Modellgr&ouml;&szlig;e zu opfern (die Gewichte selbst sind nicht offen). Das reiht sich nahtlos in die Billig-Challenger-Welle der Vortage ein: Der Grenzpreis eines Tokens f&auml;llt weiter. Zugleich zeigt die Studienlage zum Jahresende, dass dieser Preisverfall das eigentliche Problem im DACH-Raum nicht l&ouml;st. Laut <strong>McKinsey</strong>s &bdquo;State of AI 2026&ldquo; f&uuml;hren weiterhin nur rund <strong>37&nbsp;%</strong> der Unternehmen einen positiven EBIT-Effekt auf ihre KI zur&uuml;ck &mdash; praktisch unver&auml;ndert zu 2025; nur etwa 6&nbsp;% gelten als &bdquo;AI&nbsp;High&nbsp;Performer&ldquo;, und rund <strong>93&nbsp;%</strong> der Befragten &uuml;berziehen ihre KI-Budgets.</p>
+        <p>Die beiden Befunde geh&ouml;ren zusammen. Wenn der Token billiger wird, verschiebt sich der Kostenschwerpunkt eines KI-Projekts endg&uuml;ltig weg von der Inferenz &mdash; hin zu Integration, Daten, Prozessen und Governance. Genau dort h&auml;ngt der deutschsprachige Markt fest: Einf&uuml;hrung ist eine Beschaffungsentscheidung, Transformation eine Ver&auml;nderung des Betriebsmodells. Letztere scheitert selten am Modell und fast immer an den Stellen, an denen Umsetzungspartner ihr Geld verdienen. Die billiger werdenden Modelle sind f&uuml;r einen fokussierten Dienstleister also keine Bedrohung, sondern R&uuml;ckenwind: Sie verschieben den Wert aus der Lizenz in die Umsetzung.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://artificialanalysis.ai/models/dfs-flash1" target="_blank" rel="noreferrer">Artificial Analysis &mdash; dfs-flash1: 763B/16B aktiv, 1M Kontext, proprietär (Rel. 22.12.2026)</a><a href="https://www.computerwoche.de/article/4225878/ki-agenten-viel-aufwand-noch-wenig-ertrag.html" target="_blank" rel="noreferrer">ComputerWoche &mdash; McKinsey: nur ~37&nbsp;% sehen EBIT-Effekt, 93&nbsp;% &uuml;berziehen Budgets (Dez.&nbsp;2026)</a><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noreferrer">McKinsey &mdash; The State of AI in 2026: On the Road to ROI</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          F&uuml;r uns ist der Pilotlabor-Stau nicht das Problem, sondern der adressierbare Markt. Fallende Token-Preise verschlanken die eine Kostenposition, die wir ohnehin nicht besetzen (die Inferenz), und machen die relativ gesehen teurer, die wir besetzen (Integration, Governance, Betrieb). Konkret: Modellstufen nach Schwierigkeit routen, aber den Verkaufswert nicht im &bdquo;billigsten Modell&ldquo; suchen, sondern im Weg vom Piloten in den auditierbaren Produktivbetrieb. Genau diesen Weg bepreisen die Studien &mdash; und die Mehrheit findet ihn allein nicht.
+        </blockquote>
+      </section>
+
+      <div class="briefing-end">
+        <strong>Was als N&auml;chstes zu beobachten ist:</strong> Bei <strong>micro1/OpenHands</strong> z&auml;hlt, ob der angek&uuml;ndigte &bdquo;nichts &auml;ndert sich f&uuml;r Open-Source-Nutzer&ldquo;-Kurs den Vollzug &uuml;berlebt &mdash; Lizenz, Governance und Roadmap des Projekts sind der harte Test. Bei <strong>Physical Intelligence</strong> fehlt noch die offizielle Firmen-Best&auml;tigung von Runde und Bewertung; erst dann sind die 20,6&nbsp;Mrd.&nbsp;$ mehr als eine Quellenangabe. Bei <strong>dfs-flash1</strong> ist offen, ob je offene Gewichte oder echte API-Provider folgen &mdash; ohne die bleibt es eine Tracking-Zeile. Und im DACH-Raum ist der n&auml;chste Beleg die Januar-Welle der Jahres-Ausblicke: ob die Studien 2027 endlich Transformations- statt Einf&uuml;hrungs-Quoten ausweisen. Claude&nbsp;Code steht unver&auml;ndert bei <code>v2.1.358</code>.
+      </div>
+
+    </div>
+  </article>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ════════════════════ BREAKING NEWS ═══════════════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <section>
+    <div class="section-head">
+      <h2>⚡ Breaking News</h2>
+      <div class="rule"></div>
+      <div class="hint">LLM-Score 1–10 · Dezember 2026</div>
+    </div>
+
+    <div class="grid cols-3">
+
+      <article class="card news-card hot">
+        <div class="row">
+          <span class="pill hot">M&amp;A</span>
+          <span class="score">Score <b>7</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">micro1 kauft OpenHands &mdash; die offene Agentenplattform wechselt den Eigent&uuml;mer</h3>
+        <p>Das Eval-Startup <strong>micro1</strong> &uuml;bernimmt die Open-Source-Coding-Agenten-Plattform <strong>OpenHands</strong> f&uuml;r <strong>&uuml;ber 100&nbsp;Mio.&nbsp;$</strong> (inkl. Retention). Gr&uuml;nder <strong>Brennan</strong> und <strong>Neubig</strong> wechseln mit ~25 Leuten; OpenHands wird mit micro1s Eval-Produkt <strong>Cortex</strong> zu einem Ausrollen-Bewerten-Kreislauf verschmolzen. Kein Abschlussdatum &mdash; angek&uuml;ndigte Vereinbarung, nicht vollzogen.</p>
+        <div class="news-meta">
+          <span>&#128197; 21.12.2026</span><span>&middot;</span><span>&#127970; micro1 / OpenHands</span><span>&middot;</span>
+          <a href="https://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands" target="_blank" rel="noreferrer">businesswire.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card hot">
+        <div class="row">
+          <span class="pill hot">M&amp;A</span>
+          <span class="score">Score <b>8</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Physical Intelligence: ~1,5&nbsp;Mrd.&nbsp;$ bei 20,6&nbsp;Mrd.&nbsp;$ &mdash; Roboter-Modell &pi;1</h3>
+        <p>Berichten zufolge sammelt <strong>Physical Intelligence</strong> rund <strong>1,5&nbsp;Mrd.&nbsp;$</strong> bei ~<strong>20,6&nbsp;Mrd.&nbsp;$</strong> Bewertung (Avenir, Lux) und zeigt das Steuerungsmodell <strong>&pi;1</strong> (Kern ~8&nbsp;Mrd. Parameter). Bewertung in gut einem Jahr vervierfacht. Caveat: Quellen berufen sich auf Insider, offizielle Firmen-Best&auml;tigung stand aus.</p>
+        <div class="news-meta">
+          <span>&#128197; 16.12.2026</span><span>&middot;</span><span>&#127970; Physical Intelligence</span><span>&middot;</span>
+          <a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/" target="_blank" rel="noreferrer">siliconangle.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card warn">
+        <div class="row">
+          <span class="pill warn">Forschung</span>
+          <span class="score">Score <b>7</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Goodfire: 200&nbsp;Mio.&nbsp;$ Series&nbsp;C f&uuml;r Interpretierbarkeit</h3>
+        <p><strong>Goodfire</strong> schloss eine <strong>200-Mio.-$-Series-C</strong> (NEA) ab, laut Semafor bei ~<strong>2,1&nbsp;Mrd.&nbsp;$</strong> Bewertung. Die Firma baut Werkzeuge, die das Innenleben von Modellen w&auml;hrend der Inferenz lesbar machen (Aktivierungs-Sonden). Dritte gro&szlig;e Runde in 1,5&nbsp;Jahren &mdash; Sicherheit/Interpretierbarkeit wird zur finanzierbaren Produktkategorie.</p>
+        <div class="news-meta">
+          <span>&#128197; 15.12.2026</span><span>&middot;</span><span>&#127970; Goodfire</span><span>&middot;</span>
+          <a href="https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/" target="_blank" rel="noreferrer">siliconangle.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Major Release</span>
+          <span class="score">Score <b>6</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">depthfirst dfs-flash1: 763B Parameter, nur ~16B aktiv</h3>
+        <p>In den Tracking-Diensten tauchte <strong>dfs-flash1</strong> des Anbieters <strong>depthfirst</strong> auf: Reasoning-Modell mit <strong>763&nbsp;Mrd. Parametern, nur ~16&nbsp;Mrd. aktiv</strong> pro Inferenz, <strong>1M Kontext</strong>, Text-/Bild-Input. Mixture-of-Experts dr&uuml;ckt die Betriebskosten. Gewichte proprietär, noch keine API-Provider &mdash; der Druck auf die Kostenkurve h&auml;lt an.</p>
+        <div class="news-meta">
+          <span>&#128197; 22.12.2026</span><span>&middot;</span><span>&#127970; depthfirst</span><span>&middot;</span>
+          <a href="https://artificialanalysis.ai/models/dfs-flash1" target="_blank" rel="noreferrer">artificialanalysis.ai</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Marktdaten</span>
+          <span class="score">Score <b>6</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">DACH-Befund: nur ~37&nbsp;% sehen EBIT-Effekt, 93&nbsp;% &uuml;berziehen Budgets</h3>
+        <p>Laut <strong>McKinsey</strong> &bdquo;State of AI 2026&ldquo; (via ComputerWoche) f&uuml;hren weiterhin nur rund <strong>37&nbsp;%</strong> der Unternehmen positive EBIT-Effekte auf KI zur&uuml;ck &mdash; unver&auml;ndert zu 2025. Nur ~<strong>6&nbsp;%</strong> gelten als &bdquo;AI High Performer&ldquo;, rund <strong>93&nbsp;%</strong> &uuml;berziehen ihre KI-Budgets. Einf&uuml;hrung ist eben nicht Transformation.</p>
+        <div class="news-meta">
+          <span>&#128197; Dez. 2026</span><span>&middot;</span><span>&#127970; McKinsey</span><span>&middot;</span>
+          <a href="https://www.computerwoche.de/article/4225878/ki-agenten-viel-aufwand-noch-wenig-ertrag.html" target="_blank" rel="noreferrer">computerwoche.de</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ═══════════════ QUELLEN (Gerüst, JS füllt) ═══════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <section id="quellen">
+    <div class="section-head">
+      <h2>📎 Quellen dieses Briefings</h2>
+      <div class="rule"></div>
+      <div class="hint">aus Briefing-Abschnitten und Breaking News</div>
+    </div>
+    <div class="card src-index"><ol id="src-index-list"><li>Quellen stehen direkt unter jedem Abschnitt und auf jeder Karte.</li></ol></div>
+  </section>
+
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <!-- ═════════════════════ CLAUDE CODE ═══════════════════════ -->
+  <!-- ═════════════════════════════════════════════════════════ -->
+  <section>
+    <div class="section-head">
+      <h2>🛠 Claude Code · Releases &amp; Watch</h2>
+      <div class="rule"></div>
+      <div class="hint">Quelle: anthropics/claude-code · GitHub Releases</div>
+    </div>
+
+    <div class="grid cc-grid">
+
+      <article class="card">
+        <h3>Letzte Releases</h3>
+        <p>Aktuelle Version ist <code>v2.1.358</code> (24.12.) &mdash; ein kleiner, gezielter Release: Unter <strong>Windows</strong> pr&uuml;ft der Auto-Modus jetzt auch ein in der Git-Bash direkt getipptes <code>rm</code>, dessen Ziel nicht ausgeschrieben ist (etwa <code>cd out &amp;&amp; rm -rf *</code>), statt nachzufragen oder zu verweigern. Davor waren <code>v2.1.357</code> (23.12.), <code>v2.1.356</code> (22.12.) und <code>v2.1.355</code> (22.12.) jeweils reine Bugfix- und Stabilit&auml;ts-Releases (&bdquo;bug fixes and reliability improvements&ldquo;). Mehrere stille Wartungs-Releases in Folge nach dem eigentlichen Highlight der Woche: <code>v2.1.354</code> (21.12.) brachte die Modell-Nachricht: <strong>Claude Opus&nbsp;5.6 (<code>claude-opus-5-6</code>, 1M Kontext, 4/20&nbsp;$/Mtok) und Sonnet&nbsp;5.6 (<code>claude-sonnet-5-6</code>, 2/10&nbsp;$/Mtok) werden auf den meisten Pl&auml;nen und Providern zum neuen Default</strong> &mdash; gespeicherte 5.5-Picks wandern automatisch mit (Enterprise erst nach Admin-Freigabe), Modell-IDs in den Settings bleiben, zur&uuml;ck geht es mit <code>/model claude-opus-5-5</code>. Fein-Mechanik, die f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen z&auml;hlt: der <strong>Effort startet auf <em>medium</em></strong> (eine f&uuml;r 5.5 gesetzte Stufe/Auto-Compact-Window wird nicht &uuml;bernommen), auf <strong>Enterprise</strong> sind beide zun&auml;chst aus (Default bleibt Opus&nbsp;5.5), auf <strong>Bedrock&nbsp;Mantle</strong> noch nicht verf&uuml;gbar, und der <strong>neue Default-Opus verlangt Data-Retention</strong>, sofern die Org nicht f&uuml;r Zero-Data-Retention best&auml;tigt ist &mdash; wer auf 5.5 bleiben will, pinnt <code>ANTHROPIC_DEFAULT_OPUS_MODEL</code>. <strong>Lehre f&uuml;r diesen Daily-Run: Modell-IDs in Produktion explizit pinnen</strong>, sonst verschiebt ein stiller Default-Sprung Kosten und Verhalten &uuml;ber Nacht. Davor machte <code>v2.1.353</code> (18.12.) <strong>Skills aus MCP-Servern allgemein verf&uuml;gbar</strong> (GA, zuvor Beta), erg&auml;nzt <strong><code>earlier_results</code> in <code>claude -p --output-format json</code></strong> (die Antworten fr&uuml;herer Turns, wenn Background-Arbeit einen weiteren Turn startet &mdash; f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen direkt relevant) und die Taste <strong><code>ctrl+x d</code></strong>, mit der sich eine blockierte Seite oder ein blockierter Befehl ablehnen und zum n&auml;chsten Prompt &uuml;berspringen l&auml;sst. Davor brachte <code>v2.1.352</code> (17.12.) <strong><code>/code-review --stack</code></strong> (Review eines Branches samt der darauf gestapelten Branches in einem Lauf, Funde nach Branch gruppiert; mit <code>--comment</code> geht jeder Fund an den PR seines Branches), <strong>Deny-/Ask-Regeln in Settings-Dateien f&uuml;r <em>einen</em> Parameter eines MCP-Tools</strong> (z.&nbsp;B. <code>mcp__github__create_pull_request(repo:acme*)</code>) und das Managed-Setting <code>pluginRedirects</code>. Davor war <code>v2.1.351</code> (16.12.) &mdash; zusammen mit <code>v2.1.350</code> (16.12.) ein reiner Bugfix- und Stabilit&auml;ts-Release. Davor brachte <code>v2.1.349</code> (16.12.) zwei sichtbare Neuerungen (vor allem f&uuml;r interaktive, bezahlte Pl&auml;ne): das <strong>Abonnieren von Events aus MCP-Servern</strong> (Opt-in-Beta auf Pro/Max/Ultra) und das eingebaute Plugin <strong>Claude Platform</strong>, das beim Bauen die Claude-API-Docs durchsucht (in <code>/plugin</code> abschaltbar). Davor war <code>v2.1.348</code> (15.12.) f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen direkt relevant: neu ist <code>CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</code> &mdash; damit <strong>stellt <code>claude -p</code> eine besch&auml;digte <code>~/.claude.json</code> aus dem j&uuml;ngsten guten Backup wieder her, statt zu beenden</strong>; dazu eine <strong>stderr-Warnung, wenn <code>claude -p</code> weiterl&auml;uft, obwohl ein Managed-Hook nicht ausf&uuml;hrbar war, abbrach oder ung&uuml;ltiges JSON lieferte</strong>, <code>attachments</code> im Input der <code>UserPromptSubmit</code>-Hooks (mitgesendete Bilder/Dokumente samt Dateipfad), Tasten zum Markieren von Text und &Ouml;ffnen von Links im Vollbild (<code>Shift+Left</code>, <code>Ctrl+]</code>) und ein Windows-Check gegen ein direkt getipptes <code>rm</code> des Home-Ordners &mdash; sowie zwei Fixes f&uuml;r <strong>Regressionen aus 2.1.347</strong> (HTTP-MCP-Server verloren nach kurzem Netzausfall ihre Tools; jede Nachricht scheiterte an Gateways/Cloud-Proxys, die einen neuen Beta-Header mit 403 ablehnten). Davor brachte <code>v2.1.347</code> (14.12.) <code>/eval-builder</code> (Beta auf bezahlten Claude-Pl&auml;nen), um <code>/code-review</code> an eigenen vergangenen Pull-Requests zu testen und zu pr&uuml;fen, ob eine <code>REVIEW.md</code>-&Auml;nderung das Ergebnis verbessert, sowie einen <strong>Freigabe-Prompt f&uuml;r eine vom Auto-Modus blockierte Aktion</strong>, der erscheint, wenn Claude ohne sie stoppt (im Terminal: <code>ctrl+x y</code> = immer erlauben, <code>ctrl+x o</code> = einmal) &mdash; plus einen entsprechenden Prompt in VS&nbsp;Code. Davor brachte <code>v2.1.346</code> (11.12.) <code>sandbox.allowNewRepositories</code> f&uuml;r macOS (sandboxed Befehle d&uuml;rfen damit git-Repos im Projekt klonen oder anlegen), eine <strong>Warnung bei <code>claude plugin uninstall</code> und <code>/plugin</code></strong>, wenn gespeicherte Plugin-Optionen oder -Secrets eventuell nicht gel&ouml;scht wurden (samt Hinweis, was zu tun ist), und <code>OTEL_LOG_SYSTEM_PROMPTS</code>, das benutzerdefinierte und angeh&auml;ngte System-Prompts in die OpenTelemetry-Logs schreibt. Davor brachte <code>v2.1.345</code> (10.12.) den <strong>Workflow-Resume</strong> (<code>p</code> in <code>/workflows</code> setzt fehlgeschlagene oder gestoppte Workflows fort &mdash; bereits fertige Agenten laufen nicht erneut), <strong>Shift-Klick zur Textauswahl</strong> im Vollbild (ohne Ziehen) und einen Hinweis f&uuml;r Abonnenten, dass der <strong>Fast-Mode aus dem Nutzungs-Guthaben zieht</strong>. Davor brachte <code>v2.1.341</code> (09.12.) <code>customHeadersHelper</code> &mdash; eine Einstellung f&uuml;r einen Befehl, der Modell-Anfragen HTTP-Header hinzuf&uuml;gt (f&uuml;r Gateways, die ein kurzlebiges Token brauchen) &mdash; und behebt, dass Sessions f&auml;lschlich im Auto-Modus starteten, wenn <code>"defaultMode": "default"</code> auf oberster Ebene der Managed- oder User-Settings stand. Davor war <code>v2.1.340</code> (08.12.) ein Admin- und Stabilit&auml;ts-Release mit mehreren f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen zentralen Fixes: <code>claude -p</code> <strong>warnt jetzt, wenn es sein Transcript nicht speichern kann</strong>; der <strong>H&auml;nger, wenn git nicht antwortet</strong> (beim Beenden, Fortsetzen oder im Worktree), ist behoben; <strong>nach einem Kill mitten in der Antwort fehlen keine Nachrichten mehr</strong> in der fortgesetzten Konversation; und der <strong>Auto-Modus verweigert nicht mehr viele Aktionen, die einer deiner Hooks ge&auml;ndert hat</strong>. F&uuml;r verwaltete Orgs kommen <code>lockedEffortLevel</code> in den Managed Settings, Google-Sign-in im <code>/login</code> f&uuml;r Vertex-Orgs, Gateway-<code>managed.require_loaded_settings</code> (weist Anfragen ab, deren Claude Code die Org-Settings nicht geladen hat) samt IP/User-Agent in den Audit-Events und eine Warnung zu vier Claude-Desktop-Settings, die am 17.&nbsp;Dezember auslaufen, hinzu; dazu ein Fix f&uuml;r abst&uuml;rzende Intel-x64-Linux-Container auf Apple-Silicon-Macs. Davor war <code>v2.1.339</code> (07.12.) ein riesiger Stabilit&auml;ts-Sweep mit mehreren f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen zentralen Fixes: <strong>Worktrees werden nicht mehr gel&ouml;scht</strong>, obwohl gerade Arbeit darin gesichert wurde, ein Workflow darin lief oder die Session darin gestartet wurde; die <strong>erste Nachricht nach Pause/Resume</strong> wird nicht mehr doppelt gesendet und doppelt auf die Nutzung gez&auml;hlt; <strong>wiederkehrende geplante Tasks</strong> &uuml;berspringen nach Resume/Neustart keinen Lauf mehr und feuern nicht mehr zus&auml;tzlich bei <code>*/11</code>- und <code>*/55</code>-Schedules; Konversationen gehen auf <strong>verschl&uuml;sselten Linux-Home-Verzeichnissen</strong> mit langem Projektpfad nicht mehr verloren; Subagenten w&auml;hlen seltener ungefragt ein teureres Modell, und der Speicherverbrauch in Ordnern mit sehr vielen Dateien (Home-Verzeichnis) sinkt. Dazu: <strong>Haiku&nbsp;5.5</strong> in <code>/model</code> auf Bedrock/Vertex/Foundry, eine Warnung, dass der eingebaute Safety-Check des Auto-Modus ausl&auml;uft (serverseitig ersetzt), numerische Env-Variablen verlieren ihre Einheit nicht mehr (<code>64k</code> = 64000, <code>60s</code>-Dauern werden ignoriert statt als 60 gelesen), <code>~</code> wird auch in <code>--settings=~/...</code>-Flags expandiert &mdash; und der 2.1.337-Fix f&uuml;r wiederholt abgelehnte Cloud-Anfragen am Usage-Limit wurde <em>zur&uuml;ckgenommen</em> (er konnte Claude nach &bdquo;Stop&ldquo; erneut starten lassen). Davor war <code>v2.1.337</code> (04.12.) einer der gr&ouml;&szlig;ten Bugfix-Sweeps seit Wochen &mdash; und f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen genau an der richtigen Stelle: <code>claude -p</code> und SDK-L&auml;ufe beenden jetzt mit <strong><code>is_error: true</code> und Exit&nbsp;1</strong>, wenn der Auto-Modus eine Aktion <em>nicht pr&uuml;fen</em> konnte (Opt-out via <code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code>) &mdash; ein weiterer stiller Falsch-Erfolg ist damit zu; dazu behoben: <code>--model default</code> scheiterte auf Amazon&nbsp;Bedrock (Mantle) in Headless-L&auml;ufen, wenn das neueste Opus-Modell nicht aktiviert war, der <strong>Git-Branch/Status ging nach Kompaktierung</strong> in Ordnern mit langsamem <code>git status</code> verloren, Background-Sessions wurden mit &bdquo;Session not responding&ldquo; neu gestartet, obwohl sie nur langsam starteten, Cloud-Sessions an einem Usage-Limit schickten pro Benachrichtigung eine abgelehnte Anfrage, und die <strong>Regression aus 2.1.333</strong> (Start scheiterte bei altem Tool-Namen oder blo&szlig;em <code>*</code> in <code>--allowedTools</code>/<code>--tools</code>) ist gefixt; der Speicherverbrauch von <code>claude -p</code> sinkt. Davor war <code>v2.1.336</code> (03.12.) vor allem ein riesiger Stabilit&auml;ts- und Enterprise-Sweep: Hooks &amp; Statuszeile aus Anthropics <strong>Enterprise Admin Console</strong>, Base-URL-Unterst&uuml;tzung f&uuml;r Bedrock/Mantle/Vertex/Foundry in verwalteten Orgs &mdash; und f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen zwei gezielte Stellschrauben: <code>CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS</code> (beendet die Wartezeit eines Subagenten an manchen Usage-Limits, statt bis zum Reset zu schlafen) und <code>BASH_DEFAULT_BACKGROUND_TIMEOUT_MS</code>. Behoben u.&nbsp;a.: ein h&auml;ngendes <code>claude -p</code> beim Beenden, wenn eine Plugin-npm-Registry blockt, ein bis zu 10&nbsp;min h&auml;ngender Worktree-Exit bei langsamem git, ein One-shot-<code>-p</code>, das innerhalb einer Desktop-/Cloud-/Remote-Session auf einen Background-Status-Request wartete, und eine <strong>Regression aus 2.1.335</strong> (Session antwortet ohne Fehler nicht mehr). Davor brachte <code>v2.1.335</code> (03.12.) <code>claude mcp add --web</code> (f&uuml;gt einen Remote-MCP-Server vom Terminal aus als claude.ai-Connector hinzu, auf bezahlten Pl&auml;nen) und <strong>Tab-Vervollst&auml;ndigung f&uuml;r die Argumente von <code>/model</code>, <code>/effort</code>, <code>/mcp</code>, <code>/advisor</code>, <code>/tui</code> und <code>/color</code></strong> (in diesen sowie den <code>/plugin</code>- und <code>/config</code>-Men&uuml;s f&uuml;hrt Enter die markierte Auswahl aus). Davor brachte <code>v2.1.334</code> (01.12.) eine <strong>Suchbox in <code>/model</code></strong> (ab 25+ Modellen, matcht Namen und Modell-IDs), <strong>folder-level <code>REVIEW.md</code></strong> in <code>/code-review</code> (lokale Reviews folgen auch REVIEW.md-Dateien oberhalb einer Änderung), eine <strong>Auto-Compact-Window-Zeile</strong> in <code>/config</code> sowie neue Cache-/Long-Prompt-Preise in <code>modelPricing</code>. Für unbeaufsichtigte Läufe wie diesen zählen vor allem die Fixes: Anfragen mit <strong>abgeschaltetem Thinking</strong> scheitern auf Modellen, die das nicht erlauben, nicht mehr — Claude sendet ohne die Einstellung erneut; mTLS-Sessions wechseln nach einem einzelnen temporären 400er-Zertifikatsfehler nicht mehr auf abgelaufene Zertifikatsdateien; und mehrere <strong>Worktree-Fehler</strong> (falscher Startbranch nach Repo-Wechsel, verlorener unpushed-Commit beim Fortsetzen) sind behoben; dazu prüft <code>claude gateway --check config</code> eine Config ohne Start. Davor war <code>v2.1.333</code> (30.11.) für unbeaufsichtigte Läufe wie diesen besonders wichtig: <code>claude -p</code> verliert auf macOS/Linux nicht mehr das <strong>Ende der gepipten Ausgabe</strong> (wartet bis zu 30 s und warnt, falls etwas ungelesen bleibt), der erste Prompt bzw. <code>-p</code> hängt bei <strong>langsamem <code>git status</code></strong> nicht mehr bis zu 10 min (macht nach 30 s weiter), große Datei- und MCP-Reads, <code>@</code>-Mentions und <code>/context</code> hängen nicht mehr endlos, und der <strong>Background-Fallback auf ein nicht verfügbares Modell</strong> nach <code>--model default</code> ist behoben. Dazu kommen <strong>REVIEW.md-Support in <code>/code-review</code></strong> (lokale Reviews folgen der REVIEW.md im Default-Branch), die Möglichkeit, <strong>einen einzelnen Workflow-Agenten zu stoppen</strong>, während die übrigen weiterlaufen, ein <code>spend_limit_reached</code>-Fehlercode im Gateway-429 und ein breiter Ausbau der Mod-/Plugin-API. Davor brachte <code>v2.1.332</code> (25.11.) <strong>Skills aus MCP-Servern</strong> (Beta): Sie erscheinen im <code>/</code>-Menü als <code>server:skill</code>, andere Skills behalten ihren Namen. Dazu kommt der Hook-Event <code>PreSkillShellCommand</code>, der die <strong>Inline-Shell-Befehle eines Skills oder Commands beim Laden ablehnen</strong> kann (auf 2.1.331 und älter öffnet eine Settings-Datei, die ihn nennt, beim Start einen Dialog) — ein Sicherheits-Baustein, der für unbeaufsichtigte Läufe wie diesen zählt; sowie „Always deliver" im Prompt für zurückgehaltene Nachrichten anderer Sessions. Davor erweiterte <code>v2.1.331</code> (23.11.) die Enterprise- und Gateway-Linie: <strong>Code Mode</strong> läuft jetzt auch in Terminal-Sessions auf <strong>Amazon Bedrock</strong>, Google Clouds Agent Platform, Microsoft Foundry und der Claude Platform auf AWS; die Claude-Apps-Gateway liest mit <code>oidc.groups_jsonpath</code> Gruppen aus verschachtelten OIDC-Claims (ein kleiner JSONPath-Teil nach RFC 9535); und <code>claude doctor</code> bekommt einen <strong>API-Connectivity-Abschnitt</strong>, der meldet, ob die API erreichbar ist — für unbeaufsichtigte Läufe wie diesen ein nützlicher Preflight. Davor war <code>v2.1.330</code> (20.11.) ein breiter Stabilitäts- und Governance-Release: Neu sind die <strong>Anmeldung an Organisationen aus Anthropics Enterprise Admin Console</strong> (Claude Code übernimmt nach <code>claude auth login</code> die Org-Settings und deren Cloud-Provider/Gateway), der eingebaute Mod <strong>easel</strong> (zeichnet auf Wunsch Charts, in <code>/config</code> abschaltbar) und zahlreiche <code>--start-dir</code>/Metrics-Optionen für Self-hosted-Runner. Für unbeaufsichtigte Läufe wie diesen zählen zwei Fixes besonders: <code>claude -p</code> beendet jetzt mit <strong>Exit 1 statt stiller 0</strong>, wenn der Output auf eine volle Platte läuft, und ein auf Bedrock <strong>gepinntes Opus-Modell wird nicht mehr ignoriert</strong> (kein stiller Fallback auf ein nicht verfügbares Default-Modell mehr). Dazu behoben: Einfrieren nach dem Kompaktieren langer Konversationen, hängende/leere <strong>WebFetch</strong>-Aufrufe, <code>ExitWorktree</code>, das das Worktree einer anderen laufenden Session löschte, und verlorene User-Settings bei gleichzeitigem Speichern. <strong>Geändert</strong>: wiederkehrende Tasks und <code>/loop</code> laufen jetzt bis zu <strong>30 statt 7 Tage</strong>, solange die Session lebt; mehr <code>rm</code>-Befehle Richtung Root/Home/Arbeitsordner fragen nach (wo niemand antworten kann, werden sie verweigert); und der automatische <code>max_tokens</code>-Retry aus 2.1.329 ist <strong>wieder da</strong>. Davor ergänzte <code>v2.1.329</code> (19.11.) eine <strong>Trust-Dialog-Warnung</strong>, die anzeigt, wo die Hooks eines Ordners deklariert sind, eine <strong>Warnung in Claude Desktop und anderen nicht-interaktiven Hosts</strong>, wenn Hooks aus Managed Settings nicht laden, und nimmt <strong>geplante Tasks, <code>/loop</code>-Wakeups, das Ziel und Forks dieser Session in <code>/tasks</code></strong> auf (<code>x</code> stoppt einen nach Rückfrage) — dazu eine „Server message"-Zeile. Davor brachte <code>v2.1.328</code> (19.11.) den <strong>Auto-Modus für Claude Opus 4.6 und Sonnet 4.6</strong> auf Amazon Bedrock, Google Clouds Agent Platform, Microsoft Foundry und das Claude-Apps-Gateway — interaktive Sessions ohne gesetzten Permission-Modus starten jetzt darin — sowie <code>onFailure: "block"</code> für <code>mcp_tool</code>-Hooks (wie schon für Command- und HTTP-Hooks). Davor ergänzte <code>v2.1.327</code> (17.11.) eine <strong>Bestätigung, bevor <code>/install-github-app</code></strong> ein Repository verändert, <code>claude mcp add-json &lt;name&gt; -</code> zum Einlesen der Server-JSON aus stdin (hält Tokens von der Kommandozeile fern; nicht innerhalb einer Session), einen Hinweis, wenn sich ältere Nachrichten einer fortgesetzten Session nicht laden lassen, und eine Liste in <code>/status</code> defekter Agent-, Skill-, Command- und Output-Style-Dateien, Keybinding-Fehler, einer nicht verfügbaren Sandbox, ignorierter Permission-Settings und Hook-Matcher. Davor schaltet <code>v2.1.326</code> (16.11.) <strong>Code Mode</strong> automatisch ein, wenn <strong>Agent-Teams</strong> aktiv sind — Sessions mit eingeschalteten Teams starten jetzt im Code Mode —, warnt beim Start, wenn ein <code>--allowedTools</code>-, <code>--disallowedTools</code>- oder <code>--tools</code>-Wert einen Eintrag enthält, der nicht wie eine vollständige Regel aussieht, und erklärt in einer neuen Meldung, warum MCP-Server nicht mehr geladen werden, sobald ein Administrator Managed Settings setzt. Davor schloss <code>v2.1.325</code> (13.11.) eine <strong>Sicherheitslücke im zstd-Decoding</strong> komprimierter Responses, ergänzte einen Spinner-Hinweis in VS Code zum erneuten Ausführen einer Notebook-Zelle (sobald Claude ein Jupyter-Notebook gelesen oder editiert hat) und eine Zusatzzeile unter der Org-Fehlermeldung. Davor führte <code>v2.1.323</code> (12.11.) <strong>Code Mode</strong> ein — ein experimentelles Opt-in, in dem Claude <strong>JavaScript schreibt, um seine Tools aufzurufen</strong> (org-weit abschaltbar); dazu kommen <code>engines["claude-code"]</code> in <code>plugin.json</code> (Plugins außerhalb ihres angegebenen Versionsbereichs werden nicht installiert/geladen), Type-Checking der TypeScript-Hooks eines Plugins in <code>claude plugin validate</code> und <code>CLAUDE_CODE_AUTO_MODE_MODEL</code> in Managed-Settings für Claude-Desktop-Sessions auf Drittanbietern. Davor ergänzte <code>v2.1.322</code> (10.11.) den <strong>Fast-Mode auf Vertex</strong> (global, us, eu — mit Fallback auf Standard-Tempo, falls Vertex ihn verweigert). Das Highlight der Vorwoche steht in <code>v2.1.321</code> (09.11.): Claude Code führt <strong>Claude Fable 5.2</strong> (<code>claude-fable-5-2</code>) als neues <strong>Default-Fable-Modell</strong> ein — 1M Kontext, <strong>8/40 $ pro Mio. Token</strong>, 0,20 $/Mtok Cache-Reads; dazu kommt <code>--settings &lt;file&gt;</code> für <code>claude remote-control</code> (wendet eine Settings-Datei auf jede gestartete Session an) und ein Fix für MCP-OAuth-Requests. Das erklärt, warum die 5.2-Generation unmittelbar im Werkzeug verfügbar war. Davor war <code>v2.1.319</code> (06.11.) das für unbeaufsichtigte Läufe wie diesen wichtigste Release: <code>claude -p</code> im Auto-Modus <strong>beendet jetzt mit Exit 1 statt 0</strong>, wenn Aktionen mangels Safety-Check verweigert wurden (Text- und JSON-Output) — ein stiller Falsch-Erfolg ist damit behoben. Dazu <strong><code>permissions.denyInsteadOfPrompting</code></strong>, eine Auto-Modus-Umstellung ohne Klassifikator-Fallback bei abgeschalteter Telemetrie (<code>CLAUDE_CODE_AUTO_MODE_SERVER=0</code> hält ihn), MCP-Tasks im Terminal und harte <strong>Security-Fixes</strong> (Bash-Permission-Bypass via Environment-Präfix, <code>sed</code>-Check-Skip im Auto-Modus, Sandbox-Escape beim Worktree, <code>/rewind</code>-Symlink-Durchgriff). <code>v2.1.318</code> (04.11.) brachte Mod-Aktivierungs-Protokoll, <code>assume_role</code> auf <code>mantle</code>-Upstreams und eine <code>effort</code>-Option für Mods; <code>v2.1.317</code> (03.11.) ließ einen Check nachfragen, bevor ein Web-/Shell-Tool die Account-E-Mail ins Netz schickt, <code>/schedule</code> vor ungefragten Connectors warnen und <code>onFailure: "block"</code> für Agent-SDK-Hook-Callbacks blockieren; <code>v2.1.316</code> (31.10.) ergänzte <code>CLAUDE_CODE_DISABLE_ULTRATHINK</code>, pooled Group-Budgets und <code>CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP</code>. Die Linie bleibt: Modelle schnell verfügbar, dazu Governance, Sicherheit und Robustheit für genau die Oneshot- und Cron-Läufe, die dieses Briefing erzeugen.</p>
+
+        <div class="release">
+          <div class="ver">v2.1.358</div>
+          <div class="when">24.12.</div>
+          <div class="what">
+            <strong>Windows: Auto-Modus pr&uuml;ft nicht-ausgeschriebene <code>rm</code>-Ziele in der Git-Bash</strong> &mdash; ein in der Git-Bash direkt getipptes <code>rm</code>, dessen Ziel nicht ausgeschrieben ist (z.&nbsp;B. <code>cd out &amp;&amp; rm -rf *</code>), wird jetzt gepr&uuml;ft, statt nachzufragen oder zu verweigern. Aktuelle Version zum Zeitpunkt dieses Laufs.
+            <span class="badge feat">FEATURE</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.357</div>
+          <div class="when">23.12.</div>
+          <div class="what">
+            <strong>Bugfix- &amp; Stabilit&auml;ts-Release</strong> &mdash; laut Release-Notes ausschlie&szlig;lich &bdquo;bug fixes and reliability improvements&ldquo;, keine neuen Funktionen oder Flags.
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.356</div>
+          <div class="when">22.12.</div>
+          <div class="what">
+            <strong>Bugfix- &amp; Stabilit&auml;ts-Release</strong> &mdash; wie 2.1.357 reine &bdquo;bug fixes and reliability improvements&ldquo;.
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.355</div>
+          <div class="when">22.12.</div>
+          <div class="what">
+            <strong>Bugfix- &amp; Stabilit&auml;ts-Release</strong> &mdash; laut Release-Notes ausschlie&szlig;lich &bdquo;bug fixes and reliability improvements&ldquo;, keine neuen Funktionen oder Flags. Kam keine 24&nbsp;h nach dem 5.6-Release &mdash; das Tooling war vor dem Modell fertig.
+            <span class="badge fix">FIXES</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.354</div>
+          <div class="when">21.12.</div>
+          <div class="what">
+            <strong>Claude Opus&nbsp;5.6 &amp; Sonnet&nbsp;5.6 als neue Defaults</strong> &mdash; <strong>Opus&nbsp;5.6</strong> (<code>claude-opus-5-6</code>, 1M Kontext, <strong>4/20&nbsp;$/Mtok</strong>) und <strong>Sonnet&nbsp;5.6</strong> (<code>claude-sonnet-5-6</code>, 1M Kontext, <strong>2/10&nbsp;$/Mtok</strong>) werden auf den meisten Pl&auml;nen/Providern <strong>Default</strong>; gespeicherte 5.5-Picks wandern mit (Enterprise nach Admin-Freigabe), zur&uuml;ck via <code>/model claude-opus-5-5</code> &middot; <strong>Effort startet auf <em>medium</em></strong> (5.5-Stufe wird nicht &uuml;bernommen) &middot; auf Enterprise zun&auml;chst aus, auf <strong>Bedrock&nbsp;Mantle</strong> noch nicht verf&uuml;gbar &middot; <strong>Default-Opus verlangt Data-Retention</strong> ohne ZDR-Freigabe &mdash; <code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> h&auml;lt 5.5
+            <span class="badge feat">FEATURE</span>
+          </div>
+        </div>
+
+        <div class="release">
+          <div class="ver">v2.1.353</div>
+          <div class="when">18.12.</div>
+          <div class="what">
+            <strong>Skills aus MCP-Servern GA &middot; <code>earlier_results</code> in <code>-p --output-format json</code> &middot; <code>ctrl+x d</code></strong> &mdash; <strong>Skills aus MCP-Servern sind jetzt allgemein verf&uuml;gbar</strong> (zuvor Beta) &middot; neu <code>earlier_results</code> in <code>claude -p --output-format json</code>: die Antworten fr&uuml;herer Turns, wenn Background-Arbeit einen weiteren Turn startet &mdash; <strong>f&uuml;r unbeaufsichtigte L&auml;ufe wie diesen direkt relevant</strong> &middot; neue Taste <code>ctrl+x d</code>, um eine blockierte Seite oder einen blockierten Befehl abzulehnen und zum n&auml;chsten Prompt zu gehen
+            <span class="badge feat">FEATURE</span>
+          </div>
+        </div>
+
+        <p style="margin-top: 14px;">
+          <a href="https://github.com/anthropics/claude-code/releases">→ Alle Releases auf GitHub</a><br/>
+          <a href="https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md">→ Vollständiger CHANGELOG.md</a>
+        </p>
+      </article>
+
+      <article class="card src-card">
+        <h3>Watch-List</h3>
+        <p>Worauf in den nächsten Releases zu achten ist:</p>
+        <ul>
+          <li><strong>Managed-Settings über die ganze Session (v2.1.312)</strong>: Org-Policy und Managed Settings werden nicht mehr nur zu Session-Beginn geladen — für lange Oneshot-/Cron-Läufe relevant, wenn sich Policies während des Laufs ändern; Verhalten an echten Timer-Läufen beobachten.</li>
+          <li><strong>Self-hosted-Runner-Hold (v2.1.311)</strong>: <code>--hold-idle-file</code>/<code>--max-hold-min</code> halten eine Idle-Session, solange der Host noch Prozesse meldet — prüfen, ob das die bekannten Idle-Exit-Symptome im Daily-Run entschärft.</li>
+          <li><strong>Monitor-Tool (v2.1.310)</strong>: neues Tool + Plugin-Monitore zur Beobachtung laufender Agenten-Prozesse (auch auf Bedrock/Vertex/Foundry) — für unbeaufsichtigte Läufe prüfen, welche Signale es liefert und wie es sich zu <code>safety_event</code> verhält.</li>
+          <li><strong><code>safety_event</code>-Telemetrie</strong>: das OTel-Event macht gestoppte/abgefragte Tool-Aufrufe sichtbar — ideal für Audit-Trails unbeaufsichtigter Läufe; Integration in bestehende OTel-Pipelines prüfen.</li>
+          <li><strong>API-Version 2026-10-21</strong>: <code>/claude-api api-version</code> automatisiert den Umzug — Breaking Changes der neuen Version gegen Produktions-Code abgleichen.</li>
+          <li><strong>Sandbox-Härtung (v2.1.309)</strong>: Shell-Startup-Dateien laufen nicht mehr außerhalb der Sandbox, <code>denyWrite</code> greift auch über Symlinks — für isolierte Oneshot-Läufe nach dem Upgrade nachprüfen, dass nichts unbeabsichtigt blockiert. <code>allowNestedUserNamespaces</code> nur dort aktivieren, wo Chromium/podman es wirklich brauchen.</li>
+          <li><strong>Retry-Watchdog-Feintuning</strong>: die neuen Usage-Limit-Recheck-Variablen betreffen genau Oneshot/Cron — Verhalten an echten Timer-Läufen beobachten.</li>
+          <li><strong>Haiku 5.5 als Default-Haiku</strong>: <code>claude-haiku-5-5</code> (1M Kontext, 0,10 $/0,50 $) — Kosten und Verhalten in echten Sessions beobachten; Modell-IDs in Produktion explizit pinnen.</li>
+        </ul>
+        <p style="margin-top:12px"><strong>Empfohlene Watch-Quellen:</strong></p>
+        <div class="links">
+          <a href="https://github.com/anthropics/claude-code/releases.atom"><span>📡 RSS · GitHub Releases</span><span class="arrow">→</span></a>
+          <a href="https://github.com/anthropics/claude-code/commits/main.atom"><span>📡 RSS · main-Branch Commits</span><span class="arrow">→</span></a>
+          <a href="https://docs.claude.com/en/docs/claude-code/overview"><span>📘 Offizielle Docs</span><span class="arrow">→</span></a>
+          <a href="https://www.anthropic.com/news"><span>📰 Anthropic News</span><span class="arrow">→</span></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer>
+    <div>Snapshot · <span class="mono" id="generated">29. November 2026</span></div>
+    <div>
+      <a href="/agentic-info-dashboard/sources/">📚 Quellen-Sammlung</a> ·
+      <a href="/agentic-info-dashboard/">📊 Übersicht</a>
+    </div>
+  </footer>
+
+</div>
+
+<script src="/agentic-info-dashboard/_shared/people.js" defer></script>
+<script>
+  // ── Quellen-Index: alle externen Links aus Briefing + Breaking News ──
+  (function buildSourceIndex() {
+    const list = document.getElementById('src-index-list');
+    if (!list) return;
+    const clean = el => (el ? el.textContent : '').replace(/\s+/g, ' ').trim();
+    const seen = new Map();
+    const add = (a, ctx) => {
+      const href = a.href;
+      if (!/^https?:/.test(href)) return;
+      if (seen.has(href)) { seen.get(href).ctx.add(ctx); return; }
+      seen.set(href, { label: clean(a), ctx: new Set([ctx]) });
+    };
+    document.querySelectorAll('.briefing-body section').forEach(sec => {
+      const ctx = clean(sec.querySelector('h3'));
+      sec.querySelectorAll('.sec-sources a').forEach(a => add(a, ctx));
+    });
+    document.querySelectorAll('.news-card').forEach(card => {
+      const ctx = 'News: ' + clean(card.querySelector('h3'));
+      card.querySelectorAll('.news-meta a').forEach(a => add(a, ctx));
+    });
+    if (!seen.size) return;
+    list.innerHTML = '';
+    seen.forEach((v, href) => {
+      const li = document.createElement('li');
+      const ctx = document.createElement('span'); ctx.className = 'ctx';
+      ctx.textContent = [...v.ctx].join(' · ');
+      const a = document.createElement('a');
+      a.href = href; a.target = '_blank'; a.rel = 'noreferrer'; a.textContent = v.label;
+      const host = document.createElement('span'); host.className = 'host';
+      host.textContent = new URL(href).hostname.replace(/^www\./, '');
+      li.append(ctx, a, host); list.append(li);
+    });
+  })();
+
+  // ── Datum im Header lokalisieren ──────────────────────────
+  const SNAPSHOT_DATE = document.body.dataset.snapshotDate; // YYYY-MM-DD
+  const fmtLong = new Intl.DateTimeFormat('de-DE', {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+  });
+  if (SNAPSHOT_DATE) {
+    const d = new Date(SNAPSHOT_DATE);
+    document.getElementById('today').textContent = fmtLong.format(d);
+    document.getElementById('byline-date').textContent = fmtLong.format(d);
+    document.getElementById('generated').textContent = fmtLong.format(d);
+  }
+
+  // ── Timeline aus manifest.json bauen ──────────────────────
+  (async () => {
+    try {
+      const res = await fetch('/agentic-info-dashboard/ai-news/archive/manifest.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error('manifest not found');
+      const data = await res.json();
+      const snapshots = (data.snapshots || []).sort((a, b) => b.date.localeCompare(a.date));
+      if (!snapshots.length) return;
+
+      const bar = document.getElementById('timeline');
+      // Bestehende Pills (Fallback) entfernen, label behalten
+      bar.querySelectorAll('.tl-pill').forEach(p => p.remove());
+
+      const fmtPill = new Intl.DateTimeFormat('de-DE', { weekday: 'short' });
+      for (const s of snapshots) {
+        const d = new Date(s.date);
+        const dow = fmtPill.format(d).replace('.', '');
+        const dd = String(d.getDate()).padStart(2, '0');
+        const mm = String(d.getMonth() + 1).padStart(2, '0');
+        const a = document.createElement('a');
+        a.className = 'tl-pill';
+        a.dataset.date = s.date;
+        a.href = s.url;
+        a.title = s.summary || '';
+        a.innerHTML = `<span class="dow">${dow}</span><span class="date">${dd}.${mm}.</span>`;
+        if (s.date === SNAPSHOT_DATE) a.classList.add('active');
+        bar.appendChild(a);
+      }
+    } catch (e) {
+      // Manifest fehlt oder Fehler — der Fallback im HTML bleibt sichtbar.
+    }
+  })();
+
+  // ── Snapshot-Banner bei Archiv-Versionen ──────────────────
+  if (document.body.dataset.snapshotMode === 'archive') {
+    document.getElementById('snap-banner').classList.add('show');
+  }
+
+  // ── Stale-Banner (nur Live-Version) ───────────────────────
+  // Briefing ≥ 2 Tage alt heißt: der tägliche Update-Loop steht. Rein
+  // clientseitig, damit die Warnung auch dann erscheint, wenn genau der
+  // Loop ausgefallen ist, der sonst neu deployen würde.
+  if (document.body.dataset.snapshotMode === 'live' && SNAPSHOT_DATE) {
+    const ageDays = Math.floor((Date.now() - new Date(SNAPSHOT_DATE + 'T12:00:00')) / 86400000);
+    if (ageDays >= 2) {
+      const b = document.getElementById('snap-banner');
+      b.innerHTML = '<span>⚠️ Dieses Briefing ist vom ' + fmtLong.format(new Date(SNAPSHOT_DATE)) +
+        ' — ' + ageDays + ' Tage alt. Der tägliche Update-Loop läuft gerade nicht.</span>';
+      b.classList.add('show');
+    }
+  }
+</script>
+</body>
+</html>

@@ -753,9 +753,15 @@
     },
     {
       "date": "2026-12-26",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-26.html",
       "headline": "Zwischen den Jahren verstummt die Modell-Front — das Kapital kauft die Schicht darum herum",
       "summary": "Über die Feiertage liefern die Frontier-Labs nichts Neues; der Wert wandert in die Werkzeug- und Kapitalschicht: micro1 kauft die Open-Source-Agentenplattform OpenHands (>100 Mio. $, Neubig/Brennan wechseln) · Physical Intelligence sammelt ~1,5 Mrd. $ bei 20,6 Mrd. $ Bewertung und zeigt das Roboter-Modell π1 · Goodfire 200 Mio. $ Series C (~2,1 Mrd. $) für Interpretierbarkeit — Sicherheit wird kapitalisiert · depthfirst dfs-flash1 (763B/16B aktiv, 1M Kontext) hält den Druck auf die Kostenkurve · DACH-Befund: nur ~37 % sehen EBIT-Effekt (McKinsey State of AI 2026) · Claude Code v2.1.358"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Agenten liefern jetzt Oberflächen und Audit-Spuren — die ruhige Woche gehört der Infrastruktur um die Modelle",
+      "summary": "Zwischen den Jahren bleibt die Modell-Front still, der Fortschritt steckt im Unterbau: Google macht A2UI 1.0 stabil, sein offenes Protokoll für generative Oberflächen mit bidirektionalen Funktionsaufrufen · Googles Agent Anomaly Detection bekommt einen Token-Misuse-Detector, der durchdrehende Agenten und explodierende Rechnungen erkennt (Private Preview) · Jahresend-Bilanz der Release-Taktung: fünf Labore lieferten 7 Modelle in 11 Tagen, automatisierte Forschung treibt das Tempo — Fast Company bleibt skeptisch · DACH-Befund zum Jahreswechsel: Unternehmen stecken im Agentic-Testlabor fest · Claude Code v2.1.358"
     }
   ]
 }
