@@ -759,9 +759,15 @@
     },
     {
       "date": "2026-12-27",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-27.html",
       "headline": "Agenten liefern jetzt Oberflächen und Audit-Spuren — die ruhige Woche gehört der Infrastruktur um die Modelle",
       "summary": "Zwischen den Jahren bleibt die Modell-Front still, der Fortschritt steckt im Unterbau: Google macht A2UI 1.0 stabil, sein offenes Protokoll für generative Oberflächen mit bidirektionalen Funktionsaufrufen · Googles Agent Anomaly Detection bekommt einen Token-Misuse-Detector, der durchdrehende Agenten und explodierende Rechnungen erkennt (Private Preview) · Jahresend-Bilanz der Release-Taktung: fünf Labore lieferten 7 Modelle in 11 Tagen, automatisierte Forschung treibt das Tempo — Fast Company bleibt skeptisch · DACH-Befund zum Jahreswechsel: Unternehmen stecken im Agentic-Testlabor fest · Claude Code v2.1.358"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Der Boden der Kostenkurve rückt näher, der Agent greift nach dem Login — und Chinas KI-Börse steuert auf den Januar zu",
+      "summary": "Die Frontier-Front bleibt zwischen den Jahren still; Bewegung kommt von den Rändern: Tencent legt mit Hy4.1 Flash ein offenes 220B/12B-aktiv-Modell (1M Kontext, 0,07/0,281 $/Mtok) nach und drückt den Open-Weights-Preis weiter nach unten · Anthropic rollt „Saved Logins“ aus — Claude speichert Website-Passwörter und meldet sich selbst an (Beta, US, Pro/Max/Ultra), mit Passkey-Default und einem „Always allow“, bei dem Anthropic den Schlüssel hält · Chinas KI-Aktien stehen vor dem MiniMax-Gründer-Lockup am 8.1.2027 nach ~150 Mrd. $ Wertverlust von den Hochs · Claude Code v2.1.358"
     }
   ]
 }

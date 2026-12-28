@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T05:01:47+00:00",
+  "last_updated": "2026-12-28T06:15:28+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,19 +116,6 @@
   ],
   "featured": [
     {
-      "video_id": "0R96QvzoPfI",
-      "title": "Get the most out of GPT-6.3 Astra",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-24T17:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-      "thumbnail": "https://img.youtube.com/vi/0R96QvzoPfI/mqdefault.jpg",
-      "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3",
-      "why": ""
-    },
-    {
       "video_id": "Ghu6Od2nCuA",
       "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -139,19 +126,6 @@
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "thumbnail": "https://img.youtube.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
       "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb\nSee below for timestamp",
-      "why": ""
-    },
-    {
-      "video_id": "7GZkLqD6qJg",
-      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-17T18:39:07+00:00",
-      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
-      "thumbnail": "https://img.youtube.com/vi/7GZkLqD6qJg/mqdefault.jpg",
-      "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di",
       "why": ""
     },
     {
@@ -195,66 +169,6 @@
       "description": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s viral debut to open-weight coding models that run offline on a laptop.\n\nWe also revi"
     },
     {
-      "video_id": "0WsA0ODti3U",
-      "title": "What AI Doom Actually Means — Connor Leahy",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T00:33:38+00:00",
-      "url": "https://www.youtube.com/shorts/0WsA0ODti3U",
-      "thumbnail": "https://img.youtube.com/vi/0WsA0ODti3U/mqdefault.jpg",
-      "description": "AI takeover probably won't look like Terminators in the street — it looks like passing the point of no return before anyone realises.\n\nConnor Leahy (Conjecture) defines what he means by AI doom: a full information collapse where humanity is"
-    },
-    {
-      "video_id": "d8Et7J76Llw",
-      "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T00:33:19+00:00",
-      "url": "https://www.youtube.com/shorts/d8Et7J76Llw",
-      "thumbnail": "https://img.youtube.com/vi/d8Et7J76Llw/mqdefault.jpg",
-      "description": "Roughly 80% of computer vision evaluations still reuse Microsoft COCO — whose 80 object classes came from asking North American professors' children what objects they knew.\n\nLucas Beyer explains how decades of measuring progress on a narrow"
-    },
-    {
-      "video_id": "aP4l6bhUwDA",
-      "title": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T00:33:01+00:00",
-      "url": "https://www.youtube.com/shorts/aP4l6bhUwDA",
-      "thumbnail": "https://img.youtube.com/vi/aP4l6bhUwDA/mqdefault.jpg",
-      "description": "MLP-Mixer started half as a joke — just matrix multiplications, no attention — and worked far better than anyone expected.\n\nAlexander Kolesnikov explains why stripping vision architectures down to pure MLPs worked so surprisingly well, and "
-    },
-    {
-      "video_id": "MbayLavyK9k",
-      "title": "A Thousand Times Faster Than Us — Connor Leahy",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T00:32:38+00:00",
-      "url": "https://www.youtube.com/shorts/MbayLavyK9k",
-      "thumbnail": "https://img.youtube.com/vi/MbayLavyK9k/mqdefault.jpg",
-      "description": "What happens if an AI system that is better at AI research than humans runs a thousand times faster, 24/7?\n\nConnor Leahy (Conjecture) lays out the recursive self-improvement argument: at a thousand times human speed, an automated researcher"
-    },
-    {
-      "video_id": "lLYHbagSFko",
-      "title": "Traditional X-Mas Stream",
-      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
-      "channel_name": "Yannic Kilcher",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-27T16:58:34+00:00",
-      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
-      "thumbnail": "https://img.youtube.com/vi/lLYHbagSFko/mqdefault.jpg",
-      "description": "Letsgooo"
-    },
-    {
       "video_id": "marIaGdmOlg",
       "title": "xQc accidentally taught a prompting masterclass",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -265,18 +179,6 @@
       "url": "https://www.youtube.com/shorts/marIaGdmOlg",
       "thumbnail": "https://img.youtube.com/vi/marIaGdmOlg/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "khu_OA3xfX0",
-      "title": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-27T12:56:07+00:00",
-      "url": "https://www.youtube.com/shorts/khu_OA3xfX0",
-      "thumbnail": "https://img.youtube.com/vi/khu_OA3xfX0/mqdefault.jpg",
-      "description": "Governments and companies are racing to build AI systems to gain power. Once those systems actually have power, Connor Leahy argues, keeping humans around and happy is expensive and hard — so by default, superintelligence simply won't bothe"
     },
     {
       "video_id": "yJy6xa4jTk4",
@@ -363,18 +265,6 @@
       "description": ""
     },
     {
-      "video_id": "0R96QvzoPfI",
-      "title": "Get the most out of GPT-6.3 Astra",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-24T17:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-      "thumbnail": "https://img.youtube.com/vi/0R96QvzoPfI/mqdefault.jpg",
-      "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3"
-    },
-    {
       "video_id": "sv32lXG0BRQ",
       "title": "OpenAI's AI Took On A Million Dollar Math Problem",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -385,30 +275,6 @@
       "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
       "thumbnail": "https://img.youtube.com/vi/sv32lXG0BRQ/mqdefault.jpg",
       "description": ""
-    },
-    {
-      "video_id": "wEkJ3qe5adM",
-      "title": "Holiday Fireplace with dots",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-23T20:25:21+00:00",
-      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
-      "thumbnail": "https://img.youtube.com/vi/wEkJ3qe5adM/mqdefault.jpg",
-      "description": "A little company for your last few tasks of the year. \n\nMeet your dot in ChatGPT.\nhttps://chatgpt.com/get-dot/"
-    },
-    {
-      "video_id": "HW7Z91FmVYU",
-      "title": "What did you ship in 2026 that you’re most proud of?",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-23T19:01:17+00:00",
-      "url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
-      "thumbnail": "https://img.youtube.com/vi/HW7Z91FmVYU/mqdefault.jpg",
-      "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.\n\n🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s.\n💻 Theorem verified over 100 open-source projects f"
     },
     {
       "video_id": "iiG-SIcPJEA",
@@ -435,30 +301,6 @@
       "description": "Dylan Field, co-founder and CEO of Figma, on why founders should pick a problem they can see themselves working on for 10 or 20 years.\n\nHe left Brown University to start Figma with co-founder Evan Wallace. The design tool launched to the pu"
     },
     {
-      "video_id": "Ja10jidCRf8",
-      "title": "Create live music videos with Skydive",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-22T21:00:18+00:00",
-      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
-      "thumbnail": "https://img.youtube.com/vi/Ja10jidCRf8/mqdefault.jpg",
-      "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT"
-    },
-    {
-      "video_id": "VkgAyJrsYdA",
-      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
-      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
-      "channel_name": "Yannic Kilcher",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-22T20:26:15+00:00",
-      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
-      "thumbnail": "https://img.youtube.com/vi/VkgAyJrsYdA/mqdefault.jpg",
-      "description": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these en"
-    },
-    {
       "video_id": "aPqG5OIbiJo",
       "title": "Anthropic's best model now comes with a very long naughty list...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -469,18 +311,6 @@
       "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
       "thumbnail": "https://img.youtube.com/vi/aPqG5OIbiJo/mqdefault.jpg",
       "description": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019\n\nAnthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it c"
-    },
-    {
-      "video_id": "LTjFyjJPhA0",
-      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-22T19:48:07+00:00",
-      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
-      "thumbnail": "https://img.youtube.com/vi/LTjFyjJPhA0/mqdefault.jpg",
-      "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra rea"
     },
     {
       "video_id": "DUvM458rSL4",
@@ -625,18 +455,6 @@
       "url": "https://www.youtube.com/shorts/EHzi9AIwm7I",
       "thumbnail": "https://img.youtube.com/vi/EHzi9AIwm7I/mqdefault.jpg",
       "description": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: https://youtu.be/GjPUCgL7YdA \n\nDiscovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini \n\nComputerphile is supported by Jane Street. Learn more "
-    },
-    {
-      "video_id": "7GZkLqD6qJg",
-      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-17T18:39:07+00:00",
-      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
-      "thumbnail": "https://img.youtube.com/vi/7GZkLqD6qJg/mqdefault.jpg",
-      "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di"
     },
     {
       "video_id": "l3FJZzTTXl0",
@@ -796,11 +614,15 @@
     }
   ],
   "stats": {
-    "total_videos": 51,
+    "total_videos": 38,
     "total_channels": 16,
-    "successful_channels": 15,
+    "successful_channels": 11,
     "failed_channels": [
-      "Andrej Karpathy"
+      "Andrej Karpathy",
+      "Yannic Kilcher",
+      "AI Explained",
+      "Machine Learning Street Talk",
+      "OpenAI"
     ],
     "window_days": 14
   }
