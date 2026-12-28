@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:02:05+00:00",
+  "last_updated": "2026-12-28T05:01:47+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -130,7 +130,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -183,52 +183,100 @@
   ],
   "recent": [
     {
-      "video_id": "4OuLwo9PbBI",
-      "title": "Why 100 Million Users Beat Any Safety Team | Lucas Beyer",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-27T10:15:33+00:00",
-      "url": "https://www.youtube.com/shorts/4OuLwo9PbBI",
-      "thumbnail": "https://img.youtube.com/vi/4OuLwo9PbBI/mqdefault.jpg",
-      "description": "Why ship AI models early and often? Lucas Beyer argues that an internal team of 5, 10 or 30 testers will never be as diverse as hundreds of millions of people trying things on day one. Things pop up that a small safety team wouldn't find in"
+      "video_id": "2_AWrXSZmZY",
+      "title": "2026 in AI",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-28T00:45:09+00:00",
+      "url": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
+      "thumbnail": "https://img.youtube.com/vi/2_AWrXSZmZY/mqdefault.jpg",
+      "description": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s viral debut to open-weight coding models that run offline on a laptop.\n\nWe also revi"
     },
     {
-      "video_id": "p-Sp1aQmIc0",
-      "title": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
+      "video_id": "0WsA0ODti3U",
+      "title": "What AI Doom Actually Means — Connor Leahy",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "channel_name": "Machine Learning Street Talk",
       "category": "podcast",
       "color": "#b04bd1",
-      "published": "2026-12-27T09:59:59+00:00",
-      "url": "https://www.youtube.com/shorts/p-Sp1aQmIc0",
-      "thumbnail": "https://img.youtube.com/vi/p-Sp1aQmIc0/mqdefault.jpg",
-      "description": "Connor Leahy (Conjecture) argues the default risk from autonomous AI systems isn't killer robots marching through the streets — it's economic irrelevance, neglect, and the human equivalent of bug spray.\n\nFrom our conversation with Connor Le"
+      "published": "2026-12-28T00:33:38+00:00",
+      "url": "https://www.youtube.com/shorts/0WsA0ODti3U",
+      "thumbnail": "https://img.youtube.com/vi/0WsA0ODti3U/mqdefault.jpg",
+      "description": "AI takeover probably won't look like Terminators in the street — it looks like passing the point of no return before anyone realises.\n\nConnor Leahy (Conjecture) defines what he means by AI doom: a full information collapse where humanity is"
     },
     {
-      "video_id": "ZrL1WwA864I",
-      "title": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
+      "video_id": "d8Et7J76Llw",
+      "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "channel_name": "Machine Learning Street Talk",
       "category": "podcast",
       "color": "#b04bd1",
-      "published": "2026-12-27T08:12:31+00:00",
-      "url": "https://www.youtube.com/shorts/ZrL1WwA864I",
-      "thumbnail": "https://img.youtube.com/vi/ZrL1WwA864I/mqdefault.jpg",
-      "description": "We believe this is the last interview Noam Chomsky ever did, recorded in June 2023, and we are only just releasing it now.\n\nOnce a language model has been trained, what can its answers tell us about language? Keith Duggar puts that question"
+      "published": "2026-12-28T00:33:19+00:00",
+      "url": "https://www.youtube.com/shorts/d8Et7J76Llw",
+      "thumbnail": "https://img.youtube.com/vi/d8Et7J76Llw/mqdefault.jpg",
+      "description": "Roughly 80% of computer vision evaluations still reuse Microsoft COCO — whose 80 object classes came from asking North American professors' children what objects they knew.\n\nLucas Beyer explains how decades of measuring progress on a narrow"
     },
     {
-      "video_id": "RnElgq_x1yk",
-      "title": "Why \"Make Me a Cup of Coffee\" Is Hard for a Robot — Anton van den Hengel",
+      "video_id": "aP4l6bhUwDA",
+      "title": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "channel_name": "Machine Learning Street Talk",
       "category": "podcast",
       "color": "#b04bd1",
-      "published": "2026-12-27T08:11:55+00:00",
-      "url": "https://www.youtube.com/shorts/RnElgq_x1yk",
-      "thumbnail": "https://img.youtube.com/vi/RnElgq_x1yk/mqdefault.jpg",
-      "description": "Ask a robot for a cup of coffee and you've told it what you want. You haven't told it how to get it.\n\nProf. Anton van den Hengel, of the Australian Institute for Machine Learning, explains why that request is a loss function and not an algo"
+      "published": "2026-12-28T00:33:01+00:00",
+      "url": "https://www.youtube.com/shorts/aP4l6bhUwDA",
+      "thumbnail": "https://img.youtube.com/vi/aP4l6bhUwDA/mqdefault.jpg",
+      "description": "MLP-Mixer started half as a joke — just matrix multiplications, no attention — and worked far better than anyone expected.\n\nAlexander Kolesnikov explains why stripping vision architectures down to pure MLPs worked so surprisingly well, and "
+    },
+    {
+      "video_id": "MbayLavyK9k",
+      "title": "A Thousand Times Faster Than Us — Connor Leahy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T00:32:38+00:00",
+      "url": "https://www.youtube.com/shorts/MbayLavyK9k",
+      "thumbnail": "https://img.youtube.com/vi/MbayLavyK9k/mqdefault.jpg",
+      "description": "What happens if an AI system that is better at AI research than humans runs a thousand times faster, 24/7?\n\nConnor Leahy (Conjecture) lays out the recursive self-improvement argument: at a thousand times human speed, an automated researcher"
+    },
+    {
+      "video_id": "lLYHbagSFko",
+      "title": "Traditional X-Mas Stream",
+      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "channel_name": "Yannic Kilcher",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-27T16:58:34+00:00",
+      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "thumbnail": "https://img.youtube.com/vi/lLYHbagSFko/mqdefault.jpg",
+      "description": "Letsgooo"
+    },
+    {
+      "video_id": "marIaGdmOlg",
+      "title": "xQc accidentally taught a prompting masterclass",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-27T16:05:11+00:00",
+      "url": "https://www.youtube.com/shorts/marIaGdmOlg",
+      "thumbnail": "https://img.youtube.com/vi/marIaGdmOlg/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "khu_OA3xfX0",
+      "title": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-27T12:56:07+00:00",
+      "url": "https://www.youtube.com/shorts/khu_OA3xfX0",
+      "thumbnail": "https://img.youtube.com/vi/khu_OA3xfX0/mqdefault.jpg",
+      "description": "Governments and companies are racing to build AI systems to gain power. Once those systems actually have power, Connor Leahy argues, keeping humans around and happy is expensive and hard — so by default, superintelligence simply won't bothe"
     },
     {
       "video_id": "yJy6xa4jTk4",
@@ -303,18 +351,6 @@
       "description": ""
     },
     {
-      "video_id": "0rGFaMgK-5w",
-      "title": "Can AI Replace My Video Editors?",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_name": "Matthew Berman",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-25T22:03:13+00:00",
-      "url": "https://www.youtube.com/shorts/0rGFaMgK-5w",
-      "thumbnail": "https://img.youtube.com/vi/0rGFaMgK-5w/mqdefault.jpg",
-      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
       "video_id": "0m_ksWy_J9c",
       "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -325,18 +361,6 @@
       "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
       "thumbnail": "https://img.youtube.com/vi/0m_ksWy_J9c/mqdefault.jpg",
       "description": ""
-    },
-    {
-      "video_id": "gNyceR67wOg",
-      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-24T17:45:02+00:00",
-      "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
-      "thumbnail": "https://img.youtube.com/vi/gNyceR67wOg/mqdefault.jpg",
-      "description": "ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of neurolinguistics and a longtime mentee of Noam Chomsky. \n\nSPONSOR:\nThis episode is brought to you by G"
     },
     {
       "video_id": "0R96QvzoPfI",
@@ -568,7 +592,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
       "channel_name": "Lex Fridman",
       "category": "podcast",
@@ -772,10 +796,12 @@
     }
   ],
   "stats": {
-    "total_videos": 49,
+    "total_videos": 51,
     "total_channels": 16,
-    "successful_channels": 16,
-    "failed_channels": [],
+    "successful_channels": 15,
+    "failed_channels": [
+      "Andrej Karpathy"
+    ],
     "window_days": 14
   }
 }
