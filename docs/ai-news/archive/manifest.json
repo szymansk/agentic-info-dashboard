@@ -765,9 +765,15 @@
     },
     {
       "date": "2026-12-28",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-28.html",
       "headline": "Der Boden der Kostenkurve rückt näher, der Agent greift nach dem Login — und Chinas KI-Börse steuert auf den Januar zu",
       "summary": "Die Frontier-Front bleibt zwischen den Jahren still; Bewegung kommt von den Rändern: Tencent legt mit Hy4.1 Flash ein offenes 220B/12B-aktiv-Modell (1M Kontext, 0,07/0,281 $/Mtok) nach und drückt den Open-Weights-Preis weiter nach unten · Anthropic rollt „Saved Logins“ aus — Claude speichert Website-Passwörter und meldet sich selbst an (Beta, US, Pro/Max/Ultra), mit Passkey-Default und einem „Always allow“, bei dem Anthropic den Schlüssel hält · Chinas KI-Aktien stehen vor dem MiniMax-Gründer-Lockup am 8.1.2027 nach ~150 Mrd. $ Wertverlust von den Hochs · Claude Code v2.1.358"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Die ruhige Woche zeigt die offene Flanke — Anthropic scannt heimlich Geräte, Nordkorea betreibt seinen Betrug auf vier Chatbots, Nvidia steckt die Frontier neu ab",
+      "summary": "Anthropic entfernt nach Entdeckung das versteckte „Umber Finch“-Gerätescan-Modul aus Claude Desktop (v20.3155.2 Win/macOS, <10 % der Desktop-Accounts, 136 Felder) und räumt ein, der Code sei „breiter als der Test erforderte“ · WSJ: Nordkoreas „FaceStealer“ nutzte ChatGPT, Claude, Gemini & Grok an fast jeder Stufe eines 400-Mio.-$-Kryptodiebstahls mit 1.400+ Opfern · Jensen Huang auf No Priors: Nvidia ist „mit Ausnahme von Sprache die Frontier“ (Nemotron, Cosmos, GR00T, Alpamayo, BioNeMo), Nemotron 4 Super Anfang 2027 · Claude Code v2.1.358"
     }
   ]
 }
