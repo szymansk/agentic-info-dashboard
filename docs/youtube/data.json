@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:00:29+00:00",
+  "last_updated": "2026-12-30T06:15:26+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -166,6 +166,19 @@
       "thumbnail": "https://img.youtube.com/vi/l3FJZzTTXl0/mqdefault.jpg",
       "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o",
       "why": ""
+    },
+    {
+      "video_id": "mY9lemOtqmU",
+      "title": "The latest from our biology team",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T17:24:23+00:00",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "thumbnail": "https://img.youtube.com/vi/mY9lemOtqmU/mqdefault.jpg",
+      "description": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. \n\nWhat do you want to know about AI? Send your questions to podcast@anthropic.com.",
+      "why": ""
     }
   ],
   "recent": [
@@ -240,6 +253,78 @@
       "url": "https://www.youtube.com/shorts/FsuogNBZxPk",
       "thumbnail": "https://img.youtube.com/vi/FsuogNBZxPk/mqdefault.jpg",
       "description": "Kevin Systrom, co-founder of Instagram, on why a founder only needs to know enough to be dangerous.\n\nHe applied to Stanford planning to study computer science, found the classes too theoretical, and switched to management science and engine"
+    },
+    {
+      "video_id": "lLYHbagSFko",
+      "title": "Traditional X-Mas Stream",
+      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "channel_name": "Yannic Kilcher",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-28T07:37:41+00:00",
+      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "thumbnail": "https://img.youtube.com/vi/lLYHbagSFko/mqdefault.jpg",
+      "description": "Letsgooo"
+    },
+    {
+      "video_id": "c_40MUJu67Q",
+      "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T06:36:18+00:00",
+      "url": "https://www.youtube.com/shorts/c_40MUJu67Q",
+      "thumbnail": "https://img.youtube.com/vi/c_40MUJu67Q/mqdefault.jpg",
+      "description": "ChatGPT refusing bad requests doesn't mean AI safety is solved — anymore than holding a rock of uranium ore proves you can handle a nuclear weapon.\n\nConnor Leahy (Conjecture) explains why today's models feel harmless: you can buy uranium or"
+    },
+    {
+      "video_id": "gOinftthJkY",
+      "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T06:34:58+00:00",
+      "url": "https://www.youtube.com/shorts/gOinftthJkY",
+      "thumbnail": "https://img.youtube.com/vi/gOinftthJkY/mqdefault.jpg",
+      "description": "Almost half of surveyed AI researchers think there's at least a 10% chance AI leads to human extinction.\n\nConnor Leahy (Conjecture) asks a simple question: if someone moved into your neighbourhood and ran an experiment with a 10% chance of "
+    },
+    {
+      "video_id": "0WsA0ODti3U",
+      "title": "What AI Doom Actually Means — Connor Leahy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T00:33:38+00:00",
+      "url": "https://www.youtube.com/shorts/0WsA0ODti3U",
+      "thumbnail": "https://img.youtube.com/vi/0WsA0ODti3U/mqdefault.jpg",
+      "description": "AI takeover probably won't look like Terminators in the street — it looks like passing the point of no return before anyone realises.\n\nConnor Leahy (Conjecture) defines what he means by AI doom: a full information collapse where humanity is"
+    },
+    {
+      "video_id": "d8Et7J76Llw",
+      "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T00:33:19+00:00",
+      "url": "https://www.youtube.com/shorts/d8Et7J76Llw",
+      "thumbnail": "https://img.youtube.com/vi/d8Et7J76Llw/mqdefault.jpg",
+      "description": "Roughly 80% of computer vision evaluations still reuse Microsoft COCO — whose 80 object classes came from asking North American professors' children what objects they knew.\n\nLucas Beyer explains how decades of measuring progress on a narrow"
+    },
+    {
+      "video_id": "aP4l6bhUwDA",
+      "title": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T00:33:01+00:00",
+      "url": "https://www.youtube.com/shorts/aP4l6bhUwDA",
+      "thumbnail": "https://img.youtube.com/vi/aP4l6bhUwDA/mqdefault.jpg",
+      "description": "MLP-Mixer started half as a joke — just matrix multiplications, no attention — and worked far better than anyone expected.\n\nAlexander Kolesnikov explains why stripping vision architectures down to pure MLPs worked so surprisingly well, and "
     },
     {
       "video_id": "marIaGdmOlg",
@@ -372,6 +457,18 @@
       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
       "thumbnail": "https://img.youtube.com/vi/Ja10jidCRf8/mqdefault.jpg",
       "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT"
+    },
+    {
+      "video_id": "VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "channel_name": "Yannic Kilcher",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-22T20:26:15+00:00",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "thumbnail": "https://img.youtube.com/vi/VkgAyJrsYdA/mqdefault.jpg",
+      "description": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these en"
     },
     {
       "video_id": "aPqG5OIbiJo",
@@ -542,6 +639,30 @@
       "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o"
     },
     {
+      "video_id": "mY9lemOtqmU",
+      "title": "The latest from our biology team",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T17:24:23+00:00",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "thumbnail": "https://img.youtube.com/vi/mY9lemOtqmU/mqdefault.jpg",
+      "description": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. \n\nWhat do you want to know about AI? Send your questions to podcast@anthropic.com."
+    },
+    {
+      "video_id": "1tyywaRhWck",
+      "title": "Introducing Claude Conjectures",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T17:12:59+00:00",
+      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "thumbnail": "https://img.youtube.com/vi/1tyywaRhWck/mqdefault.jpg",
+      "description": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for s"
+    },
+    {
       "video_id": "aCTQE97erXo",
       "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
@@ -590,6 +711,18 @@
       "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific "
     },
     {
+      "video_id": "1I5ty4lQl2c",
+      "title": "What could AI help us discover?",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channel_name": "Anthropic",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-16T15:38:16+00:00",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "thumbnail": "https://img.youtube.com/vi/1I5ty4lQl2c/mqdefault.jpg",
+      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. \n\nhttps://ww"
+    },
+    {
       "video_id": "kqsnjxIbCTg",
       "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
@@ -615,14 +748,11 @@
     }
   ],
   "stats": {
-    "total_videos": 37,
+    "total_videos": 47,
     "total_channels": 16,
-    "successful_channels": 10,
+    "successful_channels": 13,
     "failed_channels": [
       "Andrej Karpathy",
-      "Yannic Kilcher",
-      "Machine Learning Street Talk",
-      "Anthropic",
       "Hugging Face",
       "DeepLearningAI"
     ],

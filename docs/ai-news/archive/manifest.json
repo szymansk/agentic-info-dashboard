@@ -771,9 +771,15 @@
     },
     {
       "date": "2026-12-29",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-29.html",
       "headline": "Die ruhige Woche zeigt die offene Flanke — Anthropic scannt heimlich Geräte, Nordkorea betreibt seinen Betrug auf vier Chatbots, Nvidia steckt die Frontier neu ab",
       "summary": "Anthropic entfernt nach Entdeckung das versteckte „Umber Finch“-Gerätescan-Modul aus Claude Desktop (v20.3155.2 Win/macOS, <10 % der Desktop-Accounts, 136 Felder) und räumt ein, der Code sei „breiter als der Test erforderte“ · WSJ: Nordkoreas „FaceStealer“ nutzte ChatGPT, Claude, Gemini & Grok an fast jeder Stufe eines 400-Mio.-$-Kryptodiebstahls mit 1.400+ Opfern · Jensen Huang auf No Priors: Nvidia ist „mit Ausnahme von Sprache die Frontier“ (Nemotron, Cosmos, GR00T, Alpamayo, BioNeMo), Nemotron 4 Super Anfang 2027 · Claude Code v2.1.358"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "OpenAIs Modell-Flut knackt 50 pro Jahr, Anthropic kontert mit 5.6 — und die Konsolidierung wandert in die Security",
+      "summary": "OpenAI: GPT-6.2 Cyber + GPT-Ada (Voyager) — 50+ Modelle 2026 · Claude Code v2.1.354: Opus 5.6 & Sonnet 5.6 als Defaults · Palo Alto kauft Terra Security (agentische Offensive) · Neel Nanda verlässt DeepMind → METR · Exa $500M @ $7B"
     }
   ]
 }

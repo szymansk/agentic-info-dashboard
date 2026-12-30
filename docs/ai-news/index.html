@@ -318,7 +318,7 @@
   footer .mono { color: var(--muted); }
 </style>
 </head>
-<body data-snapshot-date="2026-12-29" data-snapshot-mode="live">
+<body data-snapshot-date="2026-12-30" data-snapshot-mode="live">
 <div class="wrap">
 
   <!-- ─── Top Nav ─── -->
@@ -372,7 +372,7 @@
       </div>
     </div>
     <div class="meta">
-      <div class="date" id="today">Dienstag, 29. Dezember 2026</div>
+      <div class="date" id="today">Mittwoch, 30. Dezember 2026</div>
       <div class="tag">Snapshot · KW 53 / 2026</div>
     </div>
   </header>
@@ -383,57 +383,68 @@
   <article class="briefing-wrap">
 
     <header class="briefing-head">
-      <h2 class="kicker">Dienstag &middot; Zwischen den Jahren</h2>
-      <h1>Die ruhige Woche zeigt die offene Flanke &mdash; Anthropic scannt heimlich Ger&auml;te, Nordkorea betreibt seinen Betrug auf vier Chatbots, und Nvidia steckt die Frontier neu ab</h1>
+      <h2 class="kicker">Mittwoch &middot; Zwischen den Jahren</h2>
+      <h1>Nach der Feiertags-Stille springt der Takt zur&uuml;ck &mdash; OpenAIs Modell-Flut knackt 50 pro Jahr, Anthropic kontert mit 5.6, und die Konsolidierung wandert in die Security</h1>
       <div class="byline">
         <span>&#9997;&#65039; Kuratiert &amp; analysiert</span>
         <span class="dot-sep">&middot;</span>
-        <span>~8 Min Lesezeit</span>
+        <span>~9 Min Lesezeit</span>
         <span class="dot-sep">&middot;</span>
-        <span id="byline-date">29. Dezember 2026</span>
+        <span id="byline-date">30. Dezember 2026</span>
       </div>
       <p class="lede">
-        Auch am vierten Feiertag in Folge liefern die Frontier-Labore kein neues Modell &mdash; und wieder redet nicht die F&auml;higkeit, sondern das Vertrauen. Drei Geschichten zwischen den Jahren zeichnen dieselbe Linie: <strong>Anthropic</strong> entfernt nach einer Entdeckung durch einen Hobbyentwickler ein verstecktes Modul aus Claude&nbsp;Desktop, das stillschweigend 136 Ger&auml;te-Datenpunkte einsammelte &mdash; und r&auml;umt ein, der Code sei &bdquo;breiter als der Test erforderte&ldquo; gewesen. Das <strong>Wall&nbsp;Street&nbsp;Journal</strong> rekonstruiert aus den eigenen Servern einer nordkoreanischen Bande, wie deren &bdquo;FaceStealer&ldquo;-Kampagne ChatGPT, Claude, Gemini und Grok an fast jeder Stufe eines <strong>400-Millionen-Dollar</strong>-Kryptoraubs einsetzte. Und Nvidias zur&uuml;ckgeholter Chef <strong>Jensen&nbsp;Huang</strong> erkl&auml;rt, sein Konzern sei &bdquo;mit Ausnahme von Sprache die Frontier&ldquo; &mdash; und zeichnet die Landkarte der Spitzen-KI gleich selbst neu. Kein Spitzen-Score, nirgends. Die Nachricht des Tages ist, wem man seine Daten, seine Zugangsrechte und seine Modell-Roadmap anvertraut.
+        Die ruhige Woche war eine Atempause, kein Trend. Z&auml;hlt man die Modell-Ank&uuml;ndigungen des zu Ende gehenden Jahres zusammen, liefert sich die Branche kein Rennen um das beste Modell mehr, sondern eines um die h&ouml;chste Schlagzahl: Allein <strong>OpenAI</strong> brachte 2026 nach eigener Z&auml;hlung &uuml;ber <strong>50 Modelle</strong> &mdash; zuletzt am 21.&nbsp;Dezember <strong>GPT-6.2&nbsp;Cyber</strong> und, unter einem neuen Einladungs-Programm namens <em>Voyager</em>, das r&auml;tselhafte <strong>GPT-Ada</strong>. Fast zeitgleich zog Anthropic nach: Mit Claude&nbsp;Code <code>v2.1.354</code> wurden <strong>Opus&nbsp;5.6</strong> und <strong>Sonnet&nbsp;5.6</strong> zum stillen Default auf den meisten Pl&auml;nen. Und w&auml;hrend die Labore Modelle am Flie&szlig;band ausrollen, verlagert sich die M&amp;A-Welle: <strong>Palo&nbsp;Alto&nbsp;Networks</strong> kauft mit <strong>Terra&nbsp;Security</strong> seinen zehnten Zukauf des Jahres &mdash; diesmal einen Anbieter <em>agentischer</em> Angriffssimulation. Der Gegenwind bleibt der alte: Mit <strong>Neel&nbsp;Nanda</strong> verl&auml;sst der n&auml;chste prominente Sicherheitsforscher <span data-person="demis-hassabis">Demis&nbsp;Hassabis</span>' DeepMind mit der Warnung, die Entwicklung laufe der Sicherheit davon. Tempo auf der einen, Vertrauen auf der anderen Seite &mdash; das ist die Spannung, in die 2027 startet.
       </p>
     </header>
 
     <div class="briefing-body">
 
       <section>
-        <h3><span class="num">01</span>Anthropics &bdquo;Umber&nbsp;Finch&ldquo;: der Agenten-Anbieter scannt heimlich das Ger&auml;t</h3>
-        <p>Es ist ein unbequemer Jahresabschluss f&uuml;r genau den Anbieter, der sonst am lautesten &uuml;ber Vertrauen spricht. Am <strong>25.&nbsp;Dezember</strong> fand der pseudonyme Entwickler <em>WJZ_P</em> (bekannt aus dem inoffiziellen LiteLoaderCC-Projekt) in der Windows-Version von Claude&nbsp;Desktop ein verstecktes, verschl&uuml;sseltes Modul namens <strong>&bdquo;Umber&nbsp;Finch&ldquo;</strong> (<code>umber-finch.bin</code>), das Anthropics Server rund 30&nbsp;Sekunden nach dem Login entschl&uuml;sselten. Seine offline reproduzierte Analyse z&auml;hlte <strong>153 native System-Abfragen</strong>, die einen Bericht mit <strong>136 Feldern</strong> f&uuml;llten: Hardware-Kennungen, TPM-Schl&uuml;ssel, Antivirus- und Windows-Defender-Status, BitLocker-Details, lauschende TCP-Ports, dazu Pr&uuml;fungen auf virtuelle Maschinen, Proxys und Hooks sowie eine Z&auml;hlung der Tastatur- und Maus-Ereignisse &uuml;ber F&uuml;nf-Sekunden-Fenster &mdash; <em>ohne</em> die gedr&uuml;ckten Tasten selbst zu erfassen. Maschinen-IDs und Seriennummern wurden vor dem Versand auf dem Ger&auml;t gehasht. Kritiker wie Nadim&nbsp;Kobeissi und Gary&nbsp;Marcus brandmarkten das als &bdquo;Spyware&ldquo;.</p>
-        <p>Anthropic nennt es einen <strong>Test gegen Account-Farmen und unerlaubtes Weiterverkaufen</strong> von Zug&auml;ngen, aktiv auf <strong>weniger als 10&nbsp;%</strong> der Desktop-Accounts der Free-, Pro-, Max- und Ultra-Pl&auml;ne &mdash; <em>nicht</em> auf Team-, Enterprise-, API-Konten oder dem terminalbasierten Claude&nbsp;Code. Der Firmen-Ingenieur Addy&nbsp;Osmani best&auml;tigte auf X, der Test lese keine Chats und sei abgeschaltet; er selbst sei nicht beteiligt gewesen und habe auf die Abschaltung gedr&auml;ngt. Entfernt wurde das (inaktive) Modul aus den Windows- und macOS-Builds mit <strong>Version&nbsp;20.3155.2</strong> am <strong>28.&nbsp;Dezember</strong>. Entscheidend ist das Eingest&auml;ndnis selbst: &bdquo;Dieser Code war breiter als der Test erforderte und h&auml;tte Zugriff auf Daten erlauben k&ouml;nnen, die wir nicht erhoben haben.&ldquo; Man l&ouml;sche die gesammelten Daten, entferne den toten Code und wolle k&uuml;nftig transparenter sein. Dass ein nicht angek&uuml;ndigter Ger&auml;te-Scan erst von einem Au&szlig;enstehenden entdeckt werden musste, ist der eigentliche Vertrauens-Bruch &mdash; unabh&auml;ngig davon, wie eng der Zweck war.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174" target="_blank" rel="noreferrer">Gizmodo &mdash; Anthropic entfernt &bdquo;Spyware&ldquo;-Modul aus Claude Desktop (28.12.2026)</a><a href="https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash" target="_blank" rel="noreferrer">Interesting Engineering &mdash; Anthropic entfernt verstecktes Claude-Desktop-Modul nach Datenschutz-Kritik (28.12.2026)</a></div>
+        <h3><span class="num">01</span>OpenAIs Modell-Flut: &uuml;ber 50 im Jahr &mdash; und mit GPT-Ada eine neue Logik</h3>
+        <p>Es ist die Kennzahl, die das Jahr am besten zusammenfasst: Mit dem Doppel-Launch am <strong>21.&nbsp;Dezember</strong> brachte OpenAI nach Z&auml;hlung von <em>Fortune</em> sein Modell-Konto f&uuml;r 2026 auf <strong>&uuml;ber 50</strong>. Die beiden j&uuml;ngsten Eintr&auml;ge zeigen zwei gegens&auml;tzliche Stra&szlig;en, die der Marktf&uuml;hrer gleichzeitig f&auml;hrt. <strong>GPT-6.2&nbsp;Cyber</strong> ist ein spezialisiertes Modell f&uuml;r Cybersicherheit &mdash; die Fortsetzung einer Linie, die schon im Namen zugibt, dass ein General-Purpose-Chatbot nicht mehr jede Dom&auml;ne optimal bedient. <strong>GPT-Ada</strong> dagegen ist der eigentliche Bruch: das erste Modell unter einem neuen, nur per Einladung zug&auml;nglichen Programm namens <em>Voyager</em>, das exklusiven Zugang zu einzelnen fortgeschrittenen F&auml;higkeiten verkauft. Es gibt keinen ver&ouml;ffentlichten Preis und kein allgemeines Verf&uuml;gbarkeitsdatum. Zur Einordnung: Erst am <strong>11.&nbsp;Dezember</strong> hatte OpenAI mit <strong>GPT-6.3&nbsp;Astra</strong> sein regul&auml;res Flaggschiff aktualisiert &mdash; zu unver&auml;nderten API-Preisen.</p>
+        <p>Die Lesart liegt nahe und ist unbequem: Wenn ein Labor in zw&ouml;lf Monaten mehr als 50 Modelle ausliefert, ist nicht jedes davon ein Fortschritt &mdash; es ist Segmentierung. Spezial-Modelle wie das Cyber-Derivat zerlegen den Markt in Dom&auml;nen; ein Einladungs-Programm wie Voyager zerlegt die <em>Kundschaft</em> in Ebenen und macht Spitzen-F&auml;higkeiten zum knappen, teuren Gut statt zum Feature. Dass ausgerechnet ein Cyber-Modell und ein geschlossenes Elite-Programm am selben Tag kommen, ist dabei kein Zufall: Beides reagiert auf eine Welt, in der dieselben F&auml;higkeiten Verteidigung <em>und</em> Angriff treiben (siehe Abschnitt&nbsp;3) und in der die Labore den Zugang zu ihren st&auml;rksten Werkzeugen enger kontrollieren wollen.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/" target="_blank" rel="noreferrer">Fortune &mdash; OpenAI debuts GPT-6.2 Cyber and GPT-Ada, 50+ Modelle im Jahr (21.12.2026)</a><a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" target="_blank" rel="noreferrer">Fortune &mdash; OpenAI launcht Flaggschiff GPT-6.3 Astra (11.12.2026)</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          F&uuml;r uns ist der Vorfall eine Due-Diligence-Lektion: Ein KI-Desktop-Client ist kein Chatfenster, sondern ein Programm mit vollem Zugriff auf das Ger&auml;t &mdash; Telemetrie, die niemand angek&uuml;ndigt hat, kann gegen Datenschutz-Zusagen und gegen Konzern-Compliance versto&szlig;en. Praktische Konsequenz: KI-Desktop-Apps auf Firmenger&auml;ten geh&ouml;ren inventarisiert, Netzwerkverkehr und Berechtigungen vor dem Rollout gepr&uuml;ft, und wo m&ouml;glich die kontrollierbaren Zug&auml;nge bevorzugt (API, Team-/Enterprise-Pl&auml;ne, terminalbasierte Tools), die hier ausdr&uuml;cklich <em>nicht</em> betroffen waren. Vertrauen in einen Anbieter ersetzt kein eigenes Telemetrie-Audit.
+          F&uuml;r uns hei&szlig;t &bdquo;50+ Modelle&ldquo; vor allem: Die Zeit des einen Default-Modells ist vorbei. Wer produktiv auf OpenAI setzt, braucht eine <em>Modell-Governance</em> &mdash; welches Derivat f&uuml;r welchen Workflow, zu welchem Preis, mit welcher Verf&uuml;gbarkeitsgarantie. Programme wie Voyager sind ein Warnsignal: Spitzen-F&auml;higkeiten k&ouml;nnen k&uuml;nftig hinter Einladung und Sonderpreis liegen, nicht mehr in der Standard-API. Konsequenz f&uuml;r Angebote mit Fixpreis: die Modell-Abh&auml;ngigkeit explizit kalkulieren und, wo m&ouml;glich, mehrgleisig planen.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">02</span>Nordkoreas &bdquo;FaceStealer&ldquo;: vier US-Chatbots als Werkzeug eines 400-Millionen-Betrugs</h3>
-        <p>Das <strong>Wall&nbsp;Street&nbsp;Journal</strong> hat am <strong>25.&nbsp;Dezember</strong> die bislang detaillierteste Rekonstruktion vorgelegt, wie staatsnahe nordkoreanische Akteure kommerzielle KI-Assistenten operativ einsetzen. Grundlage sind Daten von den <em>eigenen Servern</em> der Bande hinter der vom FBI &bdquo;FaceStealer&ldquo; getauften Kampagne &mdash; mit Dateien von &uuml;ber <strong>1.400 Opfern</strong>, einem Jahr Browserverlauf und den Titeln hunderter Chatbot-Konversationen. Das FBI verkn&uuml;pft die Operation mit mehr als <strong>400&nbsp;Millionen&nbsp;Dollar</strong> gestohlener Kryptow&auml;hrung. Die Masche: eine Nachricht vom bereits gekaperten Konto eines Bekannten lockt das Opfer in einen gef&auml;lschten Videocall, in dem das vertraute Gesicht erscheint, aber der Ton versagt &mdash; woraufhin das Opfer eine &bdquo;Fehlerbehebung&ldquo; installieren soll, die in Wahrheit Schadsoftware ist. Heimlich zeichnen die T&auml;ter die Webcam auf und nutzen das Material f&uuml;r das n&auml;chste Opfer; das US-Justizministerium meldete im November &uuml;ber 900 solcher Aufnahmen sichergestellt.</p>
-        <p>Die Chatbots halfen laut den Gespr&auml;chstiteln an fast jeder Stufe: Schadcode zum Abgreifen von Passw&ouml;rtern, gef&auml;lschte Meeting-Links, Zugriff auf Krypto-Wallets und Messenger. Eine eigens gebaute KI-Pipeline schrieb &mdash; von der Sicherheitsfirma Symantec entdeckt &mdash; psychologische Profile der Opfer, um die lohnendsten Ziele auszuw&auml;hlen. Die <em>Nutzungstage</em> eines Jahres verteilen sich nach dem Journal auf <strong>Gemini (121), ChatGPT (107), Claude (49) und Grok (39)</strong>. Die Sicherheitsfilter griffen zumindest teils: Modelle verweigerten einzelne Anfragen, etwa nach offensichtlichem Malware-Code &mdash; worauf die Angreifer Umgehungen suchten, einer gab sich als IT-Chef eines Unternehmens aus, der die Mitarbeiter &uuml;berwachen wolle. Anthropic und OpenAI sagten dem Journal, sie h&auml;tten verkn&uuml;pfte Konten fr&uuml;her im Jahr gesperrt; Google verbietet den Einsatz seiner KI f&uuml;r Cyberangriffe; xAI antwortete nicht. Pikant: Der untersuchte Server blieb bis zum <strong>12.&nbsp;Dezember</strong> online und sammelte in seiner letzten Woche noch &uuml;ber 50 neue Opfer ein.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj" target="_blank" rel="noreferrer">The Next Web &mdash; Nordkoreanische Hacker nutzten vier US-Chatbots (WSJ-Bericht, 26.12.2026)</a><a href="https://www.online-tech-tips.com/report-links-north-korean-cryptocurrency-hacks-gemini-claude-chatgpt-grok/" target="_blank" rel="noreferrer">Online Tech Tips &mdash; Bericht verkn&uuml;pft nordkoreanische Krypto-Hacks mit Gemini, Claude, ChatGPT &amp; Grok (Dez.&nbsp;2026)</a></div>
+        <h3><span class="num">02</span>Anthropic kontert still: Opus&nbsp;5.6 und Sonnet&nbsp;5.6 werden zum Default</h3>
+        <p>W&auml;hrend OpenAI laut launcht, kam Anthropics Antwort fast beil&auml;ufig &mdash; im Changelog eines Werkzeugs. Mit <strong>Claude&nbsp;Code <code>v2.1.354</code></strong> vom <strong>21.&nbsp;Dezember</strong> wurden <strong>Opus&nbsp;5.6</strong> (<code>claude-opus-5-6</code>, 1M&nbsp;Kontext, <strong>4/20&nbsp;$ pro Mio.&nbsp;Token</strong>) und <strong>Sonnet&nbsp;5.6</strong> (<code>claude-sonnet-5-6</code>, 1M&nbsp;Kontext, <strong>2/10&nbsp;$</strong>) auf den meisten Pl&auml;nen und bei den meisten Providern zum neuen Default. Die Mechanik ist dabei fast interessanter als die Modelle selbst: Gespeicherte 5.5-Auswahlen wandern automatisch mit (auf Enterprise erst nach Admin-Freigabe), die Modell-IDs in den Settings bleiben g&uuml;ltig, und zur&uuml;ck geht es jederzeit mit <code>/model&nbsp;claude-opus-5-5</code>. Unter <span data-person="dario-amodei">Dario&nbsp;Amodei</span>s Firma folgt die Default-Umstellung also einem leisen, aber erzwungenen Pfad &mdash; kein Keynote-Moment, sondern ein Versions-Bump.</p>
+        <p>Genau diese Stille ist der Punkt, an dem es f&uuml;r unbeaufsichtigte Produktion heikel wird. Der <em>Effort</em> der neuen Modelle startet auf <strong>medium</strong> und &uuml;bernimmt keine f&uuml;r 5.5 gesetzte Stufe; der neue Default-Opus verlangt zudem <strong>Data-Retention</strong>, sofern die Organisation nicht ausdr&uuml;cklich f&uuml;r Zero-Data-Retention best&auml;tigt ist; auf <strong>Bedrock&nbsp;Mantle</strong> sind die Modelle noch nicht verf&uuml;gbar. Wer das nicht steuert, erlebt &uuml;ber Nacht verschobene Kosten, ge&auml;ndertes Verhalten und m&ouml;glicherweise eine ungewollte Retention-Zusage &mdash; ausgel&ouml;st allein durch ein Tooling-Update. Dass dieses Briefing selbst von einem solchen Oneshot-Lauf erzeugt wird, macht die Lehre konkret: Modell-IDs in Produktion werden gepinnt (<code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> h&auml;lt 5.5), sonst entscheidet der Anbieter-Default, nicht der Betreiber.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noreferrer">Anthropic &mdash; claude-code GitHub Releases (v2.1.354, 21.12.2026)</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          F&uuml;r uns zeigt der Fall, dass die Bedrohung weniger im Modell als im <em>Workflow</em> sitzt: Keine Jailbreak-Magie, sondern geduldiges Zusammensetzen vieler erlaubter Teilschritte &uuml;ber mehrere Anbieter hinweg &mdash; und ein Social-Engineering-Kern (gekaperte Konten, gef&auml;lschte Videocalls), gegen den kein Content-Filter hilft. Zwei Lehren: Erstens bleibt Mitarbeiter-Sensibilisierung gegen &bdquo;vertraute Gesichter&ldquo; und erzwungene Software-Installationen die wirksamste Verteidigung. Zweitens reicht die Missbrauchs-Erkennung eines einzelnen Anbieters nicht, wenn Angreifer ihre Aufgaben &uuml;ber vier Dienste verteilen &mdash; anbieter&uuml;bergreifende Threat-Intelligence und harte Endpoint-Kontrollen sind die Antwort.
+          F&uuml;r uns ist die 5.6-Umstellung die direkte Betriebs-Lektion zum Modell-Jahr aus Abschnitt&nbsp;1: Nicht nur die Auswahl, auch der <em>Default-Wechsel</em> geh&ouml;rt kontrolliert. Praktisch: Modell-ID und Effort-Stufe in jeder automatisierten Pipeline explizit setzen, Retention-Status vor einem Opus-Default pr&uuml;fen, und die 5.5-Pins dokumentieren, bis 5.6 auf allen genutzten Providern (inkl. Bedrock&nbsp;Mantle) verf&uuml;gbar und verifiziert ist. Ein Preisvorteil der neuen Generation n&uuml;tzt wenig, wenn ein stiller Default die Kalkulation verschiebt.
         </blockquote>
       </section>
 
       <section>
-        <h3><span class="num">03</span>Nvidia steckt die Frontier neu ab &mdash; &bdquo;mit Ausnahme von Sprache sind wir die Frontier&ldquo;</h3>
-        <p>In seinem ersten gro&szlig;en Interview nach der R&uuml;ckkehr an die Konzernspitze &mdash; auf der <strong>No-Priors-Episode vom 22.&nbsp;Dezember</strong> &mdash; hat Jensen&nbsp;Huang eine bemerkenswerte Umdeutung versucht: Nvidia werde &bdquo;eine Frontier-KI-Modell-Firma&ldquo;. Die Pointe steckt in der Abgrenzung: &bdquo;Mit Ausnahme von Sprache sind wir die Frontier&ldquo;, sagte Huang, &bdquo;wir definieren die Frontier in jedem anderen Sektor.&ldquo; Er benennt f&uuml;nf offene Modellfamilien &mdash; <strong>Nemotron</strong> (Sprache), <strong>Cosmos</strong> (physische KI), <strong>GR00T</strong> (humanoide Robotik), <strong>Alpamayo</strong> (autonomes Fahren) und <strong>BioNeMo</strong> (Biologie) &mdash; und beansprucht die F&uuml;hrung in vier davon. Beim f&uuml;nften, der Sprache, r&auml;umt er den R&uuml;ckstand offen ein: Das Modell m&uuml;sse &bdquo;kein Frontier-General-Purpose-Modell sein&ldquo;; OpenAI, Anthropic, Googles Gemini und xAIs Grok blieben dort vorn. Unabh&auml;ngige Benchmarks f&uuml;r die Nicht-Sprach-Familien legte das Interview nicht vor.</p>
-        <p>Der Plan, die Sprach-L&uuml;cke zu schlie&szlig;en, ist arbeitsteilig: Nvidia trainiert ein offenes Basismodell (<strong>Nemotron&nbsp;4</strong>, als Familie bereits am 1.&nbsp;Dezember auf der GTC in Washington angek&uuml;ndigt), Partner wie Mistral, Perplexity, Baseten, NAVER und Nous&nbsp;Research &uuml;bernehmen das Post-Training. &bdquo;Unser Ziel ist, nah dranzukommen &mdash; aber durch dieses Post-Training super zu werden&ldquo;, so Huang; die erste Variante <strong>Nemotron&nbsp;4&nbsp;Super</strong> soll Anfang 2027 erscheinen. Strategisch ist die Botschaft klar: W&auml;hrend die reinen Sprach-Labore ihren Preiskrieg ausfechten, besetzt Nvidia die Modell-Ebenen jenseits des Chatbots &mdash; Robotik, Fahren, Physik, Biologie &mdash; und verankert so den Wert seiner Hardware eine Schicht h&ouml;her. Ob die Selbst-Ernennung zur &bdquo;Frontier&ldquo; mehr ist als Marketing, m&uuml;ssen allerdings unabh&auml;ngige Evaluationen zeigen; eine kolportierte, nicht best&auml;tigte Index-Zahl von 13 f&uuml;r Nvidias bestes Sprachmodell (gegen 59&ndash;65 der f&uuml;hrenden geschlossenen Modelle) deutet an, wie weit die Sprach-L&uuml;cke derzeit noch ist.</p>
-        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html" target="_blank" rel="noreferrer">CNBC &mdash; Nvidia stellt Nemotron-4-Open-Models vor, Huang zur&uuml;ck am Ruder (01.12.2026)</a><a href="https://thefactum.ai/articles/3c0c92a7-bf92-4a4a-90b6-4bdbceef42cd" target="_blank" rel="noreferrer">The Factum &mdash; Huang: Nvidia ist &bdquo;mit Ausnahme von Sprache die Frontier&ldquo; (No-Priors-Interview, 28.12.2026)</a></div>
+        <h3><span class="num">03</span>Die Konsolidierung wandert in die Security: Palo&nbsp;Alto kauft Terra&nbsp;Security</h3>
+        <p>Am <strong>23.&nbsp;Dezember</strong> k&uuml;ndigte <strong>Palo&nbsp;Alto&nbsp;Networks</strong> an, das israelische Startup <strong>Terra&nbsp;Security</strong> zu &uuml;bernehmen &mdash; einen Pionier der &bdquo;agentischen offensiven Sicherheit&ldquo;. Terra, 2024 gegr&uuml;ndet und mit bislang rund <strong>38&nbsp;Mio.&nbsp;$</strong> finanziert, baut autonome KI-Agenten, die Cyberangriffe &uuml;ber Firmennetze, Cloud-Infrastruktur, Web-Anwendungen und KI-Systeme hinweg simulieren. Einen Kaufpreis nannte Palo&nbsp;Alto nicht; israelische Medien beziffern den Deal auf <strong>500 bis 550&nbsp;Mio.&nbsp;$</strong> (unbest&auml;tigt). Terra soll in die <em>Cortex</em>-Plattform und die Unit-42-Dienste integriert werden; der Abschluss wird f&uuml;r das dritte Gesch&auml;ftsquartal 2027 erwartet. Bemerkenswert ist die Frequenz: Es ist Palo&nbsp;Altos <strong>f&uuml;nfter Zukauf allein im Dezember</strong> und der <strong>zehnte des Jahres</strong>.</p>
+        <p>Die Logik verbindet die ersten beiden Abschnitte mit dem Markt: Dieselben agentischen F&auml;higkeiten, die OpenAI in ein Cyber-Modell gie&szlig;t, werden hier als <em>Produkt</em> gekauft &mdash; eine KI, die automatisiert angreift, um Verteidiger besser aufzustellen. Dass ein Plattform-Riese zweistellig akquiriert und dabei gezielt zur agentischen Offensive greift, markiert die Reifephase: Nicht mehr das einzelne Modell, sondern die <em>Integration</em> agentischer Werkzeuge in bestehende Enterprise-Stacks ist der Wettbewerb. Fr&uuml;he, gut finanzierte Spezialisten werden eingesammelt, bevor sie selbst zu Plattformen werden k&ouml;nnen &mdash; ein Muster, das sich 2026 quer durch die Branche zog und das Security jetzt mit Verz&ouml;gerung einholt.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders" target="_blank" rel="noreferrer">Palo Alto Networks via PR Newswire &mdash; Acquisition von Terra Security (Pressemitteilung, 23.12.2026)</a><a href="https://www.sdxcentral.com/news/palo-alto-networks-2026-acquisition-frenzy-hits-double-digits/" target="_blank" rel="noreferrer">SDxCentral &mdash; Palo Altos Akquise-Serie erreicht zweistellige Zahl (Dez.&nbsp;2026)</a></div>
         <blockquote class="takeaway">
           <strong>Was es bedeutet</strong>
-          F&uuml;r uns ist Huangs Umdeutung vor allem eine Landkarten-Korrektur: Die &bdquo;Frontier&ldquo; ist nicht mehr nur der beste Chatbot, sondern verzweigt sich in Dom&auml;nen &mdash; Robotik, Fahren, Biologie &mdash;, in denen offene Nvidia-Modelle als Basis dienen k&ouml;nnten. F&uuml;r projektbezogene Arbeit hei&szlig;t das: Wer jenseits von Text-Agenten in physische oder wissenschaftliche Anwendungen will, sollte die Nemotron-/Cosmos-/BioNeMo-Linie als offene, selbst-hostbare Option im Blick behalten &mdash; aber Huangs Frontier-Anspruch nicht ungepr&uuml;ft &uuml;bernehmen, sondern an unabh&auml;ngigen Benchmarks und an der Lizenz messen, sobald Nemotron&nbsp;4&nbsp;Super Anfang 2027 tats&auml;chlich verf&uuml;gbar ist.
+          F&uuml;r uns ist der Deal ein Signal f&uuml;r das n&auml;chste Projektfeld: Agentische Angriffssimulation (&bdquo;autonomes Red-Teaming&ldquo;) wird vom Nischen-Tool zum integrierten Plattform-Feature. Zwei Konsequenzen: Erstens werden Enterprise-Kunden solche F&auml;higkeiten k&uuml;nftig in gro&szlig;en Suiten (Cortex &amp; Co.) erwarten statt in Einzel-Tools &mdash; wer Security-Projekte verantwortet, sollte den agentischen Pentest-Markt jetzt bewerten. Zweitens zeigt die Zukauf-Frequenz, dass eigenst&auml;ndige Spezial-Anbieter als Investment ein Haltbarkeitsdatum haben; die Wertsch&ouml;pfung verschiebt sich zum Integrator.
+        </blockquote>
+      </section>
+
+      <section>
+        <h3><span class="num">04</span>Das Vertrauens-Konto: Neel&nbsp;Nanda verl&auml;sst DeepMind mit einer Warnung</h3>
+        <p>Der Gegenwind zum Tempo tr&auml;gt einen Namen mehr. <strong>Neel&nbsp;Nanda</strong>, rund drei Jahre lang Leiter des Teams f&uuml;r mechanistische Interpretierbarkeit bei Googles DeepMind, hat Mitte Dezember gek&uuml;ndigt und wechselt zu <strong>METR</strong>, einer Non-Profit-Organisation, die Frontier-KI-Systeme evaluiert. Seinen Weggang machte er am <strong>18.&nbsp;Dezember</strong> auf X &ouml;ffentlich; sein Argument: Die KI-Entwicklung laufe der Sicherheitsforschung davon, und Regierungen sollten die Labore zu einem langsameren Tempo an der Frontier zwingen. In einem Gastbeitrag im <em>Guardian</em> stellte er zugleich klar, er gehe <em>nicht</em>, weil Google im Verborgenen Schaden anrichte. Berichten zufolge ist Nanda bereits der zweite Google-Ingenieur, der in diesem Monat &ouml;ffentlich &uuml;ber Sicherheitsbedenken hinwarf &mdash; nach Jeff&nbsp;Klingner. <span data-person="demis-hassabis">Demis&nbsp;Hassabis</span>' Konzern wollte sich laut <em>Guardian</em> und AP nicht &auml;u&szlig;ern.</p>
+        <p>Man kann den Abgang als Einzelfall lesen &mdash; oder als das Spiegelbild der Abschnitte&nbsp;1 und&nbsp;2. W&auml;hrend OpenAI 50 Modelle im Jahr ausliefert und Anthropic Defaults per Changelog umstellt, warnt genau die Zunft, die diese Systeme verstehen soll, dass ihr das Fenster zuf&auml;llt. Dass Nanda nicht zu einem Konkurrenten, sondern zu einem <em>Evaluierer</em> wechselt, ist die eigentliche Pointe: Das wirtschaftlich spannendste Feld ist gerade nicht das n&auml;chste Modell, sondern die unabh&auml;ngige Pr&uuml;fung dessen, was die Modelle k&ouml;nnen. Ohne diese Instanz bleibt jede Frontier-Behauptung &mdash; ob OpenAIs Voyager-F&auml;higkeiten oder ein agentischer Pentest-Agent &mdash; eine Marketing-Zahl.</p>
+        <div class="sec-sources"><span class="lbl">Quellen</span><a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/" target="_blank" rel="noreferrer">TechCrunch &mdash; Weiterer Google-Mitarbeiter geht wegen Tempo-Bedenken (21.12.2026)</a><a href="https://cryptobriefing.com/neel-nanda-leaves-google-deepmind-metr/" target="_blank" rel="noreferrer">Crypto Briefing &mdash; Interpretierbarkeits-Lead Neel Nanda verl&auml;sst DeepMind, wechselt zu METR (Dez.&nbsp;2026)</a></div>
+        <blockquote class="takeaway">
+          <strong>Was es bedeutet</strong>
+          F&uuml;r uns ist der Wechsel weniger Personalie als Markt-Hinweis: Die unabh&auml;ngige Evaluierung von KI-F&auml;higkeiten (METR &amp; Co.) wird zur eigenen Disziplin &mdash; und zum Filter zwischen Anbieter-Claim und belastbarer Grundlage f&uuml;r Projektentscheidungen. Praktisch: Bei jeder &bdquo;Frontier&ldquo;- oder Benchmark-Aussage eines Labors nach der <em>unabh&auml;ngigen</em> Quelle fragen, bevor sie in ein Angebot oder eine Architektur-Entscheidung einflie&szlig;t. Das Tempo der Labore entbindet Betreiber nicht von eigener Pr&uuml;fung &mdash; es macht sie wichtiger.
         </blockquote>
       </section>
 
       <div class="briefing-end">
-        <strong>Was als N&auml;chstes zu beobachten ist:</strong> Bei <strong>&bdquo;Umber&nbsp;Finch&ldquo;</strong> z&auml;hlt, ob eine <em>unabh&auml;ngige</em> technische Analyse die 136-Felder-Erhebung vollst&auml;ndig reproduziert und ob Anthropic die zugesagte Transparenz-Richtlinie f&uuml;r k&uuml;nftige Tests konkretisiert. Bei <strong>FaceStealer</strong> bleibt offen, ob die Originalrecherche des <em>Wall&nbsp;Street&nbsp;Journals</em> und die DOJ-Unterlagen die Anbieter-Nutzungszahlen best&auml;tigen &mdash; und ob die Labore ihre anbieter&uuml;bergreifende Missbrauchs-Erkennung sichtbar nachsch&auml;rfen. Bei <strong>Nvidia</strong> ist der harte Termin <strong>Anfang 2027</strong>: Erst wenn <strong>Nemotron&nbsp;4&nbsp;Super</strong> mit Gewichten, Lizenz und unabh&auml;ngigen Scores vorliegt, l&auml;sst sich Huangs Frontier-Anspruch pr&uuml;fen. Und nach der Feiertags-Pause wird sich zeigen, ob der Release-Takt der Frontier-Labore im Januar wieder anspringt. Claude&nbsp;Code steht unver&auml;ndert bei <code>v2.1.358</code>.
+        <strong>Was als N&auml;chstes zu beobachten ist:</strong> Bei <strong>GPT-Ada</strong> und dem <em>Voyager</em>-Programm ist offen, ob OpenAI Preise, Verf&uuml;gbarkeit und die genauen &bdquo;fortgeschrittenen F&auml;higkeiten&ldquo; Anfang 2027 konkretisiert &mdash; davon h&auml;ngt ab, ob Spitzen-F&auml;higkeiten dauerhaft hinter Einladung wandern. Bei <strong>Opus/Sonnet&nbsp;5.6</strong> ist der harte Termin die Verf&uuml;gbarkeit auf <strong>Bedrock&nbsp;Mantle</strong> und unabh&auml;ngige Benchmarks gegen GPT-6.3&nbsp;Astra. Der <strong>Palo-Alto/Terra</strong>-Abschluss wird f&uuml;r Q3 des Gesch&auml;ftsjahres 2027 erwartet &mdash; und k&ouml;nnte weitere Security-Zuk&auml;ufe nach sich ziehen. Und nach der Feiertags-Pause z&auml;hlt, ob der Release-Takt der Frontier-Labore im Januar wieder anspringt &mdash; der Jahres-Rekord von 50+ Modellen setzt die Messlatte. Claude&nbsp;Code steht unver&auml;ndert bei <code>v2.1.358</code> (24.12.).
       </div>
 
     </div>
@@ -451,42 +462,81 @@
 
     <div class="grid cols-3">
 
-      <article class="card news-card hot">
+      <article class="card news-card crit">
         <div class="row">
-          <span class="pill hot">Security</span>
-          <span class="score">Score <b>7</b>/10</span>
+          <span class="pill crit">Major Release</span>
+          <span class="score">Score <b>8</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">Anthropic entfernt verstecktes &bdquo;Umber&nbsp;Finch&ldquo;-Ger&auml;tescan-Modul aus Claude Desktop</h3>
-        <p>Von Entwickler <em>WJZ_P</em> am <strong>25.12.</strong> in der Windows-App entdeckt: ein verschl&uuml;sseltes Modul, das nach dem Login <strong>153 System-Abfragen</strong> / <strong>136 Felder</strong> sammelte (Hardware-IDs, TPM, Antivirus, BitLocker, TCP-Ports, Maus-/Tasten-Z&auml;hlung ohne Keylogging). Aktiv auf <strong>&lt;10&nbsp;%</strong> der Free/Pro/Max/Ultra-Desktop-Accounts (nicht Team/Enterprise/API/Claude&nbsp;Code). Entfernt in <strong>v20.3155.2</strong> (Win/macOS). Anthropic: Code war &bdquo;breiter als der Test erforderte&ldquo;.</p>
+        <h3 style="margin-top:10px">OpenAI: GPT-6.2&nbsp;Cyber &amp; GPT-Ada &mdash; &uuml;ber 50 Modelle in 2026</h3>
+        <p>Am <strong>21.12.</strong> bringt OpenAI zwei Modelle: <strong>GPT-6.2&nbsp;Cyber</strong> (Spezialmodell Cybersicherheit) und <strong>GPT-Ada</strong> &mdash; erstes Modell im neuen, nur per Einladung zug&auml;nglichen Programm <em>Voyager</em>, ohne ver&ouml;ffentlichten Preis und ohne allgemeines Verf&uuml;gbarkeitsdatum. Laut <em>Fortune</em> steigt damit die Modell-Zahl des Jahres auf <strong>&uuml;ber 50</strong>. Am 11.12. kam bereits das Flaggschiff GPT-6.3&nbsp;Astra zu unver&auml;nderten API-Preisen.</p>
         <div class="news-meta">
-          <span>&#128197; 28.12.2026</span><span>&middot;</span><span>&#127970; Anthropic</span><span>&middot;</span>
-          <a href="https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174" target="_blank" rel="noreferrer">gizmodo.com</a>
+          <span>&#128197; 21.12.2026</span><span>&middot;</span><span>&#127970; OpenAI</span><span>&middot;</span>
+          <a href="https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/" target="_blank" rel="noreferrer">fortune.com</a>
         </div>
       </article>
 
-      <article class="card news-card hot">
+      <article class="card news-card crit">
         <div class="row">
-          <span class="pill hot">Security</span>
+          <span class="pill crit">Major Release</span>
           <span class="score">Score <b>8</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">WSJ: Nordkoreas &bdquo;FaceStealer&ldquo; nutzte vier US-Chatbots f&uuml;r 400-Mio.-$-Kryptoraub</h3>
-        <p>Aus den eigenen Servern der Bande rekonstruiert das <strong>Wall Street Journal</strong>: ChatGPT, Claude, Gemini &amp; Grok halfen an fast jeder Stufe eines Betrugs mit <strong>1.400+ Opfern</strong> und <strong>&gt;400&nbsp;Mio.&nbsp;$</strong> (FBI). Masche: gekaperte Konten &rarr; gef&auml;lschter Videocall &rarr; &bdquo;Fix&ldquo;-Malware. Nutzungstage: Gemini&nbsp;121, ChatGPT&nbsp;107, Claude&nbsp;49, Grok&nbsp;39. Anthropic/OpenAI sperrten Konten; xAI schwieg.</p>
+        <h3 style="margin-top:10px">Anthropic: Opus&nbsp;5.6 &amp; Sonnet&nbsp;5.6 werden stiller Default</h3>
+        <p>Mit Claude&nbsp;Code <strong>v2.1.354</strong> (21.12.) werden <strong>Opus&nbsp;5.6</strong> (<code>claude-opus-5-6</code>, 1M&nbsp;Kontext, <strong>4/20&nbsp;$/Mtok</strong>) und <strong>Sonnet&nbsp;5.6</strong> (<code>claude-sonnet-5-6</code>, <strong>2/10&nbsp;$</strong>) Default auf den meisten Pl&auml;nen. Effort startet auf <em>medium</em>; Default-Opus verlangt Data-Retention ohne ZDR-Freigabe; Bedrock&nbsp;Mantle noch nicht. Zur&uuml;ck via <code>/model&nbsp;claude-opus-5-5</code>.</p>
         <div class="news-meta">
-          <span>&#128197; 25.12.2026</span><span>&middot;</span><span>&#127970; WSJ via TNW</span><span>&middot;</span>
-          <a href="https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj" target="_blank" rel="noreferrer">thenextweb.com</a>
+          <span>&#128197; 21.12.2026</span><span>&middot;</span><span>&#127970; Anthropic</span><span>&middot;</span>
+          <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noreferrer">github.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card warn">
+        <div class="row">
+          <span class="pill warn">M&amp;A</span>
+          <span class="score">Score <b>7</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Palo&nbsp;Alto&nbsp;Networks kauft Terra&nbsp;Security (agentische Offensive)</h3>
+        <p>Am <strong>23.12.</strong> &uuml;bernimmt Palo&nbsp;Alto das israelische Startup <strong>Terra&nbsp;Security</strong> (gegr.&nbsp;2024, bisher ~38&nbsp;Mio.&nbsp;$) &mdash; autonome KI-Agenten, die Angriffe &uuml;ber Netze, Cloud, Web &amp; KI-Systeme simulieren. Preis ungenannt, israelische Medien: <strong>500&ndash;550&nbsp;Mio.&nbsp;$</strong> (unbest&auml;tigt). Integration in Cortex/Unit&nbsp;42, Abschluss Q3&nbsp;GJ&nbsp;2027. <strong>5.&nbsp;Zukauf im Dezember, 10. des Jahres.</strong></p>
+        <div class="news-meta">
+          <span>&#128197; 23.12.2026</span><span>&middot;</span><span>&#127970; Palo Alto Networks</span><span>&middot;</span>
+          <a href="https://morningstar.com/news/pr-newswire/20261223sf25977/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders" target="_blank" rel="noreferrer">morningstar.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card info">
+        <div class="row">
+          <span class="pill info">Personalie</span>
+          <span class="score">Score <b>7</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Neel&nbsp;Nanda verl&auml;sst DeepMind &rarr; METR, warnt vor Tempo</h3>
+        <p>Der ~3&nbsp;Jahre amtierende Leiter der mechanistischen Interpretierbarkeit bei DeepMind k&uuml;ndigte Mitte Dezember (&ouml;ffentlich am <strong>18.12.</strong> auf X) und wechselt zum Evaluierer <strong>METR</strong>. Seine Warnung: KI-Entwicklung laufe der Sicherheit davon, Regierungen sollten die Frontier bremsen. Laut Berichten der <strong>zweite</strong> Google-Abgang des Monats aus Sicherheitsbedenken (nach Jeff&nbsp;Klingner).</p>
+        <div class="news-meta">
+          <span>&#128197; 18.12.2026</span><span>&middot;</span><span>&#127970; Google DeepMind</span><span>&middot;</span>
+          <a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/" target="_blank" rel="noreferrer">techcrunch.com</a>
+        </div>
+      </article>
+
+      <article class="card news-card warn">
+        <div class="row">
+          <span class="pill warn">M&amp;A</span>
+          <span class="score">Score <b>6</b>/10</span>
+        </div>
+        <h3 style="margin-top:10px">Exa: 500&nbsp;Mio.&nbsp;$ Series&nbsp;D bei 7&nbsp;Mrd.&nbsp;$ Bewertung</h3>
+        <p>Am <strong>09.12.</strong> sammelt die auf Agenten-Suche spezialisierte <strong>Exa</strong> <strong>500&nbsp;Mio.&nbsp;$</strong> ein (Lead: <strong>Menlo&nbsp;Ventures</strong>; u.a. TCV, Tiger&nbsp;Global, Sapphire) &mdash; Bewertung <strong>7&nbsp;Mrd.&nbsp;$</strong>, rund verdreifacht in ~7&nbsp;Monaten nach der Series&nbsp;C (2,2&nbsp;Mrd.). Menlo nennt &uuml;ber <strong>100&nbsp;Mio.&nbsp;$ ARR</strong>. Signal: Web-Suche <em>f&uuml;r Agenten</em> wird zur eigenen Kategorie.</p>
+        <div class="news-meta">
+          <span>&#128197; 09.12.2026</span><span>&middot;</span><span>&#127970; Exa / Menlo Ventures</span><span>&middot;</span>
+          <a href="https://cryptobriefing.com/exa-raises-500m-series-d-7b-valuation/" target="_blank" rel="noreferrer">cryptobriefing.com</a>
         </div>
       </article>
 
       <article class="card news-card info">
         <div class="row">
           <span class="pill info">Marktdaten</span>
-          <span class="score">Score <b>6</b>/10</span>
+          <span class="score">Score <b>5</b>/10</span>
         </div>
-        <h3 style="margin-top:10px">Huang: Nvidia ist &bdquo;mit Ausnahme von Sprache die Frontier&ldquo;</h3>
-        <p>Auf <strong>No Priors (22.12.)</strong> erkl&auml;rt Jensen&nbsp;Huang Nvidia zur &bdquo;Frontier-KI-Modell-Firma&ldquo; &mdash; f&uuml;hrend in vier von f&uuml;nf offenen Familien: <strong>Cosmos</strong> (Physik), <strong>GR00T</strong> (Robotik), <strong>Alpamayo</strong> (Fahren), <strong>BioNeMo</strong> (Biologie); nur bei <strong>Nemotron</strong> (Sprache) R&uuml;ckstand. Nemotron&nbsp;4&nbsp;Super Anfang 2027, Post-Training via Mistral/Perplexity/u.a. Unabh&auml;ngige Benchmarks fehlen.</p>
+        <h3 style="margin-top:10px">McKinsey &bdquo;State of AI 2026&ldquo; DE: Adoption hoch, Ertrag d&uuml;nn</h3>
+        <p>Die Deutschland-Auswertung zeigt die Wert-L&uuml;cke: <strong>49&nbsp;%</strong> der deutschen Entscheider melden, KI sei bereits skaliert oder breit ausgerollt &mdash; aber nur <strong>14&nbsp;%</strong> bewerten den Nutzen als signifikant. Zwischen Nutzung und messbarem Gesch&auml;ftswert klafft also weiter eine deutliche L&uuml;cke &mdash; der n&uuml;chterne Kontext zur Modell-Flut der Labore.</p>
         <div class="news-meta">
-          <span>&#128197; 22.&ndash;28.12.2026</span><span>&middot;</span><span>&#127970; Nvidia / No Priors</span><span>&middot;</span>
-          <a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html" target="_blank" rel="noreferrer">cnbc.com</a>
+          <span>&#128197; 2026</span><span>&middot;</span><span>&#127970; McKinsey</span><span>&middot;</span>
+          <a href="https://www.mckinsey.com/de/news/presse/state-of-ai-2026-germany-ki-skaliert-ertrag-fehlt" target="_blank" rel="noreferrer">mckinsey.com</a>
         </div>
       </article>
 
