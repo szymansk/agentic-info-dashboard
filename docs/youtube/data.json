@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T06:15:26+00:00",
+  "last_updated": "2026-12-30T12:03:21+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -195,6 +195,18 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
+      "video_id": "xEwKzkeVC-I",
+      "title": "What's new in Transformers.js 4.4?",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-29T17:00:29+00:00",
+      "url": "https://www.youtube.com/shorts/xEwKzkeVC-I",
+      "thumbnail": "https://img.youtube.com/vi/xEwKzkeVC-I/mqdefault.jpg",
+      "description": "We just released Transformers.js 4.4. Here are three things you can try with it:\n\n1. Read a tool call straight from the chat message when your tokenizer has a response template.\n2. Let a thinking model reason before it has to follow your JS"
+    },
+    {
       "video_id": "X0w_iz7OM_o",
       "title": "What Anthropic Hid Inside Claude Desktop",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -229,6 +241,18 @@
       "url": "https://www.youtube.com/shorts/LwH4I7GzpX0",
       "thumbnail": "https://img.youtube.com/vi/LwH4I7GzpX0/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "9P0eQm-Jxcc",
+      "title": "What's new in Transformers.js 4.4? Response parsing, structured output and more",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-28T18:05:16+00:00",
+      "url": "https://www.youtube.com/watch?v=9P0eQm-Jxcc",
+      "thumbnail": "https://img.youtube.com/vi/9P0eQm-Jxcc/mqdefault.jpg",
+      "description": "Ask Gemma, Qwen and LFM for the weather in Bern and you'll see three different ways to write the same tool call. How do you get the city out of all three?\n\nIn Transformers.js 4.4, the chat pipeline can use a response template from the token"
     },
     {
       "video_id": "b_qmIKZmGBE",
@@ -289,6 +313,18 @@
       "url": "https://www.youtube.com/shorts/gOinftthJkY",
       "thumbnail": "https://img.youtube.com/vi/gOinftthJkY/mqdefault.jpg",
       "description": "Almost half of surveyed AI researchers think there's at least a 10% chance AI leads to human extinction.\n\nConnor Leahy (Conjecture) asks a simple question: if someone moved into your neighbourhood and ran an experiment with a 10% chance of "
+    },
+    {
+      "video_id": "2_AWrXSZmZY",
+      "title": "2026 in AI",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-28T00:45:09+00:00",
+      "url": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
+      "thumbnail": "https://img.youtube.com/vi/2_AWrXSZmZY/mqdefault.jpg",
+      "description": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s viral debut to open-weight coding models that run offline on a laptop.\n\nWe also revi"
     },
     {
       "video_id": "0WsA0ODti3U",
@@ -675,6 +711,18 @@
       "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by"
     },
     {
+      "video_id": "eLFdS1IlZws",
+      "title": "Diffusers.js: diffusion models in JavaScript, on WebGPU",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-17T11:58:42+00:00",
+      "url": "https://www.youtube.com/shorts/eLFdS1IlZws",
+      "thumbnail": "https://img.youtube.com/vi/eLFdS1IlZws/mqdefault.jpg",
+      "description": "We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a browser tab, on my own GPU. No server, no API key.\n\nTry the demo: https://huggingface.co/spaces/webgpu"
+    },
+    {
       "video_id": "j2OwxOGwadU",
       "title": "This solution defies* expectations",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -733,29 +781,13 @@
       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
       "thumbnail": "https://img.youtube.com/vi/kqsnjxIbCTg/mqdefault.jpg",
       "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process usin"
-    },
-    {
-      "video_id": "gDcIGyv1BKI",
-      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T10:28:33+00:00",
-      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
-      "thumbnail": "https://img.youtube.com/vi/gDcIGyv1BKI/mqdefault.jpg",
-      "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has bee"
     }
   ],
   "stats": {
-    "total_videos": 47,
+    "total_videos": 50,
     "total_channels": 16,
-    "successful_channels": 13,
-    "failed_channels": [
-      "Andrej Karpathy",
-      "Hugging Face",
-      "DeepLearningAI"
-    ],
+    "successful_channels": 16,
+    "failed_channels": [],
     "window_days": 14
   }
 }
