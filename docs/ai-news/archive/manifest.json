@@ -777,9 +777,15 @@
     },
     {
       "date": "2026-12-30",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-30.html",
       "headline": "OpenAIs Modell-Flut knackt 50 pro Jahr, Anthropic kontert mit 5.6 — und die Konsolidierung wandert in die Security",
       "summary": "OpenAI: GPT-6.2 Cyber + GPT-Ada (Voyager) — 50+ Modelle 2026 · Claude Code v2.1.354: Opus 5.6 & Sonnet 5.6 als Defaults · Palo Alto kauft Terra Security (agentische Offensive) · Neel Nanda verlässt DeepMind → METR · Exa $500M @ $7B"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Zum Jahresende wird der Code selbst zur Beute — Hacker stehlen Gemini-Quellcode, der Agent zieht aufs Telefon, und Musk sortiert Grok um",
+      "summary": "Google bestätigt den ersten gemeldeten Diebstahl von KI-Quellcode: Angreifer entwendeten über den 24./25.12. via Mitarbeiter-Credential Code von Gemini 4 Hydrogen & Carbon (beide released; Gewichte-Frage offen). Daneben: Googles persönlicher Agent zieht aufs iPhone und erledigt Tasks in hardware-isolierten Cloud-VMs (Agent Compute Engine, US/CA/AU/KR). Musk sortiert Grok 4.8 um (1,8T looped, Beta angekündigt, nichts released). Jahresbilanz: Tempo gegen Vertrauen — 2026 machte Modelle billig und allgegenwärtig, strapazierte aber die Vertrauens-Infrastruktur."
     }
   ]
 }
