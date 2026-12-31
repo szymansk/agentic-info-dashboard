@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T12:03:21+00:00",
+  "last_updated": "2026-12-31T05:04:34+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,16 +116,16 @@
   ],
   "featured": [
     {
-      "video_id": "0R96QvzoPfI",
-      "title": "Get the most out of GPT-6.3 Astra",
+      "video_id": "jL8TOX4IxLQ",
+      "title": "Preview iOS apps in Codex Cloud",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channel_name": "OpenAI",
       "category": "lab",
       "color": "#6ec38b",
-      "published": "2026-12-24T17:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-      "thumbnail": "https://img.youtube.com/vi/0R96QvzoPfI/mqdefault.jpg",
-      "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3",
+      "published": "2026-12-30T22:48:47+00:00",
+      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+      "thumbnail": "https://img.youtube.com/vi/jL8TOX4IxLQ/mqdefault.jpg",
+      "description": "You can now prototype and preview iPhone apps from your iPhone. \n\nOn desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.\n\nPrev",
       "why": ""
     },
     {
@@ -183,6 +183,18 @@
   ],
   "recent": [
     {
+      "video_id": "jL8TOX4IxLQ",
+      "title": "Preview iOS apps in Codex Cloud",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_name": "OpenAI",
+      "category": "lab",
+      "color": "#6ec38b",
+      "published": "2026-12-30T22:48:47+00:00",
+      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+      "thumbnail": "https://img.youtube.com/vi/jL8TOX4IxLQ/mqdefault.jpg",
+      "description": "You can now prototype and preview iPhone apps from your iPhone. \n\nOn desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.\n\nPrev"
+    },
+    {
       "video_id": "Oz-04OhYsw0",
       "title": "Why Was Claude Counting Keystrokes?",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -193,18 +205,6 @@
       "url": "https://www.youtube.com/shorts/Oz-04OhYsw0",
       "thumbnail": "https://img.youtube.com/vi/Oz-04OhYsw0/mqdefault.jpg",
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
-    },
-    {
-      "video_id": "xEwKzkeVC-I",
-      "title": "What's new in Transformers.js 4.4?",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-29T17:00:29+00:00",
-      "url": "https://www.youtube.com/shorts/xEwKzkeVC-I",
-      "thumbnail": "https://img.youtube.com/vi/xEwKzkeVC-I/mqdefault.jpg",
-      "description": "We just released Transformers.js 4.4. Here are three things you can try with it:\n\n1. Read a tool call straight from the chat message when your tokenizer has a response template.\n2. Let a thinking model reason before it has to follow your JS"
     },
     {
       "video_id": "X0w_iz7OM_o",
@@ -243,18 +243,6 @@
       "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
     },
     {
-      "video_id": "9P0eQm-Jxcc",
-      "title": "What's new in Transformers.js 4.4? Response parsing, structured output and more",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-28T18:05:16+00:00",
-      "url": "https://www.youtube.com/watch?v=9P0eQm-Jxcc",
-      "thumbnail": "https://img.youtube.com/vi/9P0eQm-Jxcc/mqdefault.jpg",
-      "description": "Ask Gemma, Qwen and LFM for the weather in Bern and you'll see three different ways to write the same tool call. How do you get the city out of all three?\n\nIn Transformers.js 4.4, the chat pipeline can use a response template from the token"
-    },
-    {
       "video_id": "b_qmIKZmGBE",
       "title": "GENIUS Prompting Trick I Learned From xQc",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
@@ -289,78 +277,6 @@
       "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
       "thumbnail": "https://img.youtube.com/vi/lLYHbagSFko/mqdefault.jpg",
       "description": "Letsgooo"
-    },
-    {
-      "video_id": "c_40MUJu67Q",
-      "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T06:36:18+00:00",
-      "url": "https://www.youtube.com/shorts/c_40MUJu67Q",
-      "thumbnail": "https://img.youtube.com/vi/c_40MUJu67Q/mqdefault.jpg",
-      "description": "ChatGPT refusing bad requests doesn't mean AI safety is solved — anymore than holding a rock of uranium ore proves you can handle a nuclear weapon.\n\nConnor Leahy (Conjecture) explains why today's models feel harmless: you can buy uranium or"
-    },
-    {
-      "video_id": "gOinftthJkY",
-      "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T06:34:58+00:00",
-      "url": "https://www.youtube.com/shorts/gOinftthJkY",
-      "thumbnail": "https://img.youtube.com/vi/gOinftthJkY/mqdefault.jpg",
-      "description": "Almost half of surveyed AI researchers think there's at least a 10% chance AI leads to human extinction.\n\nConnor Leahy (Conjecture) asks a simple question: if someone moved into your neighbourhood and ran an experiment with a 10% chance of "
-    },
-    {
-      "video_id": "2_AWrXSZmZY",
-      "title": "2026 in AI",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-28T00:45:09+00:00",
-      "url": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
-      "thumbnail": "https://img.youtube.com/vi/2_AWrXSZmZY/mqdefault.jpg",
-      "description": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s viral debut to open-weight coding models that run offline on a laptop.\n\nWe also revi"
-    },
-    {
-      "video_id": "0WsA0ODti3U",
-      "title": "What AI Doom Actually Means — Connor Leahy",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T00:33:38+00:00",
-      "url": "https://www.youtube.com/shorts/0WsA0ODti3U",
-      "thumbnail": "https://img.youtube.com/vi/0WsA0ODti3U/mqdefault.jpg",
-      "description": "AI takeover probably won't look like Terminators in the street — it looks like passing the point of no return before anyone realises.\n\nConnor Leahy (Conjecture) defines what he means by AI doom: a full information collapse where humanity is"
-    },
-    {
-      "video_id": "d8Et7J76Llw",
-      "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T00:33:19+00:00",
-      "url": "https://www.youtube.com/shorts/d8Et7J76Llw",
-      "thumbnail": "https://img.youtube.com/vi/d8Et7J76Llw/mqdefault.jpg",
-      "description": "Roughly 80% of computer vision evaluations still reuse Microsoft COCO — whose 80 object classes came from asking North American professors' children what objects they knew.\n\nLucas Beyer explains how decades of measuring progress on a narrow"
-    },
-    {
-      "video_id": "aP4l6bhUwDA",
-      "title": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T00:33:01+00:00",
-      "url": "https://www.youtube.com/shorts/aP4l6bhUwDA",
-      "thumbnail": "https://img.youtube.com/vi/aP4l6bhUwDA/mqdefault.jpg",
-      "description": "MLP-Mixer started half as a joke — just matrix multiplications, no attention — and worked far better than anyone expected.\n\nAlexander Kolesnikov explains why stripping vision architectures down to pure MLPs worked so surprisingly well, and "
     },
     {
       "video_id": "marIaGdmOlg",
@@ -517,18 +433,6 @@
       "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
       "thumbnail": "https://img.youtube.com/vi/aPqG5OIbiJo/mqdefault.jpg",
       "description": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019\n\nAnthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it c"
-    },
-    {
-      "video_id": "LTjFyjJPhA0",
-      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_name": "OpenAI",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-22T19:48:07+00:00",
-      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
-      "thumbnail": "https://img.youtube.com/vi/LTjFyjJPhA0/mqdefault.jpg",
-      "description": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms.\n\nOn the financial analysis tasks Hebbia tested, GPT-6.3 Astra rea"
     },
     {
       "video_id": "DUvM458rSL4",
@@ -709,85 +613,17 @@
       "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
       "thumbnail": "https://img.youtube.com/vi/aCTQE97erXo/mqdefault.jpg",
       "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by"
-    },
-    {
-      "video_id": "eLFdS1IlZws",
-      "title": "Diffusers.js: diffusion models in JavaScript, on WebGPU",
-      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "channel_name": "Hugging Face",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-17T11:58:42+00:00",
-      "url": "https://www.youtube.com/shorts/eLFdS1IlZws",
-      "thumbnail": "https://img.youtube.com/vi/eLFdS1IlZws/mqdefault.jpg",
-      "description": "We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a browser tab, on my own GPU. No server, no API key.\n\nTry the demo: https://huggingface.co/spaces/webgpu"
-    },
-    {
-      "video_id": "j2OwxOGwadU",
-      "title": "This solution defies* expectations",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "channel_name": "3Blue1Brown",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-16T22:51:55+00:00",
-      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
-      "thumbnail": "https://img.youtube.com/vi/j2OwxOGwadU/mqdefault.jpg",
-      "description": "Did I say defies? I meant \"makes clever use of\".\nVirtual career fair: https://3b1b.com/talent\nPatreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888\nAn equally valuable form of support is to simp"
-    },
-    {
-      "video_id": "gDui2Yjezmo",
-      "title": "Jensen's worst month just got even worse...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_name": "Fireship",
-      "category": "practitioner",
-      "color": "#6ec38b",
-      "published": "2026-12-16T21:15:00+00:00",
-      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
-      "thumbnail": "https://img.youtube.com/vi/gDui2Yjezmo/mqdefault.jpg",
-      "description": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtoolsacademy.link/Fire\n\nDeepSeek just quietly shipped V4.1 Flash, the first model it"
-    },
-    {
-      "video_id": "a22ukUDFHgY",
-      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T18:15:50+00:00",
-      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
-      "thumbnail": "https://img.youtube.com/vi/a22ukUDFHgY/mqdefault.jpg",
-      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific "
-    },
-    {
-      "video_id": "1I5ty4lQl2c",
-      "title": "What could AI help us discover?",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-16T15:38:16+00:00",
-      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
-      "thumbnail": "https://img.youtube.com/vi/1I5ty4lQl2c/mqdefault.jpg",
-      "description": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. \n\nhttps://ww"
-    },
-    {
-      "video_id": "kqsnjxIbCTg",
-      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-16T12:05:24+00:00",
-      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
-      "thumbnail": "https://img.youtube.com/vi/kqsnjxIbCTg/mqdefault.jpg",
-      "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process usin"
     }
   ],
   "stats": {
-    "total_videos": 50,
+    "total_videos": 36,
     "total_channels": 16,
-    "successful_channels": 16,
-    "failed_channels": [],
+    "successful_channels": 13,
+    "failed_channels": [
+      "Andrej Karpathy",
+      "Machine Learning Street Talk",
+      "Hugging Face"
+    ],
     "window_days": 14
   }
 }
