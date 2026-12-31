@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T06:15:35+00:00",
+  "last_updated": "2026-12-31T12:03:23+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -183,6 +183,54 @@
   ],
   "recent": [
     {
+      "video_id": "wcggb08BiX4",
+      "title": "What Is Claude Doing On Your Computer?",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-31T10:15:08+00:00",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "thumbnail": "https://img.youtube.com/vi/wcggb08BiX4/mqdefault.jpg",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nSources:\nhttps://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/mai"
+    },
+    {
+      "video_id": "o7fdin8w5jw",
+      "title": "Wrong Reasoning Beat Right Reasoning — Subbarao Kambhampati",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-31T07:31:49+00:00",
+      "url": "https://www.youtube.com/shorts/o7fdin8w5jw",
+      "thumbnail": "https://img.youtube.com/vi/o7fdin8w5jw/mqdefault.jpg",
+      "description": "What if you train a model on deliberately wrong reasoning? Subbarao Kambhampati and colleagues at Arizona State University trained small models to solve mazes, then swapped the worked steps so that each maze came with the steps for a differ"
+    },
+    {
+      "video_id": "9J_u7Z03zeo",
+      "title": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-31T07:28:13+00:00",
+      "url": "https://www.youtube.com/shorts/9J_u7Z03zeo",
+      "thumbnail": "https://img.youtube.com/vi/9J_u7Z03zeo/mqdefault.jpg",
+      "description": "Can you match pictures to words without ever seeing a single matched pair? In 1688 William Molyneux asked John Locke something similar: would a person born blind, given sight, recognise by eye the shapes they knew by touch?\n\nMIT professor P"
+    },
+    {
+      "video_id": "qaJI9B_rcsg",
+      "title": "The Busy Beaver Problem: Why Maths Never Runs Out — Tom Zahavy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-31T06:45:21+00:00",
+      "url": "https://www.youtube.com/shorts/qaJI9B_rcsg",
+      "thumbnail": "https://img.youtube.com/vi/qaJI9B_rcsg/mqdefault.jpg",
+      "description": "There's a list of numbers that no single algorithm can ever work through. That may be why maths never runs out.\n\nTom Zahavy, Research Scientist at Google DeepMind, on the halting problem and the Busy Beaver numbers: of all the programs of a"
+    },
+    {
       "video_id": "jL8TOX4IxLQ",
       "title": "Preview iOS apps in Codex Cloud",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -193,6 +241,42 @@
       "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
       "thumbnail": "https://img.youtube.com/vi/jL8TOX4IxLQ/mqdefault.jpg",
       "description": "You can now prototype and preview iPhone apps from your iPhone. \n\nOn desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.\n\nPrev"
+    },
+    {
+      "video_id": "Oz-04OhYsw0",
+      "title": "Why Was Claude Counting Keystrokes?",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-29T18:45:00+00:00",
+      "url": "https://www.youtube.com/shorts/Oz-04OhYsw0",
+      "thumbnail": "https://img.youtube.com/vi/Oz-04OhYsw0/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "xEwKzkeVC-I",
+      "title": "What's new in Transformers.js 4.4?",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-29T17:00:29+00:00",
+      "url": "https://www.youtube.com/shorts/xEwKzkeVC-I",
+      "thumbnail": "https://img.youtube.com/vi/xEwKzkeVC-I/mqdefault.jpg",
+      "description": "We just released Transformers.js 4.4. Here are three things you can try with it:\n\n1. Read a tool call straight from the chat message when your tokenizer has a response template.\n2. Let a thinking model reason before it has to follow your JS"
+    },
+    {
+      "video_id": "X0w_iz7OM_o",
+      "title": "What Anthropic Hid Inside Claude Desktop",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-29T16:13:51+00:00",
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "thumbnail": "https://img.youtube.com/vi/X0w_iz7OM_o/mqdefault.jpg",
+      "description": "Try Hark Pro with my link https://hark.link/mattberman\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: http"
     },
     {
       "video_id": "3ENWTiXvEiI",
@@ -207,6 +291,54 @@
       "description": "We asked all the Computerphile contributors the same sound-check question in 2026 - if you're coding, what do you listen to?\n\nContributors:\nJohn Wickerson\nAlly Donaldson\nAyse Kucukyilmaz\nDave Fowler\nAlex Schuckert\nEleanor Crane\nDavid Kelly\n"
     },
     {
+      "video_id": "LwH4I7GzpX0",
+      "title": "The Smartest Thing xQc Does With AI",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-28T20:09:36+00:00",
+      "url": "https://www.youtube.com/shorts/LwH4I7GzpX0",
+      "thumbnail": "https://img.youtube.com/vi/LwH4I7GzpX0/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "9P0eQm-Jxcc",
+      "title": "What's new in Transformers.js 4.4? Response parsing, structured output and more",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-28T18:05:16+00:00",
+      "url": "https://www.youtube.com/watch?v=9P0eQm-Jxcc",
+      "thumbnail": "https://img.youtube.com/vi/9P0eQm-Jxcc/mqdefault.jpg",
+      "description": "Ask Gemma, Qwen and LFM for the weather in Bern and you'll see three different ways to write the same tool call. How do you get the city out of all three?\n\nIn Transformers.js 4.4, the chat pipeline can use a response template from the token"
+    },
+    {
+      "video_id": "b_qmIKZmGBE",
+      "title": "GENIUS Prompting Trick I Learned From xQc",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-28T16:09:28+00:00",
+      "url": "https://www.youtube.com/shorts/b_qmIKZmGBE",
+      "thumbnail": "https://img.youtube.com/vi/b_qmIKZmGBE/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "FsuogNBZxPk",
+      "title": "Kevin Systrom on starting a company",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-28T16:00:24+00:00",
+      "url": "https://www.youtube.com/shorts/FsuogNBZxPk",
+      "thumbnail": "https://img.youtube.com/vi/FsuogNBZxPk/mqdefault.jpg",
+      "description": "Kevin Systrom, co-founder of Instagram, on why a founder only needs to know enough to be dangerous.\n\nHe applied to Stanford planning to study computer science, found the classes too theoretical, and switched to management science and engine"
+    },
+    {
       "video_id": "lLYHbagSFko",
       "title": "Traditional X-Mas Stream",
       "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -219,6 +351,90 @@
       "description": "Letsgooo"
     },
     {
+      "video_id": "c_40MUJu67Q",
+      "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T06:36:18+00:00",
+      "url": "https://www.youtube.com/shorts/c_40MUJu67Q",
+      "thumbnail": "https://img.youtube.com/vi/c_40MUJu67Q/mqdefault.jpg",
+      "description": "ChatGPT refusing bad requests doesn't mean AI safety is solved — anymore than holding a rock of uranium ore proves you can handle a nuclear weapon.\n\nConnor Leahy (Conjecture) explains why today's models feel harmless: you can buy uranium or"
+    },
+    {
+      "video_id": "gOinftthJkY",
+      "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-28T06:34:58+00:00",
+      "url": "https://www.youtube.com/shorts/gOinftthJkY",
+      "thumbnail": "https://img.youtube.com/vi/gOinftthJkY/mqdefault.jpg",
+      "description": "Almost half of surveyed AI researchers think there's at least a 10% chance AI leads to human extinction.\n\nConnor Leahy (Conjecture) asks a simple question: if someone moved into your neighbourhood and ran an experiment with a 10% chance of "
+    },
+    {
+      "video_id": "2_AWrXSZmZY",
+      "title": "2026 in AI",
+      "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+      "channel_name": "Hugging Face",
+      "category": "lab",
+      "color": "#c39a4a",
+      "published": "2026-12-28T00:45:09+00:00",
+      "url": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
+      "thumbnail": "https://img.youtube.com/vi/2_AWrXSZmZY/mqdefault.jpg",
+      "description": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s viral debut to open-weight coding models that run offline on a laptop.\n\nWe also revi"
+    },
+    {
+      "video_id": "marIaGdmOlg",
+      "title": "xQc accidentally taught a prompting masterclass",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_name": "Matthew Berman",
+      "category": "news",
+      "color": "#e0a857",
+      "published": "2026-12-27T16:05:11+00:00",
+      "url": "https://www.youtube.com/shorts/marIaGdmOlg",
+      "thumbnail": "https://img.youtube.com/vi/marIaGdmOlg/mqdefault.jpg",
+      "description": "Join My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.com\n\nMy Links 🔗\n👉🏻 X: https://x.com/matthewberman\n👉🏻 Forward Future X: https://x.com/forwardfuture\n👉🏻 Instagram: https://www.instagram.com/matthewberman_ai\n👉🏻 Discord: https"
+    },
+    {
+      "video_id": "i7cGwjQCk64",
+      "title": "This is what AI should be doing",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-26T09:19:22+00:00",
+      "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+      "thumbnail": "https://img.youtube.com/vi/i7cGwjQCk64/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "gizPI5W0L4g",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-26T07:06:07+00:00",
+      "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+      "thumbnail": "https://img.youtube.com/vi/gizPI5W0L4g/mqdefault.jpg",
+      "description": ""
+    },
+    {
+      "video_id": "0m_ksWy_J9c",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-24T19:59:42+00:00",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "thumbnail": "https://img.youtube.com/vi/0m_ksWy_J9c/mqdefault.jpg",
+      "description": ""
+    },
+    {
       "video_id": "0R96QvzoPfI",
       "title": "Get the most out of GPT-6.3 Astra",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -229,6 +445,18 @@
       "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
       "thumbnail": "https://img.youtube.com/vi/0R96QvzoPfI/mqdefault.jpg",
       "description": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.\n\nLearn five ways to get more out of GPT‑6.3"
+    },
+    {
+      "video_id": "sv32lXG0BRQ",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_name": "Two Minute Papers",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-24T16:44:59+00:00",
+      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "thumbnail": "https://img.youtube.com/vi/sv32lXG0BRQ/mqdefault.jpg",
+      "description": ""
     },
     {
       "video_id": "wEkJ3qe5adM",
@@ -253,6 +481,30 @@
       "url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
       "thumbnail": "https://img.youtube.com/vi/HW7Z91FmVYU/mqdefault.jpg",
       "description": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little.\n\n🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s.\n💻 Theorem verified over 100 open-source projects f"
+    },
+    {
+      "video_id": "iiG-SIcPJEA",
+      "title": "Stripe's early support team",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-23T16:00:33+00:00",
+      "url": "https://www.youtube.com/shorts/iiG-SIcPJEA",
+      "thumbnail": "https://img.youtube.com/vi/iiG-SIcPJEA/mqdefault.jpg",
+      "description": "Patrick Collison, co-founder and CEO of Stripe, on why early Stripe treated every user error like the site going down.\n\nHe started the company with John Collison in 2009, in Y Combinator's Summer 2009 batch. Stripe launched to the public in"
+    },
+    {
+      "video_id": "JGVexP-jaDY",
+      "title": "Dylan Field's advice on how to choose what to build",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-23T16:00:01+00:00",
+      "url": "https://www.youtube.com/shorts/JGVexP-jaDY",
+      "thumbnail": "https://img.youtube.com/vi/JGVexP-jaDY/mqdefault.jpg",
+      "description": "Dylan Field, co-founder and CEO of Figma, on why founders should pick a problem they can see themselves working on for 10 or 20 years.\n\nHe left Brown University to start Figma with co-founder Evan Wallace. The design tool launched to the pu"
     },
     {
       "video_id": "Ja10jidCRf8",
@@ -291,6 +543,18 @@
       "description": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019\n\nAnthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it c"
     },
     {
+      "video_id": "6XL5RtYNyTc",
+      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-22T15:30:07+00:00",
+      "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
+      "thumbnail": "https://img.youtube.com/vi/6XL5RtYNyTc/mqdefault.jpg",
+      "description": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on our behal"
+    },
+    {
       "video_id": "EDdq_dva6Mo",
       "title": "Compare and Swap Operation - Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
@@ -325,6 +589,18 @@
       "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
       "thumbnail": "https://img.youtube.com/vi/04MpTEsSTHE/mqdefault.jpg",
       "description": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: https://greptile.com/go/fireship\n\nAnthropic just open-sourced Rattle, a Rust-like programming language built for AI agents "
+    },
+    {
+      "video_id": "Z_z-rsegGl0",
+      "title": "Palmer Luckey started Oculus as a dropout in a camper trailer",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_name": "a16z",
+      "category": "industry",
+      "color": "#e15a5a",
+      "published": "2026-12-21T15:30:13+00:00",
+      "url": "https://www.youtube.com/shorts/Z_z-rsegGl0",
+      "thumbnail": "https://img.youtube.com/vi/Z_z-rsegGl0/mqdefault.jpg",
+      "description": "Palmer Luckey, founder of Oculus and Anduril, on building VR in a camper trailer at exactly the right time.\n\nThe Kickstarter campaign for the Oculus Rift raised $2.4 million. In March 2014, Facebook agreed to buy Oculus. Luckey founded Andu"
     },
     {
       "video_id": "-ljVR0gZx0k",
@@ -436,18 +712,10 @@
     }
   ],
   "stats": {
-    "total_videos": 21,
+    "total_videos": 44,
     "total_channels": 16,
-    "successful_channels": 9,
-    "failed_channels": [
-      "Andrej Karpathy",
-      "Two Minute Papers",
-      "Matthew Berman",
-      "Machine Learning Street Talk",
-      "Hugging Face",
-      "a16z",
-      "DeepLearningAI"
-    ],
+    "successful_channels": 16,
+    "failed_channels": [],
     "window_days": 14
   }
 }
