@@ -783,9 +783,15 @@
     },
     {
       "date": "2026-12-31",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2026-12-31.html",
       "headline": "Zum Jahresende wird der Code selbst zur Beute — Hacker stehlen Gemini-Quellcode, der Agent zieht aufs Telefon, und Musk sortiert Grok um",
       "summary": "Google bestätigt den ersten gemeldeten Diebstahl von KI-Quellcode: Angreifer entwendeten über den 24./25.12. via Mitarbeiter-Credential Code von Gemini 4 Hydrogen & Carbon (beide released; Gewichte-Frage offen). Daneben: Googles persönlicher Agent zieht aufs iPhone und erledigt Tasks in hardware-isolierten Cloud-VMs (Agent Compute Engine, US/CA/AU/KR). Musk sortiert Grok 4.8 um (1,8T looped, Beta angekündigt, nichts released). Jahresbilanz: Tempo gegen Vertrauen — 2026 machte Modelle billig und allgegenwärtig, strapazierte aber die Vertrauens-Infrastruktur."
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Jahreswechsel im Agenten-Zeitalter: Die 2027-Prognosen einigen sich auf ROI-Zwang, Agenten-Governance und eine Vertrauens-Rechnung",
+      "summary": "Am Neujahrstag schweigt die Modell-Front; die Nachricht des Jahresanfangs ist der Prognose-Chor: 2027 wird das Jahr des ROI-Nachweises (IBM, Snowflake, AI Magazine), Gartner erwartet >40 % gescheiterte Agenten-Projekte bis Jahresende · Sicherheit 2027 — der Agent als Insider-Risiko mit legitimen Identitäten (Check Point) · das Kapital floss über die Feiertage weiter (Funding-Woche 20.–27.12. ~701,5 Mio. $) · Januar-Anker: Microsoft-Copilot-Preis 1.1., EU-Maschinenverordnung mit KI-Bezug ab 20.1., MiniMax-Lockup 8.1. · Claude Code unverändert v2.1.358."
     }
   ]
 }
