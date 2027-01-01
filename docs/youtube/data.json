@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T12:03:23+00:00",
+  "last_updated": "2027-01-01T12:04:55+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,6 +116,19 @@
   ],
   "featured": [
     {
+      "video_id": "NljjYWP_4g0",
+      "title": "Will AI Break Encryption, Cryptography, Security, Privacy & the Internet? | Lex Fridman Podcast #508",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "channel_name": "Lex Fridman",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-31T23:18:28+00:00",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "thumbnail": "https://img.youtube.com/vi/NljjYWP_4g0/mqdefault.jpg",
+      "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to ",
+      "why": ""
+    },
+    {
       "video_id": "jL8TOX4IxLQ",
       "title": "Preview iOS apps in Codex Cloud",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -127,64 +140,36 @@
       "thumbnail": "https://img.youtube.com/vi/jL8TOX4IxLQ/mqdefault.jpg",
       "description": "You can now prototype and preview iPhone apps from your iPhone. \n\nOn desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.\n\nPrev",
       "why": ""
-    },
-    {
-      "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
-      "channel_name": "Lex Fridman",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-20T21:24:17+00:00",
-      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "thumbnail": "https://img.youtube.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
-      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb\nSee below for timestamp",
-      "why": ""
-    },
-    {
-      "video_id": "7GZkLqD6qJg",
-      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-17T18:39:07+00:00",
-      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
-      "thumbnail": "https://img.youtube.com/vi/7GZkLqD6qJg/mqdefault.jpg",
-      "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di",
-      "why": ""
-    },
-    {
-      "video_id": "l3FJZzTTXl0",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-17T18:00:28+00:00",
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-      "thumbnail": "https://img.youtube.com/vi/l3FJZzTTXl0/mqdefault.jpg",
-      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o",
-      "why": ""
-    },
-    {
-      "video_id": "mY9lemOtqmU",
-      "title": "The latest from our biology team",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-17T17:24:23+00:00",
-      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
-      "thumbnail": "https://img.youtube.com/vi/mY9lemOtqmU/mqdefault.jpg",
-      "description": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. \n\nWhat do you want to know about AI? Send your questions to podcast@anthropic.com.",
-      "why": ""
     }
   ],
   "recent": [
     {
+      "video_id": "TzuMMDc9zqk",
+      "title": "The Bent-Wire Antenna That Beat the Human Design — Sebastian Risi",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_name": "Machine Learning Street Talk",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2027-01-01T04:49:44+00:00",
+      "url": "https://www.youtube.com/shorts/TzuMMDc9zqk",
+      "thumbnail": "https://img.youtube.com/vi/TzuMMDc9zqk/mqdefault.jpg",
+      "description": "A bent piece of wire that looks like a mistake, and it flew in space.\n\nSebastian Risi (Sakana AI and IT University of Copenhagen) on how a genetic algorithm designed an antenna for NASA. It had no idea what an antenna should look like, so i"
+    },
+    {
+      "video_id": "NljjYWP_4g0",
+      "title": "Will AI Break Encryption, Cryptography, Security, Privacy & the Internet? | Lex Fridman Podcast #508",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "channel_name": "Lex Fridman",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-31T23:18:28+00:00",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "thumbnail": "https://img.youtube.com/vi/NljjYWP_4g0/mqdefault.jpg",
+      "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to "
+    },
+    {
       "video_id": "wcggb08BiX4",
-      "title": "What Is Claude Doing On Your Computer?",
+      "title": "What Anthropic Just Slipped Onto Your Computer",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "channel_name": "Two Minute Papers",
       "category": "researcher",
@@ -361,18 +346,6 @@
       "url": "https://www.youtube.com/shorts/c_40MUJu67Q",
       "thumbnail": "https://img.youtube.com/vi/c_40MUJu67Q/mqdefault.jpg",
       "description": "ChatGPT refusing bad requests doesn't mean AI safety is solved — anymore than holding a rock of uranium ore proves you can handle a nuclear weapon.\n\nConnor Leahy (Conjecture) explains why today's models feel harmless: you can buy uranium or"
-    },
-    {
-      "video_id": "gOinftthJkY",
-      "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
-      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "channel_name": "Machine Learning Street Talk",
-      "category": "podcast",
-      "color": "#b04bd1",
-      "published": "2026-12-28T06:34:58+00:00",
-      "url": "https://www.youtube.com/shorts/gOinftthJkY",
-      "thumbnail": "https://img.youtube.com/vi/gOinftthJkY/mqdefault.jpg",
-      "description": "Almost half of surveyed AI researchers think there's at least a 10% chance AI leads to human extinction.\n\nConnor Leahy (Conjecture) asks a simple question: if someone moved into your neighbourhood and ran an experiment with a 10% chance of "
     },
     {
       "video_id": "2_AWrXSZmZY",
@@ -649,70 +622,10 @@
       "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
       "thumbnail": "https://img.youtube.com/vi/I0wufgGa6VI/mqdefault.jpg",
       "description": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship\n\nOn January 19th, 2038, a few hundred million 32-bit computers will run out of seconds and reset to 1901, so here's how a decis"
-    },
-    {
-      "video_id": "7GZkLqD6qJg",
-      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_name": "AI Explained",
-      "category": "news",
-      "color": "#e0a857",
-      "published": "2026-12-17T18:39:07+00:00",
-      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
-      "thumbnail": "https://img.youtube.com/vi/7GZkLqD6qJg/mqdefault.jpg",
-      "description": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews di"
-    },
-    {
-      "video_id": "l3FJZzTTXl0",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-17T18:00:28+00:00",
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-      "thumbnail": "https://img.youtube.com/vi/l3FJZzTTXl0/mqdefault.jpg",
-      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode o"
-    },
-    {
-      "video_id": "mY9lemOtqmU",
-      "title": "The latest from our biology team",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-17T17:24:23+00:00",
-      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
-      "thumbnail": "https://img.youtube.com/vi/mY9lemOtqmU/mqdefault.jpg",
-      "description": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. \n\nWhat do you want to know about AI? Send your questions to podcast@anthropic.com."
-    },
-    {
-      "video_id": "1tyywaRhWck",
-      "title": "Introducing Claude Conjectures",
-      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channel_name": "Anthropic",
-      "category": "lab",
-      "color": "#c39a4a",
-      "published": "2026-12-17T17:12:59+00:00",
-      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
-      "thumbnail": "https://img.youtube.com/vi/1tyywaRhWck/mqdefault.jpg",
-      "description": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for s"
-    },
-    {
-      "video_id": "aCTQE97erXo",
-      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_name": "Google DeepMind",
-      "category": "lab",
-      "color": "#6ec38b",
-      "published": "2026-12-17T12:10:42+00:00",
-      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
-      "thumbnail": "https://img.youtube.com/vi/aCTQE97erXo/mqdefault.jpg",
-      "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by"
     }
   ],
   "stats": {
-    "total_videos": 44,
+    "total_videos": 40,
     "total_channels": 16,
     "successful_channels": 16,
     "failed_channels": [],
