@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T05:04:36+00:00",
+  "last_updated": "2027-01-02T06:15:31+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -323,18 +323,6 @@
       "description": "Kevin Systrom, co-founder of Instagram, on why a founder only needs to know enough to be dangerous.\n\nHe applied to Stanford planning to study computer science, found the classes too theoretical, and switched to management science and engine"
     },
     {
-      "video_id": "lLYHbagSFko",
-      "title": "Traditional X-Mas Stream",
-      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
-      "channel_name": "Yannic Kilcher",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-28T07:37:41+00:00",
-      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
-      "thumbnail": "https://img.youtube.com/vi/lLYHbagSFko/mqdefault.jpg",
-      "description": "Letsgooo"
-    },
-    {
       "video_id": "2_AWrXSZmZY",
       "title": "2026 in AI",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
@@ -467,18 +455,6 @@
       "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT"
     },
     {
-      "video_id": "VkgAyJrsYdA",
-      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
-      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
-      "channel_name": "Yannic Kilcher",
-      "category": "researcher",
-      "color": "#7aa2f7",
-      "published": "2026-12-22T20:26:15+00:00",
-      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
-      "thumbnail": "https://img.youtube.com/vi/VkgAyJrsYdA/mqdefault.jpg",
-      "description": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these en"
-    },
-    {
       "video_id": "aPqG5OIbiJo",
       "title": "Anthropic's best model now comes with a very long naughty list...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -576,11 +552,16 @@
     }
   ],
   "stats": {
-    "total_videos": 37,
+    "total_videos": 35,
     "total_channels": 16,
-    "successful_channels": 15,
+    "successful_channels": 10,
     "failed_channels": [
-      "Lex Fridman"
+      "Andrej Karpathy",
+      "3Blue1Brown",
+      "Yannic Kilcher",
+      "AI Explained",
+      "Lex Fridman",
+      "Google DeepMind"
     ],
     "window_days": 14
   }

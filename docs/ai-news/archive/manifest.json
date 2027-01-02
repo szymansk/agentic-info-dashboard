@@ -789,9 +789,15 @@
     },
     {
       "date": "2027-01-01",
-      "url": "/agentic-info-dashboard/ai-news/",
+      "url": "/agentic-info-dashboard/ai-news/archive/2027-01-01.html",
       "headline": "Jahreswechsel im Agenten-Zeitalter: Die 2027-Prognosen einigen sich auf ROI-Zwang, Agenten-Governance und eine Vertrauens-Rechnung",
       "summary": "Am Neujahrstag schweigt die Modell-Front; die Nachricht des Jahresanfangs ist der Prognose-Chor: 2027 wird das Jahr des ROI-Nachweises (IBM, Snowflake, AI Magazine), Gartner erwartet >40 % gescheiterte Agenten-Projekte bis Jahresende · Sicherheit 2027 — der Agent als Insider-Risiko mit legitimen Identitäten (Check Point) · das Kapital floss über die Feiertage weiter (Funding-Woche 20.–27.12. ~701,5 Mio. $) · Januar-Anker: Microsoft-Copilot-Preis 1.1., EU-Maschinenverordnung mit KI-Bezug ab 20.1., MiniMax-Lockup 8.1. · Claude Code unverändert v2.1.358."
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/agentic-info-dashboard/ai-news/",
+      "headline": "Über die Feiertage shippen die Agenten-Produkte — mit angezogener Handbremse: Freigabe-Gates, Audit-Spuren und Betreiber-Haftung werden zum Standard",
+      "summary": "Die Frontier-Front bleibt zum Jahresanfang still, doch zwischen dem 28.12. und 1.1. shippte eine Welle agentischer Produkte — und fast alle mit eingebauten Kontroll-Mechaniken: AWS stellt Bedrock Managed Agents für OpenAI (IAM, CloudTrail, kundeneigene Ausführung) in die Preview, Fortinet bringt den freigabe-pflichtigen FortiAgent, AgentOS pusht Issue-Änderungen nur als Draft-PR. Südkoreas Datenschutzaufsicht macht Betreiber für Agenten-Fehler haftbar (menschliche Freigabe bei folgenreichen Aktionen), während die EU-AI-Act-Durchsetzung im Hintergrund läuft. Die 2027-Governance-Prognose wird konkret: Die Kontroll-Schicht wandert ins Produkt."
     }
   ]
 }
