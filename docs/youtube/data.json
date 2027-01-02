@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T06:15:31+00:00",
+  "last_updated": "2027-01-02T12:02:41+00:00",
   "channels": [
     {
       "id": "UCPk8m_r6fkUSYmvgCBwq-sw",
@@ -116,6 +116,19 @@
   ],
   "featured": [
     {
+      "video_id": "NljjYWP_4g0",
+      "title": "Will AI Break Encryption, Cryptography, Security, Privacy & the Internet? | Lex Fridman Podcast #508",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "channel_name": "Lex Fridman",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-31T23:18:28+00:00",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "thumbnail": "https://img.youtube.com/vi/NljjYWP_4g0/mqdefault.jpg",
+      "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to ",
+      "why": ""
+    },
+    {
       "video_id": "jL8TOX4IxLQ",
       "title": "Preview iOS apps in Codex Cloud",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
@@ -227,6 +240,18 @@
       "description": "Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked Prof. Phillip Isola (MIT) at NeurIPS 2026 in Sydney. He co-wrote the Platonic Rep"
     },
     {
+      "video_id": "NljjYWP_4g0",
+      "title": "Will AI Break Encryption, Cryptography, Security, Privacy & the Internet? | Lex Fridman Podcast #508",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "channel_name": "Lex Fridman",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-31T23:18:28+00:00",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "thumbnail": "https://img.youtube.com/vi/NljjYWP_4g0/mqdefault.jpg",
+      "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to "
+    },
+    {
       "video_id": "wcggb08BiX4",
       "title": "What Anthropic Just Slipped Onto Your Computer",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -321,6 +346,18 @@
       "url": "https://www.youtube.com/shorts/FsuogNBZxPk",
       "thumbnail": "https://img.youtube.com/vi/FsuogNBZxPk/mqdefault.jpg",
       "description": "Kevin Systrom, co-founder of Instagram, on why a founder only needs to know enough to be dangerous.\n\nHe applied to Stanford planning to study computer science, found the classes too theoretical, and switched to management science and engine"
+    },
+    {
+      "video_id": "lLYHbagSFko",
+      "title": "Traditional X-Mas Stream",
+      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "channel_name": "Yannic Kilcher",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-28T07:37:41+00:00",
+      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "thumbnail": "https://img.youtube.com/vi/lLYHbagSFko/mqdefault.jpg",
+      "description": "Letsgooo"
     },
     {
       "video_id": "2_AWrXSZmZY",
@@ -455,6 +492,18 @@
       "description": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT"
     },
     {
+      "video_id": "VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "channel_name": "Yannic Kilcher",
+      "category": "researcher",
+      "color": "#7aa2f7",
+      "published": "2026-12-22T20:26:15+00:00",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "thumbnail": "https://img.youtube.com/vi/VkgAyJrsYdA/mqdefault.jpg",
+      "description": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these en"
+    },
+    {
       "video_id": "aPqG5OIbiJo",
       "title": "Anthropic's best model now comes with a very long naughty list...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
@@ -549,20 +598,25 @@
       "url": "https://www.youtube.com/shorts/nB3VjDPEDlo",
       "thumbnail": "https://img.youtube.com/vi/nB3VjDPEDlo/mqdefault.jpg",
       "description": "Systrems programming is difficult\n\nSee the full episode: https://youtu.be/ePvpdsQUFqQ\n\nComputerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: https://jane-st.co/computerphile\n\nThis video was"
+    },
+    {
+      "video_id": "Ghu6Od2nCuA",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "channel_name": "Lex Fridman",
+      "category": "podcast",
+      "color": "#b04bd1",
+      "published": "2026-12-20T21:24:17+00:00",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "thumbnail": "https://img.youtube.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
+      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb\nSee below for timestamp"
     }
   ],
   "stats": {
-    "total_videos": 35,
+    "total_videos": 39,
     "total_channels": 16,
-    "successful_channels": 10,
-    "failed_channels": [
-      "Andrej Karpathy",
-      "3Blue1Brown",
-      "Yannic Kilcher",
-      "AI Explained",
-      "Lex Fridman",
-      "Google DeepMind"
-    ],
+    "successful_channels": 16,
+    "failed_channels": [],
     "window_days": 14
   }
 }
